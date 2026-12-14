@@ -14,7 +14,10 @@ Código bajo licencia MIT; las voces y los recursos de terceros tienen sus propi
 
 
 ## Cómo abrirlo
-- Doble clic en el acceso directo **NULL//RUNNER** del escritorio, o en `build\NULL-RUNNER.exe` dentro de esta carpeta.
+- Baja `NULL-RUNNER-2.7.exe` desde [Releases](https://github.com/JuanR15022/null-runner/releases/latest) y ábrelo con doble clic.
+- Windows puede mostrar «Windows protegió su PC» porque el archivo no está firmado: pulsa **Más información → Ejecutar de todas formas**.
+- Si no abre (equipos viejos sin Vulkan), ábrelo desde una terminal en esa carpeta con:
+  `NULL-RUNNER-2.7.exe --rendering-method gl_compatibility --rendering-driver opengl3`
 - Es un solo archivo: no necesita instalar nada ni internet. Si lo copias a otro computador con Windows, funciona igual.
 - La primera vez sale una intro corta; se salta manteniendo E, Esc o el ataque.
 
