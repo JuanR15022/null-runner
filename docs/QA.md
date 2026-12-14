@@ -377,12 +377,12 @@ Archivo: build/NULL-RUNNER.exe
 Tamaño: 122238608 bytes (116 MB)
 SHA-256: caf014e4d0c043476a30be6bba246c79e0de23fd9c5f17b4afd0379d8389a8ff
 == Prueba de humo (copia fuera del proyecto) ==
-Carpeta: C:/Users/JUANJ~1.LAP/AppData/Local/Temp/null-runner-humo.KQgaxa
+Carpeta: C:/Users/USUARIO/AppData/Local/Temp/null-runner-humo.KQgaxa
 Jefe cerbero | 239.87 s | fase 3 | derrotado | daño por patrón {"conos":70.0}
 Bot 2/2 | script_kiddie | victoria | 576.67 s | 79 bajas | decisiones {"bit":"liberar"} | final -
 Arma pistola | habilidad fork | contratos []
 Ruta corta | nodos {"combate":5,"elite":1,"entrada":1,"jefe":1} | secretos {"fragmentos":1} | eventos 0 | desafíos []
-Bot: 2/2 partidas; 0 atascadas; 0 errores | C:/Users/JUANJ~1.LAP/AppData/Local/Temp/null-runner-humo.KQgaxa/informe.json
+Bot: 2/2 partidas; 0 atascadas; 0 errores | C:/Users/USUARIO/AppData/Local/Temp/null-runner-humo.KQgaxa/informe.json
 Informe escrito: 14707 bytes
 EXPORTAR OK
 ```
