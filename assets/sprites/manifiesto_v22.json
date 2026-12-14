@@ -1,0 +1,1449 @@
+{
+ "version": 1,
+ "generador": "tools/arte/gen_v22_personajes.py",
+ "escala_motor": 3,
+ "filtro": "nearest",
+ "notas": "V2.2: los 9 personajes jugables con cuerpo, silueta, paleta y animaciones propios (28×28; animación «habilidad» nueva). Arte de la expansión (GDD §14). Tiras horizontales RGBA, fotogramas del mismo tamaño, fondo transparente; personajes y FX miran a la DERECHA (flip_h). \"fotogramas\" y \"frames\" son lo mismo (compatibilidad con los dos manifiestos base). \"pivote\" = centro inferior de lo opaco en el primer fotograma. \"origen\" (FX) = punto que va en la mano/arma/centro del efecto.",
+ "sprites": {
+  "null_rompehielos": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_rompehielos/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    15,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rompehielos"
+  },
+  "null_rompehielos_martillo": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_rompehielos_martillo/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    15,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_martillo/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_martillo/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_martillo/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_martillo/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_martillo/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_martillo/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_martillo/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rompehielos"
+  },
+  "null_rompehielos_guanteletes": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_rompehielos_guanteletes/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    14,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_guanteletes/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_guanteletes/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_guanteletes/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_guanteletes/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_guanteletes/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_guanteletes/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rompehielos_guanteletes/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rompehielos"
+  },
+  "null_script_kiddie": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_script_kiddie/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    12,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "script_kiddie"
+  },
+  "null_script_kiddie_escopeta": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_script_kiddie_escopeta/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    14,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_escopeta/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_escopeta/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_escopeta/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_escopeta/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_escopeta/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_escopeta/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_escopeta/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "script_kiddie"
+  },
+  "null_script_kiddie_laser": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_script_kiddie_laser/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    14,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_laser/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_laser/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_laser/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_laser/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_laser/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_laser/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_script_kiddie_laser/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "script_kiddie"
+  },
+  "null_rootkit": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_rootkit/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    10,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rootkit"
+  },
+  "null_rootkit_cuchillas": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_rootkit_cuchillas/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    12,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_cuchillas/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_cuchillas/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_cuchillas/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_cuchillas/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_cuchillas/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_cuchillas/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_cuchillas/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rootkit"
+  },
+  "null_rootkit_latigo": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_rootkit_latigo/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    13,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_latigo/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_latigo/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_latigo/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_latigo/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_latigo/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_latigo/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_rootkit_latigo/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rootkit"
+  },
+  "null_daemonista": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_daemonista/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    13,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "daemonista"
+  },
+  "null_daemonista_enjambre": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_daemonista_enjambre/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    14,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista_enjambre/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista_enjambre/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista_enjambre/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista_enjambre/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista_enjambre/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista_enjambre/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_daemonista_enjambre/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "daemonista"
+  },
+  "null_phreaker": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_phreaker/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    12,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "phreaker"
+  },
+  "null_phreaker_diapason": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_phreaker_diapason/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    10,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker_diapason/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker_diapason/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker_diapason/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker_diapason/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker_diapason/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker_diapason/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_phreaker_diapason/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "phreaker"
+  },
+  "null_artillera": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_artillera/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    12,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_artillera/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_artillera/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_artillera/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_artillera/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_artillera/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_artillera/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_artillera/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "artillera"
+  },
+  "null_ping": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_ping/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    12,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_ping/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_ping/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_ping/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_ping/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_ping/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_ping/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_ping/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "ping"
+  },
+  "null_geometra": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_geometra/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    12,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_geometra/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_geometra/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_geometra/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_geometra/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_geometra/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_geometra/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_geometra/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "geometra"
+  },
+  "null_overflow": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v22/personajes/null_overflow/",
+   "ancho": 28,
+   "alto": 28,
+   "pivote": [
+    14,
+    27
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v22/personajes/null_overflow/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v22/personajes/null_overflow/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v22/personajes/null_overflow/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v22/personajes/null_overflow/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "habilidad": {
+     "archivo": "res://assets/sprites/v22/personajes/null_overflow/habilidad.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v22/personajes/null_overflow/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v22/personajes/null_overflow/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "overflow"
+  },
+  "obus": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v22/fx/",
+   "ancho": 8,
+   "alto": 8,
+   "pivote": [
+    4,
+    6
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v22/fx/obus.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 12,
+     "loop": true
+    }
+   },
+   "origen": [
+    4,
+    4
+   ]
+  },
+  "baliza_nodo": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v22/fx/",
+   "ancho": 12,
+   "alto": 12,
+   "pivote": [
+    6,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v22/fx/baliza_nodo.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    }
+   },
+   "origen": [
+    6,
+    6
+   ]
+  },
+  "bala_revolver": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v22/fx/",
+   "ancho": 6,
+   "alto": 6,
+   "pivote": [
+    2,
+    4
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v22/fx/bala_revolver.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 14,
+     "loop": true
+    }
+   },
+   "origen": [
+    3,
+    3
+   ]
+  },
+  "moneda_doble": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v22/fx/",
+   "ancho": 10,
+   "alto": 10,
+   "pivote": [
+    4,
+    9
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v22/fx/moneda_doble.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 14,
+     "loop": true
+    }
+   },
+   "origen": [
+    5,
+    5
+   ]
+  },
+  "reloj_cero": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v22/fx/",
+   "ancho": 32,
+   "alto": 32,
+   "pivote": [
+    16,
+    24
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v22/fx/reloj_cero.png",
+     "fila": 0,
+     "fotogramas": 5,
+     "frames": 5,
+     "fps": 14,
+     "loop": false
+    }
+   },
+   "origen": [
+    16,
+    16
+   ]
+  }
+ },
+ "retratos": {
+  "null_rompehielos": {
+   "normal": "res://assets/retratos/v22/rompehielos.png",
+   "habla": "res://assets/retratos/v22/rompehielos_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "null_script_kiddie": {
+   "normal": "res://assets/retratos/v22/script_kiddie.png",
+   "habla": "res://assets/retratos/v22/script_kiddie_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "null_rootkit": {
+   "normal": "res://assets/retratos/v22/rootkit.png",
+   "habla": "res://assets/retratos/v22/rootkit_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "null_daemonista": {
+   "normal": "res://assets/retratos/v22/daemonista.png",
+   "habla": "res://assets/retratos/v22/daemonista_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "null_phreaker": {
+   "normal": "res://assets/retratos/v22/phreaker.png",
+   "habla": "res://assets/retratos/v22/phreaker_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "null_artillera": {
+   "normal": "res://assets/retratos/v22/artillera.png",
+   "habla": "res://assets/retratos/v22/artillera_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "null_ping": {
+   "normal": "res://assets/retratos/v22/ping.png",
+   "habla": "res://assets/retratos/v22/ping_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "null_geometra": {
+   "normal": "res://assets/retratos/v22/geometra.png",
+   "habla": "res://assets/retratos/v22/geometra_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "null_overflow": {
+   "normal": "res://assets/retratos/v22/overflow.png",
+   "habla": "res://assets/retratos/v22/overflow_habla.png",
+   "ancho": 96,
+   "alto": 96
+  }
+ },
+ "iconos": {
+  "armas": {
+   "mortero": {
+    "16": "res://assets/sprites/v22/iconos/16/armas/mortero.png",
+    "32": "res://assets/sprites/v22/iconos/32/armas/mortero.png"
+   },
+   "bujia": {
+    "16": "res://assets/sprites/v22/iconos/16/armas/bujia.png",
+    "32": "res://assets/sprites/v22/iconos/32/armas/bujia.png"
+   },
+   "baliza": {
+    "16": "res://assets/sprites/v22/iconos/16/armas/baliza.png",
+    "32": "res://assets/sprites/v22/iconos/32/armas/baliza.png"
+   },
+   "revolver": {
+    "16": "res://assets/sprites/v22/iconos/16/armas/revolver.png",
+    "32": "res://assets/sprites/v22/iconos/32/armas/revolver.png"
+   }
+  },
+  "habilidades": {
+   "bombardeo": {
+    "16": "res://assets/sprites/v22/iconos/16/habilidades/bombardeo.png",
+    "32": "res://assets/sprites/v22/iconos/32/habilidades/bombardeo.png"
+   },
+   "cero_ms": {
+    "16": "res://assets/sprites/v22/iconos/16/habilidades/cero_ms.png",
+    "32": "res://assets/sprites/v22/iconos/32/habilidades/cero_ms.png"
+   },
+   "chmod": {
+    "16": "res://assets/sprites/v22/iconos/16/habilidades/chmod.png",
+    "32": "res://assets/sprites/v22/iconos/32/habilidades/chmod.png"
+   },
+   "doble_o_nada": {
+    "16": "res://assets/sprites/v22/iconos/16/habilidades/doble_o_nada.png",
+    "32": "res://assets/sprites/v22/iconos/32/habilidades/doble_o_nada.png"
+   }
+  },
+  "exploits_clase": {
+   "carga_hueca": {
+    "16": "res://assets/sprites/v22/iconos/16/exploits_clase/carga_hueca.png",
+    "32": "res://assets/sprites/v22/iconos/32/exploits_clase/carga_hueca.png"
+   },
+   "fuego_cobertura": {
+    "16": "res://assets/sprites/v22/iconos/16/exploits_clase/fuego_cobertura.png",
+    "32": "res://assets/sprites/v22/iconos/32/exploits_clase/fuego_cobertura.png"
+   },
+   "estela_ionica": {
+    "16": "res://assets/sprites/v22/iconos/16/exploits_clase/estela_ionica.png",
+    "32": "res://assets/sprites/v22/iconos/32/exploits_clase/estela_ionica.png"
+   },
+   "jitter": {
+    "16": "res://assets/sprites/v22/iconos/16/exploits_clase/jitter.png",
+    "32": "res://assets/sprites/v22/iconos/32/exploits_clase/jitter.png"
+   },
+   "malla_densa": {
+    "16": "res://assets/sprites/v22/iconos/16/exploits_clase/malla_densa.png",
+    "32": "res://assets/sprites/v22/iconos/32/exploits_clase/malla_densa.png"
+   },
+   "permisos_777": {
+    "16": "res://assets/sprites/v22/iconos/16/exploits_clase/permisos_777.png",
+    "32": "res://assets/sprites/v22/iconos/32/exploits_clase/permisos_777.png"
+   },
+   "all_in": {
+    "16": "res://assets/sprites/v22/iconos/16/exploits_clase/all_in.png",
+    "32": "res://assets/sprites/v22/iconos/32/exploits_clase/all_in.png"
+   },
+   "martingala": {
+    "16": "res://assets/sprites/v22/iconos/16/exploits_clase/martingala.png",
+    "32": "res://assets/sprites/v22/iconos/32/exploits_clase/martingala.png"
+   }
+  }
+ },
+ "atlas": {},
+ "ui": {}
+}

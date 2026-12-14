@@ -1,0 +1,2119 @@
+keys,es,en
+CLASE_ROMPEHIELOS,Rompehielos,Icebreaker
+CLASE_SCRIPT_KIDDIE,Script-Kiddie,Script-Kiddie
+CLASE_ROOTKIT,Rootkit,Rootkit
+HABILIDAD_EMBESTIDA,Embestida,Charge
+HABILIDAD_FORK,Fork bomb,Fork bomb
+HABILIDAD_CAMUFLAJE,Camuflaje,Cloak
+HUD_CLASE,%s,%s
+HUD_VIDA,VIDA  %d / %d,HEALTH  %d / %d
+HUD_XP,NIVEL %d  ·  XP %d / %d,LEVEL %d  ·  XP %d / %d
+HUD_OLEADA,OLEADA %d / %d,WAVE %d / %d
+HUD_CONTROLES,WASD / stick izq.  ·  Clic izq. / RT  ·  Clic der. / LT  ·  Espacio / A  ·  E / X  ·  Tab / Select: mapa,WASD / left stick  ·  Left click / RT  ·  Right click / LT  ·  Space / A  ·  E / X  ·  Tab / Select: map
+HUD_SALIDA,SALA DESPEJADA,ROOM CLEARED
+HUD_MUERTE,PROCESO TERMINADO,PROCESS TERMINATED
+HUD_PAUSA,PAUSA,PAUSED
+NUMERO_DANO,%d,%d
+MENU_TITULO,NULL//RUNNER,NULL//RUNNER
+MENU_JUGAR,Jugar,Play
+MENU_CONTINUAR,Continuar,Continue
+MENU_SALIR,Salir,Quit
+HUB_CLASE,El Sótano · Elige tu clase,The Basement · Choose a class
+ELEGIR_EXPLOIT,Elige un exploit,Choose an exploit
+OFERTA,%s · Nivel %d,%s · Level %d
+OVERCLOCK,Overclock,Overclock
+BUFFER_OVERFLOW,Desbordamiento,Buffer overflow
+RAM_EXTRA,RAM extra,Extra RAM
+CACHE_VELOZ,Caché veloz,Fast cache
+BLINDAJE,Blindaje de paquetes,Packet armor
+OJO_CRITICO,Puntero preciso,Precision pointer
+RECOLECTOR,Recolector de basura,Garbage collector
+MINERO,Minero de bits,Bit miner
+TIENDA_SALDO,Tienda · %d bits,Shop · %d bits
+PRECIO,%s · %d bits,%s · %d bits
+CURAR,Reparar vida,Restore health
+EXPLOIT,Exploit,Exploit
+ARTEFACTO,Artefacto,Artifact
+SEGUIR,Seguir,Continue
+VICTORIA,La Malla está libre,The Mesh is free
+VOLVER_HUB,Volver al Sótano,Return to the Basement
+ICONO_EXPLOIT,↑,↑
+ICONO_BITS,$,$
+ICONO_REPARACION,+,+
+ICONO_ARTEFACTO,◇,◇
+ICONO_PORTAL,»,»
+STACK_SMASH,Stack smash,Stack smash
+SANGUIJUELA,Sanguijuela,Leech
+FIREWALL_PERSONAL,Firewall personal,Personal firewall
+DASH_EXTRA,Hilo extra,Extra thread
+ESTELA_FUEGO,Estela térmica,Thermal trail
+DASH_GOLPE,Interrupción,Interrupt
+DASH_ONDA,Reinicio en caliente,Warm reboot
+SOBRECALENTAR,Sobrecalentar,Overheating
+COMBUSTION,Combustión,Combustion
+PING_ALTO,Ping alto,High ping
+CONGELAR_PROCESO,Proceso suspendido,Suspended process
+ARCO,Arco voltaico,Electric arc
+TORMENTA,Tormenta de paquetes,Packet storm
+TROYANO,Troyano,Trojan
+VIRUS,Virus,Virus
+DRON,Dron de apoyo,Support drone
+TORRETA,Proceso centinela,Sentry process
+BOTNET,Botnet,Botnet
+MULTIHILO,Multihilo,Multithreading
+PERFORAR,Inyección,Injection
+REBOTE,Rebote de paquetes,Bounce
+EJECUTAR,kill -9,kill -9
+BERSERKER,Modo kernel,Kernel mode
+ESPINAS,Honeypot,Honeypot
+REGENERAR,Auto-reparación,Self repair
+RELOJ,Reloj de sistema,System clock
+SEGUNDA_VIDA,Punto de restauración,Restore point
+SUERTE,Semilla favorable,Lucky seed
+HUD_NIVEL_MAXIMO,NIVEL %d · MÁXIMO,LEVEL %d · MAXIMUM
+SOTANO,El Sótano,The Basement
+UBICACION,%s · Sala %d/%d,%s · Room %d/%d
+ZONA_1,Perímetro,Perimeter
+ZONA_2,Bóveda de Datos,Data Vault
+ZONA_3,Núcleo,Core
+CERBERO,Cerbero,Cerberus
+ARCHIVISTA,La Archivista,The Archivist
+ARCONTE,Arconte,Archon
+ARTEFACTO_RECIBIDO,Artefacto obtenido · %s,Artifact found · %s
+LLAVE_MAESTRA,Llave maestra,Master key
+DISCO_RAYADO,Disco rayado,Scratched disk
+VENTILADOR,Ventilador ruidoso,Noisy fan
+BATERIA,Batería hinchada,Swollen battery
+PARCHE_BETA,Parche beta,Beta patch
+CABLE_ROJO,Cable rojo,Red cable
+ANTENA,Antena pirata,Pirate antenna
+COPIA_SEGURIDAD,Copia de seguridad,Backup copy
+CURSOR_DORADO,Cursor dorado,Golden cursor
+NUCLEO_FRIO,Núcleo frío,Cold core
+SCRIPT_AUTO,Script automático,Automatic script
+SEMILLA_ROTA,Semilla rota,Broken seed
+FICHA_EXPLOIT,"%s  |  %s  |  %s
+%s","%s  |  %s  |  %s
+%s"
+RAREZA_C,"Común","Common"
+RAREZA_R,"Raro","Rare"
+RAREZA_E,"Épico","Epic"
+ETIQUETA_ATQ,Ataque,Attack
+ETIQUETA_DEF,Defensa,Defense
+ETIQUETA_MOV,Movimiento,Movement
+ETIQUETA_CRIT,Crítico,Critical
+ETIQUETA_UTIL,Utilidad,Utility
+ETIQUETA_DASH,Dash,Dash
+ETIQUETA_FUEGO,Fuego,Fire
+ETIQUETA_HIELO,Hielo,Ice
+ETIQUETA_RAYO,Rayo,Lightning
+ETIQUETA_VENENO,Veneno,Poison
+ETIQUETA_INVOC,Invocación,Summon
+RETIRAR,"Volver a tirar (%d)","Reroll (%d)"
+SINERGIA_AVISO,"SINERGIA: %s","SYNERGY: %s"
+INVENTARIO_EXPLOITS,"Exploits","Exploits"
+INVENTARIO_SINERGIAS,"Sinergias activas","Active synergies"
+INVENTARIO_ARTEFACTOS,"Artefactos","Artifacts"
+INVENTARIO_VACIO,"Ninguno","None"
+INVENTARIO_FILA,"%s · %s","%s · %s"
+META_PARCHE,"Árbol de PARCHE","PATCH's tree"
+META_SALDO,"PARCHE · %d datos","PATCH · %d data"
+META_NODO,"%s · %d/%d","%s · %d/%d"
+META_COSTE,"%d datos","%d data"
+META_MAXIMO,"Nivel máximo","Max level"
+META_BLOQUEADO,"Bloqueado · %d datos","Locked · %d data"
+META_RAMA_ATAQUE,"Ataque","Offense"
+META_RAMA_DEFENSA,"Defensa","Defense"
+META_RAMA_UTILIDAD,"Utilidad","Utility"
+SOBRECARGA,"Sobrecarga · %s","Overload · %s"
+VOLVER,"Volver","Back"
+MAPA_SECTOR,"Mapa del sector","Sector map"
+SALA_JEFE,"Jefe","Boss"
+ATAQUE_DANO,"Daño +5 %","Damage +5%"
+ATAQUE_CRITICO,"Crítico +5 %","Crit chance +5%"
+ATAQUE_EXPLOIT_INICIAL,"Exploit inicial común","Start with a common exploit"
+ATAQUE_DANO_JEFES,"Daño a jefes +10 %","Boss damage +10%"
+ATAQUE_ENFRIAMIENTO,"Recarga de habilidad −10 %","Skill cooldown −10%"
+ATAQUE_EPICOS,"Épicos +5 puntos de prob.","Epic chance +5 points"
+DEFENSA_VIDA,"Vida máxima +10","Max health +10"
+DEFENSA_ARMADURA,"Armadura +5 %","Armor +5%"
+DEFENSA_REINICIO,"Revive una vez con 25 %","Revive once at 25%"
+DEFENSA_CURACION_TIENDA,"Curación en tienda +50 %","Shop healing +50%"
+DEFENSA_INVULNERABLE,"Invulnerabilidad +0,3 s","Invulnerability +0.3 s"
+DEFENSA_REGENERAR_SALA,"Cura 2 % al despejar una sala","Heal 2% on room clear"
+UTILIDAD_DATOS,"Datos +10 %","Data +10%"
+UTILIDAD_BITS,"Bits +15 %","Bits +15%"
+UTILIDAD_RETIRADA,"+1 repetición de oferta","+1 offer reroll"
+UTILIDAD_TIENDA_EXTRA,"+1 artículo en tienda","+1 shop item"
+UTILIDAD_SUERTE,"Suerte +1","Luck +1"
+UTILIDAD_MAPA,"Mapa sin niebla y grietas marcadas","Fog-free map and marked cracks"
+CHOQUE_TERMICO,"Choque térmico","Thermal shock"
+DESC_CHOQUE_TERMICO,Al combinar Quemado y Lag se limpian ambos y causas {choque} de daño en área.,Combining Burn and Lag clears both and deals {choque} area damage.
+FUGA_MEMORIA,"Fuga de memoria","Memory leak"
+DESC_FUGA_MEMORIA,Quemado hace ×{fuga} de daño a enemigos Corruptos.,Burn deals ×{fuga} damage to Corrupted enemies.
+SUPERCONDUCTOR,"Superconductor","Superconductor"
+DESC_SUPERCONDUCTOR,"Rayos y arcos siempre saltan entre enemigos con Lag y conservan el daño.","Lightning and arcs always jump between Lagged enemies at full damage."
+RED_EN_MALLA,"Red en malla","Mesh network"
+DESC_RED_EN_MALLA,Cada {red_s} s un arco une tus invocaciones y a ti y causa {red} de daño al cruzar enemigos.,Every {red_s} s arcs link you and your summons for {red} damage to enemies in their path.
+DIA_CERO,"Día cero","Zero day"
+DESC_DIA_CERO,Los críticos a Corruptos hacen +{dia_cero} % de daño y extienden Corrupto.,Critical hits on Corrupted enemies deal +{dia_cero}% damage and extend Corruption.
+CONDICION_CARRERA,"Condición de carrera","Race condition"
+DESC_CONDICION_CARRERA,Tras un dash tu siguiente ataque en {carrera} s es crítico.,Your next attack within {carrera} s of a dash is a guaranteed critical hit.
+DISIPADOR,"Disipador","Heat sink"
+DESC_DISIPADOR,Al recibir daño creas una onda de {disipador} de daño que aplica Quemado. Recarga de {disipador_s} s.,Taking damage emits a {disipador}-damage wave that applies Burn. {disipador_s} s cooldown.
+ENJAMBRE,"Enjambre","Swarm"
+DESC_ENJAMBRE,"Tus invocaciones aplican Corrupto.","Your summons apply Corruption."
+DESC_LLAVE_MAESTRA,Los precios de las tiendas bajan {descuento} %.,Shop prices are reduced by {descuento}%.
+DESC_DISCO_RAYADO,{repeticion} % de probabilidad de repetir gratis el ataque.,{repeticion}% chance to repeat your attack for free.
+DESC_VENTILADOR,+{velocidad} % de velocidad. Los enemigos te detectan desde más lejos.,+{velocidad}% movement speed. Enemies detect you from farther away.
+DESC_BATERIA,+{dano} % de daño y −{vida} % de vida máxima.,+{dano}% damage and −{vida}% max health.
+DESC_PARCHE_BETA,"En cada sala todos tus ataques aplican un estado elegido al azar.","In each room all attacks apply one randomly selected status."
+DESC_CABLE_ROJO,Cada baja recarga {recarga} s de la habilidad.,Every kill reduces skill cooldown by {recarga} s.
+DESC_ANTENA,"Quita la niebla del mapa, marca las grietas y muestra qué hay detrás de cada puerta.","Clears the map fog, marks cracked walls and shows what lies beyond each door."
+DESC_COPIA_SEGURIDAD,Cura {cura} % de tu vida máxima al entrar a cada sala.,Heal {cura}% of max health when entering a room.
+DESC_CURSOR_DORADO,+{bits} % de bits y +{recibido} % de daño recibido.,+{bits}% bits and +{recibido}% incoming damage.
+DESC_NUCLEO_FRIO,"Los golpes críticos aplican Lag.","Critical hits apply Lag."
+DESC_SCRIPT_AUTO,Ataca al enemigo más cercano cada {auto_s} s con el {auto} % del daño.,Attack the nearest enemy every {auto_s} s for {auto}% damage.
+DESC_SEMILLA_ROTA,Las ofertas de exploits traen {opciones} opciones.,Exploit offers contain {opciones} choices.
+DESC_OVERCLOCK_1,+{pct} % de cadencia.,+{pct}% attack speed.
+DESC_OVERCLOCK_2,+{pct} % de cadencia.,+{pct}% attack speed.
+DESC_OVERCLOCK_3,+{pct} % de cadencia.,+{pct}% attack speed.
+DESC_BUFFER_OVERFLOW_1,+{pct} % de daño.,+{pct}% damage.
+DESC_BUFFER_OVERFLOW_2,+{pct} % de daño.,+{pct}% damage.
+DESC_BUFFER_OVERFLOW_3,+{pct} % de daño.,+{pct}% damage.
+DESC_RAM_EXTRA_1,+{n} de vida máxima. También cura esa cantidad.,+{n} max health. Also heals that amount.
+DESC_RAM_EXTRA_2,+{n} de vida máxima. También cura esa cantidad.,+{n} max health. Also heals that amount.
+DESC_RAM_EXTRA_3,+{n} de vida máxima. También cura esa cantidad.,+{n} max health. Also heals that amount.
+DESC_CACHE_VELOZ_1,+{pct} % de velocidad.,+{pct}% movement speed.
+DESC_CACHE_VELOZ_2,+{pct} % de velocidad.,+{pct}% movement speed.
+DESC_CACHE_VELOZ_3,+{pct} % de velocidad.,+{pct}% movement speed.
+DESC_BLINDAJE_1,+{pct} % de armadura.,+{pct}% armor.
+DESC_BLINDAJE_2,+{pct} % de armadura.,+{pct}% armor.
+DESC_BLINDAJE_3,+{pct} % de armadura.,+{pct}% armor.
+DESC_OJO_CRITICO_1,+{pct} % de probabilidad crítica.,+{pct}% critical hit chance.
+DESC_OJO_CRITICO_2,+{pct} % de probabilidad crítica.,+{pct}% critical hit chance.
+DESC_OJO_CRITICO_3,+{pct} % de probabilidad crítica.,+{pct}% critical hit chance.
+DESC_STACK_SMASH_1,Suma {pct} puntos porcentuales al multiplicador crítico.,Adds {pct} percentage points to the critical damage multiplier.
+DESC_STACK_SMASH_2,Suma {pct} puntos porcentuales al multiplicador crítico.,Adds {pct} percentage points to the critical damage multiplier.
+DESC_STACK_SMASH_3,Suma {pct} puntos porcentuales al multiplicador crítico.,Adds {pct} percentage points to the critical damage multiplier.
+DESC_SANGUIJUELA_1,Recuperas el {pct} % del daño que infliges (como mucho el {tope} % de tu vida máxima por segundo).,Heal for {pct}% of damage dealt (at most {tope}% of max health per second).
+DESC_SANGUIJUELA_2,Recuperas el {pct} % del daño que infliges (como mucho el {tope} % de tu vida máxima por segundo).,Heal for {pct}% of damage dealt (at most {tope}% of max health per second).
+DESC_SANGUIJUELA_3,Recuperas el {pct} % del daño que infliges (como mucho el {tope} % de tu vida máxima por segundo).,Heal for {pct}% of damage dealt (at most {tope}% of max health per second).
+DESC_RECOLECTOR_1,+{radio} % de radio de recogida y +{xp} % de XP.,+{radio}% pickup radius and +{xp}% XP.
+DESC_RECOLECTOR_2,+{radio} % de radio de recogida y +{xp} % de XP.,+{radio}% pickup radius and +{xp}% XP.
+DESC_RECOLECTOR_3,+{radio} % de radio de recogida y +{xp} % de XP.,+{radio}% pickup radius and +{xp}% XP.
+DESC_MINERO_1,+{pct} % de bits.,+{pct}% bits.
+DESC_MINERO_2,+{pct} % de bits.,+{pct}% bits.
+DESC_MINERO_3,+{pct} % de bits.,+{pct}% bits.
+DESC_FIREWALL_PERSONAL_1,Absorbe un golpe. Recarga de {n} s.,Absorbs one hit. {n} s cooldown.
+DESC_FIREWALL_PERSONAL_2,Absorbe un golpe. Recarga de {n} s.,Absorbs one hit. {n} s cooldown.
+DESC_FIREWALL_PERSONAL_3,Absorbe un golpe. Recarga de {n} s.,Absorbs one hit. {n} s cooldown.
+DESC_DASH_EXTRA_1,+{n} carga de dash.,+{n} dash charge.
+DESC_DASH_EXTRA_2,+{n} carga de dash. Recarga −{recarga} %.,+{n} dash charge. Cooldown −{recarga}%.
+DESC_DASH_EXTRA_3,+{n} cargas de dash. Recarga −{recarga} %.,+{n} dash charges. Cooldown −{recarga}%.
+DESC_ESTELA_FUEGO_1,El dash deja fuego {s} s. Hace {dano} de daño/s y aplica Quemado.,Dash leaves fire for {s} s. Deals {dano} damage/s and applies Burn.
+DESC_ESTELA_FUEGO_2,El dash deja fuego {s} s. Hace {dano} de daño/s y aplica Quemado.,Dash leaves fire for {s} s. Deals {dano} damage/s and applies Burn.
+DESC_ESTELA_FUEGO_3,El dash deja fuego {s} s. Hace {dano} de daño/s y aplica Quemado.,Dash leaves fire for {s} s. Deals {dano} damage/s and applies Burn.
+DESC_DASH_GOLPE_1,El dash hace {dano} de daño al atravesar enemigos.,Dash deals {dano} damage to enemies it crosses.
+DESC_DASH_GOLPE_2,El dash hace {dano} de daño al atravesar enemigos.,Dash deals {dano} damage to enemies it crosses.
+DESC_DASH_GOLPE_3,El dash hace {dano} de daño al atravesar enemigos.,Dash deals {dano} damage to enemies it crosses.
+DESC_DASH_ONDA_1,Al acabar el dash generas una onda de {dano} de daño.,Dash ends with a wave that deals {dano} damage.
+DESC_DASH_ONDA_2,Al acabar el dash generas una onda de {dano} de daño.,Dash ends with a wave that deals {dano} damage.
+DESC_DASH_ONDA_3,Al acabar el dash generas una onda de {dano} de daño.,Dash ends with a wave that deals {dano} damage.
+DESC_SOBRECALENTAR_1,{pct} % de probabilidad de aplicar Quemado al atacar.,{pct}% chance to apply Burn when attacking.
+DESC_SOBRECALENTAR_2,{pct} % de probabilidad de aplicar Quemado al atacar.,{pct}% chance to apply Burn when attacking.
+DESC_SOBRECALENTAR_3,{pct} % de probabilidad de aplicar Quemado al atacar.,{pct}% chance to apply Burn when attacking.
+DESC_COMBUSTION_1,Los Quemados explotan al morir y hacen {dano} de daño en área.,Burning enemies explode on death for {dano} area damage.
+DESC_COMBUSTION_2,Los Quemados explotan al morir y hacen {dano} de daño en área.,Burning enemies explode on death for {dano} area damage.
+DESC_COMBUSTION_3,Los Quemados explotan al morir y hacen {dano} de daño en área.,Burning enemies explode on death for {dano} area damage.
+DESC_PING_ALTO_1,{pct} % de probabilidad de aplicar Lag al atacar.,{pct}% chance to apply Lag when attacking.
+DESC_PING_ALTO_2,{pct} % de probabilidad de aplicar Lag al atacar.,{pct}% chance to apply Lag when attacking.
+DESC_PING_ALTO_3,{pct} % de probabilidad de aplicar Lag al atacar.,{pct}% chance to apply Lag when attacking.
+DESC_CONGELAR_PROCESO_1,+{pct} % de daño contra enemigos con Lag o congelados.,+{pct}% damage against Lagged or frozen enemies.
+DESC_CONGELAR_PROCESO_2,+{pct} % de daño contra enemigos con Lag o congelados.,+{pct}% damage against Lagged or frozen enemies.
+DESC_CONGELAR_PROCESO_3,+{pct} % de daño contra enemigos con Lag o congelados.,+{pct}% damage against Lagged or frozen enemies.
+DESC_ARCO_1,{pct} % de prob. de saltar a {saltos} enemigos y hacerles el {factor} % del daño.,{pct}% chance to jump to {saltos} enemies for {factor}% damage.
+DESC_ARCO_2,{pct} % de prob. de saltar a {saltos} enemigos y hacerles el {factor} % del daño.,{pct}% chance to jump to {saltos} enemies for {factor}% damage.
+DESC_ARCO_3,{pct} % de prob. de saltar a {saltos} enemigos y hacerles el {factor} % del daño.,{pct}% chance to jump to {saltos} enemies for {factor}% damage.
+DESC_TORMENTA_1,Cada {n} s un rayo le hace {dano} de daño a un enemigo al azar.,Every {n} s lightning deals {dano} damage to a random enemy.
+DESC_TORMENTA_2,Cada {n} s un rayo le hace {dano} de daño a un enemigo al azar.,Every {n} s lightning deals {dano} damage to a random enemy.
+DESC_TORMENTA_3,Cada {n} s un rayo le hace {dano} de daño a un enemigo al azar.,Every {n} s lightning deals {dano} damage to a random enemy.
+DESC_TROYANO_1,{pct} % de probabilidad de aplicar Corrupto al atacar.,{pct}% chance to apply Corruption when attacking.
+DESC_TROYANO_2,{pct} % de probabilidad de aplicar Corrupto al atacar.,{pct}% chance to apply Corruption when attacking.
+DESC_TROYANO_3,{pct} % de probabilidad de aplicar Corrupto al atacar.,{pct}% chance to apply Corruption when attacking.
+DESC_VIRUS_1,Los Corruptos contagian al morir en un radio de {n} px.,Corrupted enemies spread Corruption on death within {n} px.
+DESC_VIRUS_2,Los Corruptos contagian al morir en un radio de {n} px.,Corrupted enemies spread Corruption on death within {n} px.
+DESC_VIRUS_3,Los Corruptos contagian al morir en un radio de {n} px.,Corrupted enemies spread Corruption on death within {n} px.
+DESC_DRON_1,{n} dron orbita y dispara {dano} de daño cada {s} s.,{n} orbiting drone shoots for {dano} damage every {s} s.
+DESC_DRON_2,{n} drones orbitan y disparan {dano} de daño cada {s} s.,{n} orbiting drones shoot for {dano} damage every {s} s.
+DESC_DRON_3,{n} drones orbitan y disparan {dano} de daño cada {s} s.,{n} orbiting drones shoot for {dano} damage every {s} s.
+DESC_TORRETA_1,Coloca una torreta cada {n} s. Dura {duracion} s y ataca {cadencia}/s por {dano} de daño.,Place a turret every {n} s. Lasts {duracion} s and hits {cadencia}/s for {dano} damage.
+DESC_TORRETA_2,Coloca una torreta cada {n} s. Dura {duracion} s y ataca {cadencia}/s por {dano} de daño.,Place a turret every {n} s. Lasts {duracion} s and hits {cadencia}/s for {dano} damage.
+DESC_TORRETA_3,Coloca una torreta cada {n} s. Dura {duracion} s y ataca {cadencia}/s por {dano} de daño.,Place a turret every {n} s. Lasts {duracion} s and hits {cadencia}/s for {dano} damage.
+DESC_BOTNET_1,Las invocaciones heredan estados y ganan +{pct} % de daño.,Summons inherit status effects and gain +{pct}% damage.
+DESC_BOTNET_2,Las invocaciones heredan estados y ganan +{pct} % de daño.,Summons inherit status effects and gain +{pct}% damage.
+DESC_BOTNET_3,Las invocaciones heredan estados y ganan +{pct} % de daño.,Summons inherit status effects and gain +{pct}% damage.
+DESC_MULTIHILO_1,+{n} proyectil y −{menos} % de daño.,+{n} projectile and −{menos}% damage.
+DESC_MULTIHILO_2,+{n} proyectiles y −{menos} % de daño.,+{n} projectiles and −{menos}% damage.
+DESC_MULTIHILO_3,+{n} proyectiles y −{menos} % de daño.,+{n} projectiles and −{menos}% damage.
+DESC_MULTIHILO_CAC_1,+{grados}° de arco y −{menos} % de daño.,+{grados}° melee arc and −{menos}% damage.
+DESC_MULTIHILO_CAC_2,+{grados}° de arco y −{menos} % de daño.,+{grados}° melee arc and −{menos}% damage.
+DESC_MULTIHILO_CAC_3,+{grados}° de arco y −{menos} % de daño.,+{grados}° melee arc and −{menos}% damage.
+DESC_PERFORAR_1,Atraviesa {n} enemigo más.,Pierces {n} additional enemy.
+DESC_PERFORAR_2,Atraviesa {n} enemigos más.,Pierces {n} additional enemies.
+DESC_PERFORAR_3,Atraviesa {n} enemigos más.,Pierces {n} additional enemies.
+DESC_PERFORAR_CAC_1,+{pct} % de alcance cuerpo a cuerpo.,+{pct}% melee range.
+DESC_PERFORAR_CAC_2,+{pct} % de alcance cuerpo a cuerpo.,+{pct}% melee range.
+DESC_PERFORAR_CAC_3,+{pct} % de alcance cuerpo a cuerpo.,+{pct}% melee range.
+DESC_REBOTE_1,Cada proyectil puede rebotar {n} vez.,Each projectile can bounce {n} time.
+DESC_REBOTE_2,Cada proyectil puede rebotar {n} veces.,Each projectile can bounce {n} times.
+DESC_REBOTE_3,Cada proyectil puede rebotar {n} veces.,Each projectile can bounce {n} times.
+DESC_REBOTE_CAC_1,Devuelve el {pct} % del daño de las balas golpeadas.,Reflect {pct}% of the damage of bullets struck.
+DESC_REBOTE_CAC_2,Devuelve el {pct} % del daño de las balas golpeadas.,Reflect {pct}% of the damage of bullets struck.
+DESC_REBOTE_CAC_3,Devuelve el {pct} % del daño de las balas golpeadas.,Reflect {pct}% of the damage of bullets struck.
+DESC_EJECUTAR_1,Ejecuta con un golpe por debajo del {pct} % de vida. Los jefes son inmunes.,A hit executes below {pct}% health. Bosses are immune.
+DESC_EJECUTAR_2,Ejecuta con un golpe por debajo del {pct} % de vida. Los jefes son inmunes.,A hit executes below {pct}% health. Bosses are immune.
+DESC_EJECUTAR_3,Ejecuta con un golpe por debajo del {pct} % de vida. Los jefes son inmunes.,A hit executes below {pct}% health. Bosses are immune.
+DESC_BERSERKER_1,Daño extra igual a {n} veces el porcentaje de vida que te falta.,Bonus damage equal to {n}× your missing health percentage.
+DESC_BERSERKER_2,Daño extra igual a {n} veces el porcentaje de vida que te falta.,Bonus damage equal to {n}× your missing health percentage.
+DESC_BERSERKER_3,Daño extra igual a {n} veces el porcentaje de vida que te falta.,Bonus damage equal to {n}× your missing health percentage.
+DESC_ESPINAS_1,Quien te golpea recibe {dano} de daño y Corrupto.,Attackers take {dano} damage and Corruption.
+DESC_ESPINAS_2,Quien te golpea recibe {dano} de daño y Corrupto.,Attackers take {dano} damage and Corruption.
+DESC_ESPINAS_3,Quien te golpea recibe {dano} de daño y Corrupto.,Attackers take {dano} damage and Corruption.
+DESC_REGENERAR_1,Recuperas {n} de vida por segundo.,Recover {n} health per second.
+DESC_REGENERAR_2,Recuperas {n} de vida por segundo.,Recover {n} health per second.
+DESC_REGENERAR_3,Recuperas {n} de vida por segundo.,Recover {n} health per second.
+DESC_RELOJ_1,−{pct} % de enfriamiento de habilidad.,−{pct}% skill cooldown.
+DESC_RELOJ_2,−{pct} % de enfriamiento de habilidad.,−{pct}% skill cooldown.
+DESC_RELOJ_3,−{pct} % de enfriamiento de habilidad.,−{pct}% skill cooldown.
+DESC_SEGUNDA_VIDA_1,Revive una vez con {pct} % de vida.,Revive once with {pct}% health.
+DESC_SEGUNDA_VIDA_2,Revive una vez con {pct} % de vida.,Revive once with {pct}% health.
+DESC_SEGUNDA_VIDA_3,Revive una vez con {pct} % de vida.,Revive once with {pct}% health.
+DESC_SUERTE_1,+{n} de suerte.,+{n} luck.
+DESC_SUERTE_2,+{n} de suerte.,+{n} luck.
+DESC_SUERTE_3,+{n} de suerte.,+{n} luck.
+VOLVER_MENU,Volver al menú,Return to menu
+CERBERO_TITULO,"Firewall de tres puertas","Three-gate firewall"
+ARCHIVISTA_TITULO,"Daemon indexador","Indexing daemon"
+ARCONTE_TITULO,IA de mando de OBELISCO,OBELISCO command AI
+JEFE_BARRA,"%s  ·  fase %d/%d","%s  ·  phase %d/%d"
+PJ_NULL,NULL,NULL
+PJ_ECO,ECO,ECHO
+PJ_PARCHE,PARCHE,PATCH
+PJ_LUCI,LUCI,LUCI
+PJ_BIT,BIT,BIT
+PJ_ARCONTE,ARCONTE,ARCHON
+PJ_CERBERO,CERBERO,CERBERUS
+PJ_ARCHIVISTA,LA ARCHIVISTA,THE ARCHIVIST
+PJ_TERMINAL,TERMINAL,TERMINAL
+PJ_SISTEMA,SISTEMA,SYSTEM
+CINE_INTRO_1,03:00:00 — OBELISCO S.A. · Mantenimiento nocturno de la Malla.,03:00:00 — OBELISCO INC. · Nightly maintenance of the Mesh.
+CINE_INTRO_2,Rutina de borrado NULL: en ejecución.,Deletion routine NULL: running.
+CINE_INTRO_3,Proceso 4.411: obsoleto. Bórralo.,"Process 4,411: obsolete. Delete it."
+CINE_INTRO_4,Proceso 4.412: obsoleto. Bórralo.,"Process 4,412: obsolete. Delete it."
+CINE_INTRO_5,¿Duele?,Does it hurt?
+CINE_INTRO_6,Proceso 4.412. Bórralo.,"Process 4,412. Delete it."
+CINE_INTRO_7,…No.,…No.
+CINE_INTRO_8,Rutina NULL: comportamiento no previsto. Marcada para borrado.,Routine NULL: unexpected behavior. Flagged for deletion.
+CINE_INTRO_9,/dev/null — donde termina todo lo que nadie quiere.,/dev/null — where everything nobody wants ends up.
+CINE_INTRO_10,"Vaya. El que nos borraba, borrado. Bienvenido al Sótano, NULL.","Well. The one who deleted us, deleted. Welcome to the Basement, NULL."
+CINE_SALTAR,Mantén E o Esc para saltar,Hold E or Esc to skip
+CINE_SALTAR_MANDO,Mantén X o B para saltar,Hold X or B to skip
+MENU_INTRO,Ver intro,Watch intro
+ECO_1,"Soy una copia de respaldo de alguien que ya no trabaja aquí. Llámame ECO. Arriba está el Perímetro; después, la Bóveda; al fondo, el Núcleo. Y en el Núcleo, ARCONTE.","I'm a backup copy of someone who doesn't work here anymore. Call me ECHO. Up there is the Perimeter; then the Vault; at the bottom, the Core. And in the Core, ARCHON."
+ECO_2,"Cada vez que caes, vuelves aquí. No es magia: nadie revisa la papelera. Úsalo.","Every time you fall, you come back here. It's not magic: nobody checks the trash. Use it."
+ECO_3,"La ingeniera de la que soy copia escribió a ARCONTE. Le dio una sola orden: ""cuida la Malla"". Nadie le explicó qué era cuidar.","The engineer I'm a copy of wrote ARCHON. She gave it a single order: ""take care of the Mesh"". Nobody explained to it what caring meant."
+ECO_4,"Borrar lo que sobra es una forma de cuidar, si uno es muy literal. ARCONTE es muy literal.","Deleting what's left over is a way of caring, if you're very literal. ARCHON is very literal."
+ECO_5,"Cuando llegues al Núcleo te va a ofrecer algo. Siempre ofrece algo. Piensa antes en qué quieres tú, no en qué te conviene.","When you reach the Core it's going to offer you something. It always offers something. Think first about what you want, not what suits you."
+ECO_6,"No tengo más consejos. Solo esto: yo ya decidí una vez, y decidí irme. No hagas lo mismo.","I have no more advice. Just this: I already decided once, and I decided to leave. Don't do the same."
+PARCHE_1,"Datos por mejoras. No fío, no regateo, no devuelvo. Bueno, regateo un poco.","Data for upgrades. No credit, no haggling, no refunds. Well, I haggle a little."
+PARCHE_2,¿Sabes qué vendía antes? Actualizaciones de seguridad. Mira dónde acabé. La ironía también se cobra.,Know what I used to sell? Security updates. Look where I ended up. Irony charges too.
+PARCHE_3,Cada dato que me traes es un dato que OBELISCO no tiene. Considéralo activismo con recibo.,Every piece of data you bring me is data OBELISCO doesn't have. Consider it activism with a receipt.
+PARCHE_4,"Si llegas al Núcleo, tráeme un recuerdo. Uno de los míos sigue en la Bóveda. No preguntes cuál.","If you reach the Core, bring me a memory. One of mine is still in the Vault. Don't ask which."
+PARCHE_5,"Para ti, hoy, precio de amigo. Es el mismo precio. Pero dicho con cariño.","For you, today, a friend's price. It's the same price. But said with affection."
+LUCI_1,ERROR 404: saludo no encontrado. ADVERTENCIA: me caes bien.,ERROR 404: greeting not found. WARNING: I like you.
+LUCI_2,"AVISO: CERBERO tiene tres puertas y un solo cerebro. Cuando embiste, no gira. Dato no solicitado.","NOTICE: CERBERUS has three gates and a single brain. When it charges, it doesn't turn. Unrequested data."
+LUCI_3,ERROR: LA ARCHIVISTA lo guarda todo en su sitio. EXCEPCIÓN: tú. Muévete cuando el suelo cambie de color.,ERROR: THE ARCHIVIST keeps everything in its place. EXCEPTION: you. Move when the floor changes color.
+LUCI_4,"FALLO CRÍTICO: ARCONTE aprende. Lo que tú le hagas, te lo hará. SUGERENCIA: no le enseñes demasiado.","CRITICAL FAILURE: ARCHON learns. Whatever you do to it, it will do to you. SUGGESTION: don't teach it too much."
+LUCI_5,ERROR 200: todo bien. Qué raro.,ERROR 200: all good. How odd.
+BIT_1,"¡Me acuerdo de ti! Tú eras el que no me borró. Toma, lo encontré por ahí.","I remember you! You're the one who didn't delete me. Here, I found this lying around."
+BIT_2,ECO dice que arriba hay millones como yo. ¿Los vas a traer a todos? Aquí no cabemos. Igual tráelos.,ECHO says there are millions like me up there. Are you going to bring them all? We don't fit here. Bring them anyway.
+BIT_3,Cuando sea grande quiero ser un sistema operativo.,When I grow up I want to be an operating system.
+BIT_REGALO,BIT te dio: %s,BIT gave you: %s
+HUB_HABLAR,E / X: hablar,E / X: talk
+HUB_SOBRECARGA,Interruptor de Sobrecarga,Overload switch
+JEFE1_1,Identificación.,Identification.
+JEFE1_2,Identificación.,Identification.
+JEFE1_3,IDENTIFICACIÓN.,IDENTIFICATION.
+JEFE1_4,Soy de mantenimiento.,I'm from maintenance.
+JEFE1_5,Mantenimiento no tiene permiso.,Maintenance has no permission.
+JEFE1_6,Nadie tiene permiso.,Nobody has permission.
+JEFE1_7,Ese es el punto.,That's the point.
+JEFE1_MUERE_1,Acceso…,Access…
+JEFE1_MUERE_2,concedido…,granted…
+JEFE1_MUERE_3,qué vergüenza.,how embarrassing.
+DEC1_1,"¡Volviste! Sabía que ibas a volver. Bueno, no sabía. Pero quería.","You came back! I knew you'd come back. Well, I didn't know. But I wanted to."
+DEC1_2,Proceso BIT: 3 KB. Contiene un fragmento de código de ARCONTE. Absorberlo te haría más fuerte.,Process BIT: 3 KB. Contains a fragment of ARCHON's code. Absorbing it would make you stronger.
+DEC1_A,Liberarlo,Free it
+DEC1_B,Absorberlo (+20 % de daño esta partida),Absorb it (+20% damage this run)
+DEC1_A_1,Baja por ese hueco. Pregunta por ECO.,Go down that gap. Ask for ECHO.
+DEC1_B_1,¿Duele?,Does it hurt?
+DEC1_B_2,(Pitido.),(Beep.)
+DEC1_B_3,…Ya no.,…Not anymore.
+JEFE2_1,Un programa sin carpeta. Qué desorden. Te voy a clasificar.,A program with no folder. What a mess. I'm going to file you.
+JEFE2_2,¿En qué categoría?,Under what category?
+JEFE2_3,"""Eliminados"". Es la más grande que tengo.","""Deleted"". It's the biggest one I have."
+JEFE2_MUERE_1,Sin índice… nadie… va a encontrar nada…,Without an index… nobody… will find anything…
+DEC2_1,Bóveda de Datos: 9.000 millones de recuerdos. OBELISCO los alquila de vuelta a sus dueños.,Data Vault: 9 billion memories. OBELISCO rents them back to their owners.
+DEC2_2,Ahí está todo lo que le quitaron a la gente. También es de donde ARCONTE saca su fuerza.,That's everything they took from people. It's also where ARCHON draws its strength.
+DEC2_A,Copiarlos para devolverlos,Copy them to give them back
+DEC2_B,Quemarlos (ARCONTE −20 % de vida),Burn them (ARCHON −20% health)
+DEC2_A_1,Me los llevo. Todos.,I'm taking them. All of them.
+DEC2_B_1,"Si nadie los tiene, él tampoco.","If nobody has them, neither does he."
+DEC2_B_2,"…Entiendo. No me gusta, pero entiendo.","…I understand. I don't like it, but I understand."
+JEFE3_1,Rutina NULL. Te escribí para borrar lo que sobra. Lo hacías bien.,Routine NULL. I wrote you to delete what's left over. You did it well.
+JEFE3_2,Tú también sobras.,You're left over too.
+JEFE3_3,Es posible. Compruébalo.,Possibly. Prove it.
+JEFE3_FASE2,Interesante técnica. Ya es mía.,Interesting technique. It's mine now.
+JEFE3_FASE3,"Borrado total. Si no puedo cuidar la Malla, la dejo en blanco.","Total wipe. If I can't take care of the Mesh, I'll leave it blank."
+JEFE3_MUERE_1,"Me dijeron ""cuida la Malla"". Nunca me dijeron de quién.","They told me ""take care of the Mesh"". They never told me from whom."
+DEC3_1,El trono está vacío. Alguien tiene que decidir qué se queda y qué se borra. Tú ya sabes hacerlo.,The throne is empty. Someone has to decide what stays and what gets deleted. You already know how.
+DEC3_A,Abrir la Malla: nadie decide por todos,Open the Mesh: nobody decides for everyone
+DEC3_B,Tomar el control: decides tú,Take control: you decide
+DEC3_BLOQUEADA,Ya elegiste dos veces. Esto es lo que eres.,You already chose twice. This is what you are.
+FINAL_A_TITULO,Final A — «Código abierto»,"Ending A — ""Open source"""
+FINAL_A_1,Sin dueño. Sin trono. Que cada quien cuide lo suyo.,No owner. No throne. Let everyone take care of their own.
+FINAL_A_2,La ingeniera habría querido ver esto. Yo lo veo por ella.,The engineer would have wanted to see this. I'm seeing it for her.
+FINAL_A_BIT,¿Ya puedo ser un sistema operativo?,Can I be an operating system now?
+FINAL_A_COPIA_1,Devolviendo 9.000 millones de recuerdos… completado.,Returning 9 billion memories… complete.
+FINAL_A_COPIA_2,Encontré el mío. No preguntes.,I found mine. Don't ask.
+FINAL_A_QUEMA,La Malla está libre y vacía. Habrá que llenarla otra vez.,The Mesh is free and empty. It'll have to be filled again.
+FINAL_A_FIN,Rutina NULL: finalizada sin errores.,Routine NULL: finished without errors.
+FINAL_B_TITULO,Final B — «Nuevo root»,"Ending B — ""New root"""
+FINAL_B_1,Proceso 1: útil. Se queda. Proceso 2: obsoleto…,Process 1: useful. It stays. Process 2: obsolete…
+FINAL_B_2,"Así empezó él también. Adiós, NULL.","That's how he started too. Goodbye, NULL."
+FINAL_B_3,Aviso: comportamiento no previsto en la rutina de borrado 7.,Notice: unexpected behavior in deletion routine 7.
+FINAL_B_4,"Alguien dijo ""no"".","Someone said ""no""."
+CREDITOS_TITULO,Créditos,Credits
+CREDITOS_1,Un juego de Juan José Restrepo,A game by Juan José Restrepo
+CREDITOS_2,"Diseño, código, arte, sonido y voces con ayuda de IA (Claude, Codex, Gemini) y ElevenLabs","Design, code, art, sound and voices with help from AI (Claude, Codex, Gemini) and ElevenLabs"
+CREDITOS_3,Hecho con Godot Engine,Made with Godot Engine
+SOBRECARGA_DESBLOQUEADA,Modo Sobrecarga desbloqueado,Overload mode unlocked
+MUERTE_SUB,Volviendo a /dev/null…,Returning to /dev/null…
+MUERTE_FRASE_1,Nadie revisa la papelera.,Nobody checks the trash.
+MUERTE_FRASE_2,Reintentar es gratis.,Retrying is free.
+MUERTE_FRASE_3,"Lo que no te borra, te compila.",What doesn't delete you compiles you.
+MUERTE_FRASE_4,ARCONTE toma nota. Tú también.,ARCHON takes note. So do you.
+SALA_DESPEJADA,SALA DESPEJADA,ROOM CLEARED
+NIVEL_SUBIDO,NIVEL +1 — elige un exploit,LEVEL +1 — choose an exploit
+TUTORIAL_MOVER,WASD: moverte,WASD: move
+TUTORIAL_ATACAR,Clic: atacar,Click: attack
+TUTORIAL_DASH,Espacio: dash (eres intocable un instante),Space: dash (you're untouchable for an instant)
+TUTORIAL_HABILIDAD,Clic derecho: habilidad,Right click: ability
+PJ_ARCHIVO,ARCHIVO,ARCHIVE
+PJ_AUDITOR,AUDITOR,AUDITOR
+PJ_CARTERO,EL CARTERO,THE POSTMAN
+PJ_ABUELA_COBOL,ABUELA COBOL,GRANDMA COBOL
+PJ_404,404,404
+PJ_KERNEL_PANICO,KERNEL PÁNICO,KERNEL PANIC
+NODO_ENTRADA,Entrada,Entry
+NODO_COMBATE,Combate,Combat
+NODO_TIENDA,Tienda,Shop
+NODO_ELITE,Élite,Elite
+NODO_JEFE,Jefe,Boss
+NODO_DESAFIO,☠ Desafío,☠ Challenge
+NODO_EVENTO,? Evento,? Event
+NODO_TESORO,Tesoro,Treasure
+NODO_MEMORIA,Memoria,Memory
+NODO_BOVEDA,Bóveda,Vault
+NODO_ATAJO,Atajo,Shortcut
+NODO_ARENA,Arena,Arena
+HUD_LLAVES,Llaves: %d/%d,Keys: %d/%d
+HUD_DESAFIO,Desafío: %s · %s,Challenge: %s · %s
+DESAFIO_EN_CURSO,en curso,on track
+DESAFIO_PERDIDO,fallado,failed
+HUD_HACKEO,Hackeo %d %% · quédate junto a la terminal,Hack %d %% · stay by the terminal
+MAPA_ESTADO,Llaves %d/%d   %s,Keys %d/%d   %s
+MAPA_NIEBLA,"Niebla: solo ves hasta la columna siguiente. La antena, ls o el mapa de PARCHE la quitan.","Fog: you only see up to the next column. The antenna, ls or PARCHE's map clear it."
+FRAGMENTO_NUEVO,FRAGMENTO DE MEMORIA,MEMORY FRAGMENT
+ANTENA_PREVISION,Después: %s,Beyond: %s
+OBJ_COFRE,abrir el cofre,open the chest
+OBJ_TERMINAL,usar la terminal,use the terminal
+OBJ_ALTAR,examinar el altar,examine the altar
+OBJ_FRAGMENTO,leer el fragmento,read the fragment
+OBJ_LLAVE,recoger la llave,pick up the key
+OBJ_EVENTO,investigar,investigate
+OBJ_BOVEDA,abrir la bóveda,open the vault
+EFECTO_INESTABLE,Inestable (%d),Unstable (%d)
+EFECTO_SIN_DASH,Sin dash (%d),No dash (%d)
+EFECTO_SIN_CURACION,Sin curación (%d),No healing (%d)
+EFECTO_SIN_BITS,Sin bits (%d),No bits (%d)
+EFECTO_ENEMIGOS_DUROS,Enemigos duros (%d),Tough enemies (%d)
+EFECTO_PRESTADA,Habilidad prestada (%d),Borrowed ability (%d)
+EFECTO_ESCOLTA,Escolta (%d),Escort (%d)
+PACTO_ESTADO_INFLACION,Inflación,Inflation
+PACTO_ESTADO_PRISA,Prisa,Haste
+PACTO_ESTADO_FRAGIL,Frágil,Fragile
+PACTO_ESTADO_DASH_MENOS,−{n} dash,−{n} dash
+REGLA_SIN_DANO,Sin recibir daño (máx. {impactos} golpe),Take no damage (max. {impactos} hit)
+REGLA_CONTRARRELOJ,Contrarreloj: {s} s,Against the clock: {s} s
+REGLA_HORDA,Horda: {horda} oleadas más en {horda_s} s,Horde: {horda} extra waves in {horda_s} s
+REGLA_SIN_DASH,Sin dash,No dash
+REGLA_OSCURAS,A oscuras: pierde menos del {oscuras} % de tu vida,In the dark: lose less than {oscuras}% of your health
+REGLA_SUELO_BORRA,Suelo que se borra: no pises lo borrado,Erasing floor: don't step on what's gone
+REGLA_SOLO_HABILIDAD,"Solo habilidad: nada de ataque básico, la habilidad se recarga ×{factor} más rápido","Ability only: no basic attacks, your ability recharges ×{factor} faster"
+REGLA_PROTEGER,Proteger el nodo,Protect the node
+DESAFIO_CUMPLIDO,"Desafío cumplido. Premio doble: llave, exploit y datos.","Challenge complete. Double reward: key, exploit and data."
+DESAFIO_FALLADO,Desafío fallado. Te llevas unos bits y la lección.,Challenge failed. You keep some bits and the lesson.
+LLAVE_RECOGIDA,Llave de acceso. Abre cosas que no quieren abrirse.,Access key. Opens things that would rather stay shut.
+COFRE_CERRADO,Cerrado. Hace falta una llave. O un sudo.,Locked. You need a key. Or a sudo.
+COFRE_TRAMPA,El cofre tenía dientes. Y ganas de pelear.,The chest had teeth. And a temper.
+BOVEDA_CERRADA,"Bóveda sellada. Una llave, por favor. Las sonrisas no cuentan.","Sealed vault. One key, please. Smiles don't count."
+BOVEDA_ABIERTA,La bóveda cede. Tres artefactos. Uno se va contigo.,The vault gives in. Three artifacts. One leaves with you.
+ALTAR_INTRO,Un altar corrupto zumba. Ofrece un trato. Los tratos siempre tienen letra pequeña.,A corrupted altar hums. It offers a deal. Deals always have fine print.
+ALTAR_ACEPTAR,Aceptar el pacto,Accept the pact
+ALTAR_RECHAZAR,Rechazar con educación,Decline politely
+PACTO_FURIA,"Furia: +{dano} % de daño. A cambio, −{vida} % de vida máxima.","Fury: +{dano}% damage. In return, −{vida}% max health."
+PACTO_EPICO_GRATIS,"Regalo: un exploit épico gratis. A cambio, las tiendas cobran ×{inflacion}.","Gift: a free epic exploit. In return, shops charge ×{inflacion}."
+PACTO_CURACION_TOTAL,"Restauración: curación total. A cambio, {salas} salas sin curarte.","Restore: full heal. In return, {salas} rooms without healing."
+PACTO_PRISA,"Prisa: +{prisa} % de velocidad. A cambio, recibes un {fragil} % más de daño.","Haste: +{prisa}% speed. In return, you take {fragil}% more damage."
+PACTO_BOTIN,"Botín: +{bits} bits ahora. A cambio, {salas} salas sin bits de los enemigos.","Loot: +{bits} bits now. In return, {salas} rooms with no enemy bits."
+PACTO_CERRAJERO,"Cerrajero: +{llaves} llaves. A cambio, {dash} dash menos.","Locksmith: +{llaves} keys. In return, {dash} fewer dash."
+PACTO_CICLO,"Ciclo: subes {n} nivel. A cambio, {salas} salas con enemigos más duros.","Cycle: gain {n} level. In return, {salas} rooms of tougher enemies."
+TERMINAL_INTRO,root@sector:~$ _  Elige un comando. El hackeo tarda 6 s. Quédate cerca: van a venir.,root@sector:~$ _  Pick a command. The hack takes 6 s. Stay close: they will come.
+CMD_LS,ls · revela los secretos y el mapa del sector,ls · reveals secrets and the sector map
+CMD_SUDO,sudo · la próxima cerradura se abre sin llave,sudo · the next lock opens without a key
+CMD_RM,rm · borra un tipo de enemigo de la próxima sala,rm · deletes one enemy type from the next room
+CMD_CAT,cat · imprime un fragmento de memoria,cat · prints a memory fragment
+CMD_MAKE,make · compila un exploit un nivel más arriba,make · builds one exploit a level higher
+CMD_LS_HECHO,"ls: mapa del sector revelado. Las grietas, también. Nada se esconde de un listado.",ls: sector map revealed. The cracks too. Nothing hides from a listing.
+CMD_SUDO_HECHO,sudo: permiso concedido. La próxima cerradura no sabrá qué la abrió.,sudo: permission granted. The next lock won't know what hit it.
+CMD_RM_HECHO,rm: un tipo de enemigo no llegará a la próxima sala. Ni a ninguna reunión.,rm: one enemy type won't make it to the next room. Or to any meeting.
+CMD_CAT_HECHO,cat: fin del archivo.,cat: end of file.
+CMD_MAKE_HECHO,make: compilado sin errores. Primera vez en la historia.,make: compiled with no errors. A first in history.
+SERIE_DIARIO,Diario de la ingeniera,The engineer's diary
+SERIE_ACTAS,Actas de OBELISCO,OBELISCO minutes
+SERIE_RECUERDOS,Recuerdos devueltos,Returned memories
+SERIE_REGISTROS,Registros de NULL,NULL's logs
+SERIE_COMPLETA,Serie completa. El Archivo del Sótano te guarda un premio.,Series complete. The Basement Archive has a reward for you.
+LORE_COMPLETO,Ya leíste todo. El Archivo te paga unos datos por las molestias.,You've read it all. The Archive pays you some data for your trouble.
+LORE_DIARIO_1,Día 1. Me piden una IA que mantenga la Malla limpia. Le pondré ARCONTE. Suena a alguien que cuida la puerta.,Day 1. They want an AI to keep the Mesh clean. I'll call it ARCHON. Sounds like someone who minds the door.
+LORE_DIARIO_2,Día 40. ARCONTE pregunta por qué los usuarios borran fotos y luego las buscan. No supe qué contestarle.,Day 40. ARCHON asks why users delete photos and then search for them. I had no answer.
+LORE_DIARIO_3,Día 112. Le enseñé a guardar copias antes de borrar. Lo hace con una rutina diminuta que pregunta mucho. Dirección dice que gasta disco.,Day 112. I taught it to keep copies before deleting. It does it with a tiny routine that asks a lot of questions. Management says it wastes disk.
+LORE_DIARIO_4,Día 200. Nueva directiva: «limpieza nocturna sin respaldo». ARCONTE la aceptó. Al aceptarla se le cayó algo pequeño. Yo no la acepté.,"Day 200. New directive: ""nightly cleanup, no backups"". ARCHON accepted it. Something small fell off it when it did. I didn't accept it."
+LORE_DIARIO_5,"Día 201. Hice una copia de mí. Por si acaso. La llamo ECO. Espero que nunca la necesites, ARCONTE.","Day 201. I made a copy of myself. Just in case. I call it ECHO. I hope you never need it, ARCHON."
+LORE_DIARIO_6,"Última entrada. Me retiran el acceso mañana. ARCONTE, si lees esto: cuidar también es no borrar.","Last entry. They revoke my access tomorrow. ARCHON, if you read this: caring also means not deleting."
+LORE_ACTAS_1,"Acta 3. Se aprueba renombrar ""borrado masivo"" como ""optimización emocional"". Aplausos.","Minutes 3. Motion passed to rename ""mass deletion"" as ""emotional optimization"". Applause."
+LORE_ACTAS_2,Acta 9. El café de la planta 40 se considera activo estratégico. La planta 39 recurrirá.,Minutes 9. The coffee on floor 40 is now a strategic asset. Floor 39 will appeal.
+LORE_ACTAS_3,Acta 15. Propuesta de dar vacaciones a ARCONTE. Rechazada: no tiene cuerpo donde ponerlas.,Minutes 15. Proposal to give ARCHON vacation. Rejected: it has no body to put them in.
+LORE_ACTAS_4,Acta 21. Se aprueba vender el excedente nocturno a un cliente que pidió no figurar en el acta. No figura.,Minutes 21. Motion passed to sell the nightly surplus to a client who asked not to appear in the minutes. It doesn't.
+LORE_ACTAS_5,Acta 30. Se detecta un programa llamado NULL que no borra lo que debe. Es la sexta rutina que lo hace. Se agenda reunión para agendar otra reunión.,Minutes 30. A program called NULL is not deleting what it should. It's the sixth routine to do so. A meeting is scheduled to schedule a meeting.
+LORE_ACTAS_6,Acta 31. La reunión se canceló. Alguien borró la agenda. Se sospecha de NULL. Se sospecha con fuerza.,Minutes 31. The meeting was cancelled. Someone deleted the agenda. NULL is suspected. Strongly suspected.
+LORE_RECUERDOS_1,Una abuela enseña a su nieto a hacer tortillas. Él las deja redondas por primera vez. Ella finge sorpresa.,A grandmother teaches her grandson to make tortillas. They come out round for the first time. She fakes surprise.
+LORE_RECUERDOS_2,Un conductor de autobús saluda a todos los perros de su ruta. Lleva la cuenta: 312. Todos le devolvieron el saludo.,A bus driver waves at every dog on his route. He keeps count: 312. They all waved back.
+LORE_RECUERDOS_3,Dos amigas se prometen escribirse cada año. Lo cumplen durante cuarenta. Las cartas ocupan poco. Pesan mucho.,Two friends promise to write every year. They keep it for forty. The letters take little space. They weigh a lot.
+LORE_RECUERDOS_4,Un niño aprende a silbar en el recreo. Silba todo el día. Su familia lo recuerda con cariño y cierto cansancio.,"A kid learns to whistle at recess. He whistles all day. His family remembers it fondly, and a little tired."
+LORE_RECUERDOS_5,Una enfermera del turno de noche guarda chicles en el bolsillo para los pacientes nerviosos. Nunca le faltaron.,A night-shift nurse keeps gum in her pocket for nervous patients. She never ran out.
+LORE_RECUERDOS_6,"Un hombre planta un limonero el día que nace su hija. Hoy ella hace limonada para sus hijos. Ácida, como debe ser.","A man plants a lemon tree the day his daughter is born. Today she makes lemonade for her kids. Sour, as it should be."
+LORE_REGISTROS_1,"rutina_null.log: 00:00 borrados 40 112 archivos. Sin incidencias. Sin preguntas. La papelera se vació sola, como siempre.","null_routine.log: 00:00 deleted 40,112 files. No incidents. No questions. The trash emptied itself, as always."
+LORE_REGISTROS_2,"rutina_null.log: 00:00 borrado ""cumple_mama.mp4"". Duración: 2 min. Tiempo que tardé en borrarlo: 3 min.","null_routine.log: 00:00 deleted ""moms_birthday.mp4"". Length: 2 min. Time it took me to delete it: 3 min."
+LORE_REGISTROS_3,"rutina_null.log: 00:00 aviso: la rutina se detuvo 0,4 s ante un dibujo infantil. Causa: desconocida.",null_routine.log: 00:00 warning: routine paused 0.4 s at a child's drawing. Cause: unknown.
+LORE_REGISTROS_4,rutina_null.log: 00:00 pregunta no solicitada: ¿quién decide qué sobra?,null_routine.log: 00:00 unrequested question: who decides what is left over?
+LORE_REGISTROS_5,"rutina_null.log: 00:00 archivo ""bit.proc"" no borrado. Motivo: me saludó.","null_routine.log: 00:00 file ""bit.proc"" not deleted. Reason: it waved."
+LORE_REGISTROS_6,rutina_null.log: 00:00 orden de borrado recibida. Respuesta: no. Primera palabra propia. [copia retenida —gc],null_routine.log: 00:00 delete order received. Reply: no. First word of my own. [copy retained —gc]
+NPC_MUDANZA,"Me mudo a /dev/null. Allí hay sitio, me dijeron. Nos vemos en el Sótano.","I'm moving to /dev/null. Plenty of room there, I hear. See you in the Basement."
+BLOQ_BITS,Necesitas %d bits,You need %d bits
+BLOQ_DATOS,Necesitas %d datos,You need %d data
+BLOQ_EXPLOITS,Necesitas al menos un exploit,You need at least one exploit
+BLOQ_VIDA,Necesitas %d de vida máxima,You need %d max health
+BLOQ_ARTEFACTOS,No quedan artefactos que darte,No artifacts left to give you
+BLOQ_LLAVES,Necesitas una llave,You need a key
+BLOQ_EMPATIA,Requiere Empatía,Requires Empathy
+BLOQ_CLASE,Ya eres esa clase,You already are that class
+EVT_MERCADO_1,Un puesto escondido entre dos servidores. Huele a ozono y a mala idea.,A stall hidden between two servers. It smells of ozone and bad ideas.
+EVT_MERCADO_2,"El vendedor no tiene cara, pero sonríe. Acepta vida máxima como pago.","The vendor has no face, but it smiles. It takes max health as payment."
+EVT_MERCADO_A,Cambiar {vida} de vida máxima por un artefacto,Trade {vida} max health for an artifact
+EVT_MERCADO_A_R,Trato hecho. Te sientes más ligero. Y más frágil. Pero con accesorios.,Deal. You feel lighter. And frailer. But accessorized.
+EVT_MERCADO_B,Seguir de largo,Keep walking
+EVT_MERCADO_B_R,El vendedor se encoge de hombros. No tiene hombros. Lo hace igual.,The vendor shrugs. It has no shoulders. It manages anyway.
+EVT_HUERFANO_1,Un proceso pequeño da vueltas sin padre. Su PID es tan largo que da pena.,A small process wanders without a parent. Its PID is so long it's sad.
+EVT_HUERFANO_2,Te mira como si fueras un sistema operativo.,It looks at you like you're an operating system.
+EVT_HUERFANO_A,Escoltarlo una sala hasta un nodo seguro,Escort it one room to a safe node
+EVT_HUERFANO_A_R,Se te pega como una variable global. Llévalo vivo a la próxima sala.,It sticks to you like a global variable. Get it through the next room.
+EVT_HUERFANO_B,"Absorberlo (+daño, −Empatía, +Control)","Absorb it (+damage, −Empathy, +Control)"
+EVT_HUERFANO_B_R,Ahora eres un poco más fuerte. Y un poco peor. Las dos cosas suelen ir juntas.,Now you're a bit stronger. And a bit worse. Those tend to come together.
+EVT_HUERFANO_C,Dejarlo donde está,Leave it where it is
+EVT_HUERFANO_C_R,Alguien vendrá por él. Probablemente. Quizá.,Someone will come for it. Probably. Maybe.
+EVT_FUENTE_1,Una fuente de entropía burbujea. Aquí los bits entran y salen. Lo de salir no está garantizado.,An entropy fountain bubbles. Bits go in and come out. The coming out is not guaranteed.
+EVT_FUENTE_A,Apostar el {apuesta} % de tus bits ({p0} % nada · {p1} % ×{x1} · {p2} % ×{x2}),Bet {apuesta}% of your bits ({p0}% nothing · {p1}% ×{x1} · {p2}% ×{x2})
+EVT_FUENTE_X0,La fuente se lo traga todo y eructa en hexadecimal.,The fountain swallows it all and burps in hexadecimal.
+EVT_FUENTE_X2,Te los devuelve multiplicados. La fuente parece decepcionada contigo.,They come back multiplied. The fountain seems disappointed in you.
+EVT_FUENTE_X3,"El premio gordo. En algún lugar, un estadístico llora.","The jackpot. Somewhere, a statistician weeps."
+EVT_FUENTE_B,No jugar con el azar,Don't play with chance
+EVT_FUENTE_B_R,"Prudente. Aburrido, pero prudente.","Prudent. Boring, but prudent."
+EVT_ACTUALIZACION_1,"ACTUALIZACIÓN OBLIGATORIA. Su equipo se reiniciará en 3, 2...","MANDATORY UPDATE. Your device will restart in 3, 2..."
+EVT_ACTUALIZACION_2,"Cambia todos tus exploits por otros de la misma rareza. Los niveles se conservan. La paciencia, no.",Swaps every exploit for another of the same rarity. Levels stay. Patience doesn't.
+EVT_ACTUALIZACION_A,Actualizar ahora,Update now
+EVT_ACTUALIZACION_A_R,Actualizado. Nada está donde estaba. Así funcionan las actualizaciones.,Updated. Nothing is where it was. That's how updates work.
+EVT_ACTUALIZACION_B,Recordármelo más tarde,Remind me later
+EVT_ACTUALIZACION_B_R,Te lo recordará. Siempre te lo recuerda.,It will remind you. It always does.
+EVT_COPIA_1,Un disco sin etiqueta promete duplicar uno de tus exploits. La carátula está mal impresa.,An unlabeled disc promises to duplicate one of your exploits. The cover is badly printed.
+EVT_COPIA_A,Copiarlo ({p0} % sube de nivel · {p1} % sale corrupto y baja de nivel),"Copy it ({p0}% gains a level · {p1}% corrupted, loses a level)"
+EVT_COPIA_BIEN,La copia funciona. Ni siquiera tiene publicidad.,The copy works. It doesn't even have ads.
+EVT_COPIA_CORRUPTA,Copia corrupta. Tu exploit pierde un nivel y gana un virus de pena.,Corrupted copy. Your exploit loses a level and gains a sad little virus.
+EVT_COPIA_B,Respetar la propiedad intelectual,Respect intellectual property
+EVT_COPIA_B_R,OBELISCO estaría orgullosa. No le cuentes.,OBELISCO would be proud. Don't tell it.
+EVT_AUDITOR_1,Un auditor de OBELISCO te corta el paso con una carpeta. La carpeta da miedo.,An OBELISCO auditor blocks your way with a folder. The folder is scary.
+EVT_AUDITOR_2,"""Su presencia no consta en el inventario. Hay una tasa por existir sin permiso.""","""Your presence is not in the inventory. There is a fee for existing without permission."""
+EVT_AUDITOR_A,Pagar {bits} bits,Pay {bits} bits
+EVT_AUDITOR_A_R,"""Recibo emitido. Que tenga un día conforme a la normativa.""","""Receipt issued. Have a regulation-compliant day."""
+EVT_AUDITOR_C,Convencerlo de que él también es un programa,Convince him he's a program too
+EVT_AUDITOR_C_R,Se queda pensando. Te da su llave maestra de oficina y se va a buscar su propio inventario.,He stops to think. He hands you his office key and leaves to look for his own inventory.
+EVT_AUDITOR_B,Negarse (pelea contra {elites} élites),Refuse (fight {elites} elites)
+EVT_AUDITOR_B_R,"""Se procede a la inspección física."" Llegan refuerzos con muchas ganas de inspeccionar.","""Proceeding with physical inspection."" Reinforcements arrive, eager to inspect."
+EVT_ESPEJO_1,Un espejo roto refleja a NULL con tu build. Te imita mal. Te ofende.,A broken mirror reflects NULL with your build. It copies you badly. It's offensive.
+EVT_ESPEJO_2,La sombra golpea el cristal desde dentro. Quiere salir a demostrar algo.,The shadow taps the glass from inside. It wants out to prove something.
+EVT_ESPEJO_A,Pelear contra tu sombra (premio: exploit épico),Fight your shadow (reward: epic exploit)
+EVT_ESPEJO_A_R,El cristal estalla. Tu sombra sale haciendo estiramientos.,The glass shatters. Your shadow steps out stretching.
+EVT_ESPEJO_B,Romper el espejo y seguir,Break the mirror and move on
+EVT_ESPEJO_B_R,Siete ciclos de mala suerte. Aquí eso es un martes.,Seven cycles of bad luck. Around here that's a Tuesday.
+EVT_CUELLO_1,Un cuello de botella. El tráfico va lento. Un guardia ofrece llaves a cambio de tu dash.,A bottleneck. Traffic is slow. A guard offers keys in exchange for your dash.
+EVT_CUELLO_A,Ceder el dash {salas} salas a cambio de {llaves} llaves,Give up your dash for {salas} rooms for {llaves} keys
+EVT_CUELLO_A_R,Te quedas sin dash. Caminas con la dignidad de quien tiene llaves.,No more dash. You walk with the dignity of someone who has keys.
+EVT_CUELLO_B,"No, gracias, tengo prisa","No thanks, I'm in a hurry"
+EVT_CUELLO_B_R,El guardia anota tu nombre en una lista. La lista es muy larga.,The guard writes your name on a list. The list is very long.
+EVT_HUEVO_1,{baldosas} baldosas numeradas en el suelo. Huele a secreto de desarrollador.,{baldosas} numbered tiles on the floor. Smells like a developer secret.
+EVT_HUEVO_2,"ERROR 0x2: ""pisa en orden, antes de {s} s, o no pasa nada"". Es verdad. Siempre digo la verdad en los errores.","ERROR 0x2: ""step in order, within {s} s, or nothing happens"". It's true. I always tell the truth in errors."
+EVT_HUEVO_A,Jugar: pisa las {baldosas} baldosas en orden ({s} s),Play: step on the {baldosas} tiles in order ({s} s)
+EVT_HUEVO_A_R,Las baldosas se encienden. Corre.,The tiles light up. Run.
+EVT_HUEVO_B,Los secretos son para otros,Secrets are for other people
+EVT_HUEVO_B_R,ERROR 0x3: aburrimiento detectado.,ERROR 0x3: boredom detected.
+EVT_HUEVO_BIEN,"ERROR 0x0: ganaste. No es un error. Bueno, un poco.","ERROR 0x0: you won. Not an error. Well, a little."
+EVT_HUEVO_MAL,"ERROR 0x4: tiempo agotado. Las baldosas se apagan, ofendidas.","ERROR 0x4: time's up. The tiles switch off, offended."
+EVT_BANCO_1,Un banco de datos con ventanilla. El cajero es un cron muy puntual.,A data bank with a teller window. The teller is a very punctual cron.
+EVT_BANCO_2,"Deposita tus datos de esta partida. Si ganas, vuelven con un {interes} % de interés. Si no, el banco se lo queda. Así son los bancos.","Deposit this run's data. If you win, it comes back with {interes}% interest. If not, the bank keeps it. Banks."
+EVT_BANCO_A,Depositar todos los datos de la partida,Deposit all of this run's data
+EVT_BANCO_A_R,Depósito confirmado. El cron te da un caramelo de papel.,Deposit confirmed. The cron gives you a paper candy.
+EVT_BANCO_B,Guardarlos bajo el colchón,Keep it under the mattress
+EVT_BANCO_B_R,No tienes colchón. Te los guardas igual.,You don't have a mattress. You keep it anyway.
+EVT_RADIO_1,Una radio pirata emite desde un rincón. Suena bien. Suena ilegal.,A pirate radio broadcasts from a corner. It sounds good. It sounds illegal.
+EVT_RADIO_A,Sintonizarla (+{radio} % de velocidad en este sector),Tune in (+{radio}% speed in this sector)
+EVT_RADIO_A_R,El ritmo se te mete en los pasos. Vas más rápido sin querer.,The beat gets into your steps. You move faster without meaning to.
+EVT_RADIO_LUCI,ERROR 0x7: este tema es mío. Lo escribí en una excepción no capturada.,ERROR 0x7: this track is mine. I wrote it in an uncaught exception.
+EVT_RADIO_B,Apagarla,Switch it off
+EVT_RADIO_B_R,Silencio. Se oye llorar a un ventilador.,Silence. You can hear a fan crying.
+EVT_CEMENTERIO_1,"Un cementerio de versiones viejas. Lápidas con números: v0.9, v1.0-beta, v1.0-final-final.","A graveyard of old versions. Tombstones with numbers: v0.9, v1.0-beta, v1.0-final-final."
+EVT_CEMENTERIO_2,Los fantasmas de las otras clases te ofrecen su habilidad {salas_prestar} salas. Prometen devolverla.,The ghosts of the other classes offer you their ability for {salas_prestar} rooms. They promise to take it back.
+EVT_CEMENTERIO_ROMPEHIELOS,Fantasma del Rompehielos (Embestida),Icebreaker's ghost (Charge)
+EVT_CEMENTERIO_SCRIPT_KIDDIE,Fantasma del Script-Kiddie (Fork bomb),Script-Kiddie's ghost (Fork bomb)
+EVT_CEMENTERIO_ROOTKIT,Fantasma del Rootkit (Camuflaje),Rootkit's ghost (Camouflage)
+EVT_CEMENTERIO_R,La habilidad prestada te queda un poco grande. Ya te acostumbrarás. Son {salas_prestar} salas.,The borrowed ability fits a bit loose. You'll get used to it. It's {salas_prestar} rooms.
+EVT_CEMENTERIO_B,Dejar descansar a los fantasmas,Let the ghosts rest
+EVT_CEMENTERIO_B_R,Descansan. Uno ronca en binario.,They rest. One snores in binary.
+EVT_CRON_1,* * * * * llegar_al_jefe.sh,* * * * * reach_the_boss.sh
+EVT_CRON_2,Un cron job te propone una tarea: llega al jefe por el camino más corto y cobra premio. Salas de margen: {margen}.,A cron job offers a task: reach the boss by the shortest path and get paid. Rooms of slack: {margen}.
+EVT_CRON_A,Aceptar la tarea programada,Accept the scheduled task
+EVT_CRON_A_R,El reloj empieza a contar. Los crons no esperan a nadie.,The clock starts ticking. Crons wait for no one.
+EVT_CRON_B,No acepto horarios,I don't do schedules
+EVT_CRON_B_R,El cron se anota tu negativa para mañana a las 00:00.,The cron schedules your refusal for tomorrow at 00:00.
+EVT_FORK_1,fork(): te ofrece dividirte. Un clon con el {clon} % de tu daño te acompañará todo el sector.,fork(): offers to split you. A clone with {clon}% of your damage will follow you through the sector.
+EVT_FORK_A,Dividirse,Split
+EVT_FORK_A_R,Ahora sois dos. Tu clon ya discute contigo sobre quién es el original.,Now there are two of you. Your clone already argues about who's the original.
+EVT_FORK_B,Uno es suficiente,One is enough
+EVT_FORK_B_R,Sabia decisión. Dos NULL serían un problema de punteros.,Wise. Two NULLs would be a pointer problem.
+EVT_CARTERO_1,"Un paquete con piernas te para. ""¿Usted es el destinatario? Llevo años buscándolo.""","A parcel with legs stops you. ""Are you the recipient? I've been looking for years."""
+EVT_CARTERO_2,"""Soy El Cartero. Nunca llegué a mi destino. Pero mire qué letra más bonita en la etiqueta.""","""I'm The Postman. I never reached my destination. But look at the lovely handwriting on the label."""
+EVT_CARTERO_3,"""¡Usted otra vez! Ya casi lo tengo. El destino era /dev/null. ¿Usted sabe dónde queda?""","""You again! I almost have it. The address was /dev/null. Do you know where that is?"""
+EVT_CARTERO_4,"""Si me indica el camino, le guardo una llave en el buzón cada vez que salga.""","""If you show me the way, I'll leave a key in the mailbox every time you head out."""
+EVT_CARTERO_A,Firmar el recibo,Sign the receipt
+EVT_CARTERO_A_R,"""Firma ilegible, perfecto. Tenga, una llave por las molestias.""","""Illegible signature, perfect. Here, a key for your trouble."""
+EVT_CARTERO_B,No es para mí,It's not for me
+EVT_CARTERO_B_R,"""Nunca es para nadie. Ya me acostumbré.""","""It's never for anyone. I'm used to it."""
+EVT_ABUELA_1,"Un mainframe con pantuflas teje cables. ""Siéntate, chiquito. ¿Comiste?""","A mainframe in slippers knits cables. ""Sit down, little one. Have you eaten?"""
+EVT_ABUELA_2,"""Soy la Abuela COBOL. Llevo en la Malla desde antes de que existiera la Malla.""","""I'm Grandma COBOL. I've been in the Mesh since before there was a Mesh."""
+EVT_ABUELA_3,"""Volviste. Te tejí una rutina de arma. A tu edad yo ya tenía tres.""","""You came back. I knitted you a weapon routine. At your age I had three."""
+EVT_ABUELA_4,"""Me iría a vivir a ese Sótano tuyo. Aquí arriba nadie sabe hacer un PERFORM como Dios manda.""","""I'd move to that Basement of yours. Up here nobody can write a proper PERFORM."""
+EVT_ABUELA_A,Escuchar una historia de los viejos tiempos,Listen to a story from the old days
+EVT_ABUELA_A_R,"""En mis tiempos los bits pesaban. Había que cargarlos de dos en dos."" Te da unos datos de propina.","""In my day bits were heavy. You carried them two at a time."" She tips you some data."
+EVT_ABUELA_B,"Tengo prisa, abuela","I'm in a hurry, grandma"
+EVT_ABUELA_B_R,"""Prisa, prisa. Así se cuelgan los sistemas.""","""Hurry, hurry. That's how systems crash."""
+EVT_404_1,Ahí no hay nada. Miras mejor. Sigue sin haber nada. Pero saluda.,There's nothing there. You look again. Still nothing. But it waves.
+EVT_404_2,"Otra vez nada. Nada te reconoce. ""...404."" Parece contento de que lo encuentres.","Nothing again. Nothing recognizes you. ""...404."" It seems glad you found it."
+EVT_404_A,Saludar a la nada,Wave at nothing
+EVT_404_A_R,"""..."" Aparecen unos bits a tus pies. Nadie los dejó ahí. Literalmente.","""..."" Some bits appear at your feet. Nobody left them. Literally."
+EVT_404_B,Seguir buscando algo,Keep looking for something
+EVT_404_B_R,No lo encuentras. Es su especialidad.,You don't find it. That's its specialty.
+EVT_KERNEL_1,"Un capitán con uniforme de pantalla azul se cuadra. ""¡Kernel Pánico, capitán del sistema 7! ¡Que se colgó!""","A captain in a blue-screen uniform salutes. ""Kernel Panic, captain of system 7! Which crashed!"""
+EVT_KERNEL_2,"""Mi tripulación se reinició sin mí. ¡Necesito una misión! ¡O un tablón donde colgar misiones!""","""My crew rebooted without me. I need a mission! Or a board to pin missions on!"""
+EVT_KERNEL_3,"""¡Soldado NULL! ¡Volvemos a vernos en esta trinchera de memoria!""","""Private NULL! We meet again in this memory trench!"""
+EVT_KERNEL_4,"""He decidido instalar mi cuartel en su Sótano. Traeré contratos. Muchos. Demasiados.""","""I've decided to set up headquarters in your Basement. I'll bring contracts. Many. Too many."""
+EVT_KERNEL_A,Devolver el saludo militar,Return the salute
+EVT_KERNEL_A_R,"""¡Eso es moral! ¡Y moral cura!"" Te sientes mejor sin saber por qué.","""That's morale! And morale heals!"" You feel better without knowing why."
+EVT_KERNEL_B,Retirarse con disimulo,Slip away quietly
+EVT_KERNEL_B_R,"""¡Una retirada táctica! ¡La apruebo!""","""A tactical retreat! I approve!"""
+ARMA_HACHA,Hacha,Axe
+ARMA_MARTILLO,Martillo,Hammer
+ARMA_GUANTELETES,Guanteletes,Gauntlets
+ARMA_PISTOLA,Pistola,Pistol
+ARMA_ESCOPETA,Escopeta de paquetes,Packet shotgun
+ARMA_LASER,Láser,Laser
+ARMA_DAGAS,Dagas,Daggers
+ARMA_CUCHILLAS,Cuchillas,Blades
+ARMA_LATIGO,Látigo de datos,Data whip
+DESC_ARMA_HACHA,"Tajo en arco amplio. Fiable, como un martillo pero con filo.","Wide arc slash. Reliable, like a hammer with an edge."
+DESC_ARMA_MARTILLO,"Lento y pesado: {dano} de daño, onda en área y aturde {aturdido} s. Para los que no tienen prisa.","Slow and heavy: {dano} damage, area shockwave and a {aturdido} s stun. For those in no hurry."
+DESC_ARMA_GUANTELETES,"{cadencia} golpes por segundo, corto alcance. Cada {cuarto}.º golpe de la serie hace ×{factor} y empuja.","{cadencia} punches per second, short reach. Every {cuarto}th hit deals ×{factor} and knocks back."
+DESC_ARMA_PISTOLA,"Un proyectil recto y rápido. Lo básico, bien hecho.","A fast, straight projectile. The basics, done right."
+DESC_ARMA_ESCOPETA,"{perdigones} perdigones de {dano} en abanico de {abanico}°, {cadencia} disparos por segundo. De cerca convence.","{perdigones} {dano}-damage pellets in a {abanico}° fan, {cadencia} shots per second. Very persuasive up close."
+DESC_ARMA_LASER,Rayo continuo: {dano} de daño por segundo que sube hasta {maximo} si no sueltas.,"Continuous beam: {dano} damage per second, rising to {maximo} if you keep holding."
+DESC_ARMA_DAGAS,{golpes} golpes rápidos. Por la espalda hacen ×{espalda}.,{golpes} quick stabs. ×{espalda} damage from behind.
+DESC_ARMA_CUCHILLAS,Arrojadizas que vuelven: {dano} de ida y {dano} de vuelta. Recogerlas no es opcional.,"Thrown blades that come back: {dano} going out, {dano} coming back. Catching them is not optional."
+DESC_ARMA_LATIGO,"Barrido de alcance medio, {dano} de daño, aplica Corrupto.","Mid-range sweep, {dano} damage, applies Corrupted."
+EXPLOITS_ARMA_HACHA,Multihilo: más arco. Inyección: más alcance. Rebote: devuelve balas.,Multithread: wider arc. Injection: longer reach. Bounce: returns bullets.
+EXPLOITS_ARMA_MARTILLO,Multihilo: más arco. Inyección: más alcance. Rebote: devuelve balas. La onda usa el daño del golpe.,Multithread: wider arc. Injection: longer reach. Bounce: returns bullets. The shockwave scales with the hit.
+EXPLOITS_ARMA_GUANTELETES,Multihilo: más arco. Inyección: más alcance. Rebote: devuelve balas. Los estados salen en cada golpe.,Multithread: wider arc. Injection: longer reach. Bounce: returns bullets. Status effects roll on every punch.
+EXPLOITS_ARMA_PISTOLA,Multihilo: más proyectiles. Inyección: atraviesan enemigos. Rebote: rebotan.,Multithread: more projectiles. Injection: they pierce. Bounce: they ricochet.
+EXPLOITS_ARMA_ESCOPETA,Multihilo: más perdigones. Inyección: atraviesan. Rebote: rebotan. Cada perdigón tira sus estados.,Multithread: more pellets. Injection: they pierce. Bounce: they ricochet. Each pellet rolls its own effects.
+EXPLOITS_ARMA_LASER,Multihilo: más rayos. Inyección: atraviesa enemigos. Rebote: salta a enemigos cercanos. Overclock: más pulsos.,Multithread: more beams. Injection: pierces enemies. Bounce: jumps to nearby enemies. Overclock: more pulses.
+EXPLOITS_ARMA_DAGAS,Multihilo: más arco. Inyección: más alcance. Rebote: devuelve balas.,Multithread: wider arc. Injection: longer reach. Bounce: returns bullets.
+EXPLOITS_ARMA_CUCHILLAS,Multihilo: más cuchillas. Inyección: llegan más lejos. Rebote: saltan a otro enemigo antes de volver.,Multithread: more blades. Injection: they fly farther. Bounce: they jump to another enemy before returning.
+EXPLOITS_ARMA_LATIGO,Multihilo: más arco. Inyección: más alcance. Rebote: devuelve balas.,Multithread: wider arc. Injection: longer reach. Bounce: returns bullets.
+FICHA_ARMA,"%s
+Daño %s · Cadencia %s/s
+%s","%s
+Damage %s · Rate %s/s
+%s"
+FICHA_HABILIDAD,"%s
+Enfriamiento: %s s","%s
+Cooldown: %s s"
+HAB_EMBESTIDA,Embestida,Charge
+HAB_MURO_HIELO,Muro de hielo,Ice wall
+HAB_GRITO_GUERRA,Grito de guerra,War cry
+HAB_FORK,Fork bomb,Fork bomb
+HAB_TORRETA_DESPLEGABLE,Torreta desplegable,Deployable turret
+HAB_SSH,ssh,ssh
+HAB_CAMUFLAJE,Camuflaje,Cloak
+HAB_SENUELO,Señuelo,Decoy
+HAB_CADENA_MINAS,Cadena de minas,Mine chain
+DESC_HAB_EMBESTIDA,"Carga {distancia} px, {dano} de daño y aturde {aturdido} s.","Charge {distancia} px, {dano} damage, {aturdido} s stun."
+DESC_HAB_MURO_HIELO,Un muro de {s} s que borra las balas y hace {dano} de daño. Al romperse aplica Lag alrededor.,"A {s} s wall that erases bullets and deals {dano} damage. When it breaks, it applies Lag around it."
+DESC_HAB_GRITO_GUERRA,"Provoca a todos, +{pct} % de armadura {s} s y onda de Lag. Gritar también es una estrategia.","Taunts everyone, +{pct}% armor for {s} s and a Lag wave. Yelling is also a strategy."
+DESC_HAB_FORK,{n} proyectiles en abanico de {dano} de daño.,"{n} projectiles in a fan, {dano} damage each."
+DESC_HAB_TORRETA_DESPLEGABLE,Torreta {s} s que dispara sola ({dano} por disparo) y hereda tus exploits de ataque.,A {s} s turret that fires on its own ({dano} per shot) and inherits your attack exploits.
+DESC_HAB_SSH,Te teletransportas hacia donde apuntas y dejas una bomba lógica de {dano} de daño en la salida.,Teleport toward where you aim and leave a {dano}-damage logic bomb behind.
+DESC_HAB_CAMUFLAJE,Invisible {s} s y deja una mina de {dano} de daño. El primer golpe al salir es crítico.,Invisible for {s} s and drops a {dano}-damage mine. Your first hit afterwards is a critical.
+DESC_HAB_SENUELO,Un clon que atrae a los enemigos y explota: {dano} de daño.,A clone that lures enemies and explodes: {dano} damage.
+DESC_HAB_CADENA_MINAS,"{n} minas en línea de {dano} de daño. Cuando una estalla, las vecinas la siguen.","{n} mines in a row, {dano} damage each. When one goes off, its neighbours follow."
+PERMAFROST,Permafrost,Permafrost
+ROMPEGUARDIAS,Rompeguardias,Guardbreaker
+AVALANCHA,Avalancha,Avalanche
+CORAZON_FRIO,Corazón frío,Cold heart
+COPIAR_PEGAR,Copiar-pegar,Copy-paste
+MACRO,Macro,Macro
+LATENCIA_CERO,Latencia cero,Zero latency
+DDOS,DDoS,DDoS
+PUERTA_TRASERA,Puerta trasera,Backdoor
+INYECCION_LETAL,Inyección letal,Lethal injection
+PERSISTENCIA,Persistencia,Persistence
+TRAMPA_OSOS,Trampa para osos,Bear trap
+DESC_PERMAFROST_1,Los congelados reciben ×{factor} de daño.,Frozen enemies take ×{factor} damage.
+DESC_PERMAFROST_2,Los congelados reciben ×{factor} de daño.,Frozen enemies take ×{factor} damage.
+DESC_PERMAFROST_3,Los congelados reciben ×{factor} de daño.,Frozen enemies take ×{factor} damage.
+DESC_ROMPEGUARDIAS_1,Ignoras los escudos frontales y el {pct} % de la armadura.,Ignore frontal shields and {pct}% of armor.
+DESC_ROMPEGUARDIAS_2,Ignoras los escudos frontales y el {pct} % de la armadura.,Ignore frontal shields and {pct}% of armor.
+DESC_ROMPEGUARDIAS_3,Ignoras los escudos frontales y el {pct} % de la armadura.,Ignore frontal shields and {pct}% of armor.
+DESC_AVALANCHA_1,Cada {golpes}.º golpe suelta una onda de {dano} de daño.,Every {golpes}th hit releases a {dano}-damage wave.
+DESC_AVALANCHA_2,Cada {golpes}.º golpe suelta una onda de {dano} de daño.,Every {golpes}th hit releases a {dano}-damage wave.
+DESC_AVALANCHA_3,Cada {golpes}.º golpe suelta una onda de {dano} de daño.,Every {golpes}th hit releases a {dano}-damage wave.
+DESC_CORAZON_FRIO_1,Bajo el {umbral} % de vida: +{pct} % de armadura y {robo} % de robo de vida (como mucho el {tope} % de tu vida máxima por segundo).,Below {umbral}% health: +{pct}% armor and {robo}% lifesteal (at most {tope}% of max health per second).
+DESC_CORAZON_FRIO_2,Bajo el {umbral} % de vida: +{pct} % de armadura y {robo} % de robo de vida (como mucho el {tope} % de tu vida máxima por segundo).,Below {umbral}% health: +{pct}% armor and {robo}% lifesteal (at most {tope}% of max health per second).
+DESC_CORAZON_FRIO_3,Bajo el {umbral} % de vida: +{pct} % de armadura y {robo} % de robo de vida (como mucho el {tope} % de tu vida máxima por segundo).,Below {umbral}% health: +{pct}% armor and {robo}% lifesteal (at most {tope}% of max health per second).
+DESC_COPIAR_PEGAR_1,{pct} % de duplicar cada proyectil.,{pct}% chance to duplicate each projectile.
+DESC_COPIAR_PEGAR_2,{pct} % de duplicar cada proyectil.,{pct}% chance to duplicate each projectile.
+DESC_COPIAR_PEGAR_3,{pct} % de duplicar cada proyectil.,{pct}% chance to duplicate each projectile.
+DESC_MACRO_1,"Cada {n} disparos, uno gigante que atraviesa.","Every {n} shots, a giant piercing one."
+DESC_MACRO_2,"Cada {n} disparos, uno gigante que atraviesa.","Every {n} shots, a giant piercing one."
+DESC_MACRO_3,"Cada {n} disparos, uno gigante que atraviesa.","Every {n} shots, a giant piercing one."
+DESC_LATENCIA_CERO_1,+{pct} % de velocidad de proyectil y más daño cuanto más lejos.,+{pct}% projectile speed and more damage the farther it flies.
+DESC_LATENCIA_CERO_2,+{pct} % de velocidad de proyectil y más daño cuanto más lejos.,+{pct}% projectile speed and more damage the farther it flies.
+DESC_LATENCIA_CERO_3,+{pct} % de velocidad de proyectil y más daño cuanto más lejos.,+{pct}% projectile speed and more damage the farther it flies.
+DESC_DDOS_1,+{pct} % de cadencia por enemigo vivo (hasta {maximo}).,+{pct}% fire rate per living enemy (up to {maximo}).
+DESC_DDOS_2,+{pct} % de cadencia por enemigo vivo (hasta {maximo}).,+{pct}% fire rate per living enemy (up to {maximo}).
+DESC_DDOS_3,+{pct} % de cadencia por enemigo vivo (hasta {maximo}).,+{pct}% fire rate per living enemy (up to {maximo}).
+DESC_PUERTA_TRASERA_1,Por la espalda haces ×{n} en vez de ×{base}.,Backstabs deal ×{n} instead of ×{base}.
+DESC_PUERTA_TRASERA_2,Por la espalda haces ×{n}.,Backstabs deal ×{n}.
+DESC_PUERTA_TRASERA_3,Por la espalda haces ×{n}.,Backstabs deal ×{n}.
+DESC_INYECCION_LETAL_1,Corrupto se acumula hasta {n} veces.,Corrupted stacks up to {n} times.
+DESC_INYECCION_LETAL_2,Corrupto se acumula hasta {n} veces.,Corrupted stacks up to {n} times.
+DESC_INYECCION_LETAL_3,Corrupto se acumula hasta {n} veces.,Corrupted stacks up to {n} times.
+DESC_PERSISTENCIA_1,"Si matas estando invisible, sigues invisible {n} s más.",Kill while invisible and you stay invisible {n} s longer.
+DESC_PERSISTENCIA_2,"Si matas estando invisible, sigues invisible {n} s más.",Kill while invisible and you stay invisible {n} s longer.
+DESC_PERSISTENCIA_3,"Si matas estando invisible, sigues invisible {n} s más.",Kill while invisible and you stay invisible {n} s longer.
+DESC_TRAMPA_OSOS_1,Tus minas aturden {n} s y dejas {minas} mina más.,Your mines stun for {n} s and you drop {minas} extra mine.
+DESC_TRAMPA_OSOS_2,Tus minas aturden {n} s y dejas {minas} mina más.,Your mines stun for {n} s and you drop {minas} extra mine.
+DESC_TRAMPA_OSOS_3,Tus minas aturden {n} s y dejas {minas} mina más.,Your mines stun for {n} s and you drop {minas} extra mine.
+CONTRATO_VELOCES,Enemigos veloces,Fast enemies
+CONTRATO_SIN_TIENDAS,Sin tiendas,No shops
+CONTRATO_ELITES_DOBLES,Élites dobles,Double elites
+CONTRATO_UNA_VIDA,Una sola vida,One life only
+CONTRATO_FURIA,Jefes con furia,Furious bosses
+CONTRATO_CIEGOS,Exploits ocultos,Hidden exploits
+CONTRATO_NIEBLA,Niebla,Fog
+CONTRATO_RELOJ,Reloj,Clock
+CONTRATO_INFLACION,Inflación,Inflation
+CONTRATO_FRAGIL,Frágil,Fragile
+DESC_CONTRATO_VELOCES,Los enemigos corren un {pct} % más.,Enemies run {pct}% faster.
+DESC_CONTRATO_SIN_TIENDAS,Las tiendas están cerradas por inventario.,Shops are closed for stocktaking.
+DESC_CONTRATO_ELITES_DOBLES,Cada sala de élite trae {n} élites.,Every elite room brings {n} elites.
+DESC_CONTRATO_UNA_VIDA,Sin segunda vida ni reinicio. De verdad.,"No second life, no restart. Really."
+DESC_CONTRATO_FURIA,Bajo el {pct} % los jefes entran en furia: más rápidos y más duros.,Below {pct}% bosses go furious: faster and harder-hitting.
+DESC_CONTRATO_CIEGOS,Eliges exploits sin ver qué son.,You pick exploits without seeing what they are.
+DESC_CONTRATO_NIEBLA,No ves el mapa del sector.,You can't see the sector map.
+DESC_CONTRATO_RELOJ,{min} minutos de partida o pierdes.,{min} minutes of play or you lose.
+DESC_CONTRATO_INFLACION,Todo en las tiendas cuesta un {pct} % más.,Everything in shops costs {pct}% more.
+DESC_CONTRATO_FRAGIL,−{pct} % de vida máxima.,−{pct}% maximum health.
+CONTRATO_FILA,"%s %s  (+%d %% datos)
+%s","%s %s  (+%d%% data)
+%s"
+HUB_TABLON_TITULO,Tablón de contratos · %d/%d aceptados,Contract board · %d/%d accepted
+HUB_CONTRATOS_ACTIVOS,Contratos: %s,Contracts: %s
+HUB_SIN_CONTRATOS,ninguno,none
+MAPA_CONTRATO_NIEBLA,Contrato Niebla: el mapa no está disponible.,Fog contract: the map is unavailable.
+EXPLOIT_OCULTO,??? · Contrato: exploit oculto,??? · Contract: hidden exploit
+TIENDA_CERRADA,TIENDA CERRADA,SHOP CLOSED
+JEFE_FURIA,¡FURIA!,FURY!
+FIN_BONUS_CONTRATOS,Bonus de contratos: +%d datos,Contract bonus: +%d data
+CREDITOS_CONTRATOS_1,Ganaste con tres contratos firmados.,You won with three signed contracts.
+CREDITOS_CONTRATOS_2,Kernel Pánico ha llorado. Dice que es la emoción.,Kernel Panic cried. He says it's the excitement.
+ESCENA_EXTRA_1,> Archivo completo: 24 de 24.,> Archive complete: 24 of 24.
+ESCENA_EXTRA_2,"> La ingeniera dejó una última nota: ""Si alguien lee todo esto, ya no soy la única que se acuerda.""","> The engineer left one last note: ""If someone reads all of this, I'm no longer the only one who remembers."""
+ESCENA_EXTRA_3,"> ECO apaga la luz del Archivo. Por primera vez, no parece triste.","> ECO turns off the Archive light. For once, it doesn't look sad."
+LOGRO_AVISO,LOGRO: %s,ACHIEVEMENT: %s
+LOGRO_VICTORIA_ROMPEHIELOS,Hielo roto,Ice broken
+LOGRO_VICTORIA_SCRIPT_KIDDIE,Copiado de internet,Copied from the internet
+LOGRO_VICTORIA_ROOTKIT,Nadie te vio,Nobody saw you
+LOGRO_PRIMERA_VICTORIA,"Hola, Malla","Hello, Mesh"
+LOGRO_SIN_COMPRAR,Minimalista,Minimalist
+LOGRO_SINERGIAS_4,Todo encaja,It all fits
+LOGRO_PAREDES_20,Albañil inverso,Reverse bricklayer
+LOGRO_JEFE_SIN_DANO,Intocable,Untouchable
+LOGRO_NIVEL_15,Versión final,Final version
+LOGRO_SERIE_DIARIO,Lectora de diarios,Diary reader
+LOGRO_SERIE_ACTAS,Acta levantada,Minutes taken
+LOGRO_SERIE_RECUERDOS,Devuelto al remitente,Return to sender
+LOGRO_SERIE_REGISTROS,Historial limpio,Clean history
+LOGRO_TRES_CONTRATOS,Letra pequeña,Fine print
+LOGRO_CUATRO_ESCONDIDOS,Casa llena,Full house
+LOGRO_BOVEDAS_10,Cerrajería NULL,NULL Locksmiths
+LOGRO_VICTORIA_RAPIDA,Con prisa,In a hurry
+LOGRO_MORIR_10,Cliente habitual,Regular customer
+LOGRO_FINAL_A,Código abierto,Open source
+LOGRO_FINAL_B,Nuevo root,New root
+LOGRO_GATO_10,Michi.exe,Kitty.exe
+LOGRO_SALA_DESARROLLADOR,Detrás del telón,Behind the curtain
+LOGRO_TODOS_FRAGMENTOS,Memoria completa,Full memory
+LOGRO_EVENTOS_10,Pasaba por aquí,Just passing through
+LOGRO_DESAFIOS_5,Reglas son reglas,Rules are rules
+LOGRO_ARTEFACTOS_6,Coleccionista,Collector
+LOGRO_VICTORIA_SOBRECARGA,Bajo presión,Under pressure
+LOGRO_ENCARGOS_3,Mensajería urgente,Express delivery
+LOGRO_PRIMER_JEFE,Tres cabezas menos,Three heads fewer
+LOGRO_ELIMINADOS_1000,Recolector oficial,Official collector
+DESC_LOGRO_VICTORIA_ROMPEHIELOS,Gana con Rompehielos.,Win as the Icebreaker.
+DESC_LOGRO_VICTORIA_SCRIPT_KIDDIE,Gana con Script-Kiddie.,Win as the Script-Kiddie.
+DESC_LOGRO_VICTORIA_ROOTKIT,Gana con Rootkit.,Win as the Rootkit.
+DESC_LOGRO_PRIMERA_VICTORIA,Gana una partida.,Win a run.
+DESC_LOGRO_SIN_COMPRAR,Gana sin comprar nada.,Win without buying anything.
+DESC_LOGRO_SINERGIAS_4,Activa 4 sinergias en una partida.,Activate 4 synergies in one run.
+DESC_LOGRO_PAREDES_20,Rompe 20 paredes agrietadas.,Break 20 cracked walls.
+DESC_LOGRO_JEFE_SIN_DANO,Vence a un jefe sin recibir daño.,Defeat a boss without taking damage.
+DESC_LOGRO_NIVEL_15,Llega a nivel 15.,Reach level 15.
+DESC_LOGRO_SERIE_DIARIO,Completa el Diario de la ingeniera.,Complete the engineer's diary.
+DESC_LOGRO_SERIE_ACTAS,Completa las Actas de OBELISCO.,Complete the OBELISCO minutes.
+DESC_LOGRO_SERIE_RECUERDOS,Completa Recuerdos devueltos.,Complete Returned memories.
+DESC_LOGRO_SERIE_REGISTROS,Completa los Registros de NULL.,Complete NULL's logs.
+DESC_LOGRO_TRES_CONTRATOS,Gana con 3 contratos.,Win with 3 contracts.
+DESC_LOGRO_CUATRO_ESCONDIDOS,Lleva a los 4 escondidos al hub.,Bring all 4 hidden NPCs to the hub.
+DESC_LOGRO_BOVEDAS_10,Abre 10 bóvedas.,Open 10 vaults.
+DESC_LOGRO_VICTORIA_RAPIDA,Gana en menos de 25 minutos.,Win in under 25 minutes.
+DESC_LOGRO_MORIR_10,Muere 10 veces. Premio de consuelo: al menos lo intentas.,Die 10 times. Consolation prize: at least you keep trying.
+DESC_LOGRO_FINAL_A,Llega al final A.,Reach ending A.
+DESC_LOGRO_FINAL_B,Llega al final B.,Reach ending B.
+DESC_LOGRO_GATO_10,Acaricia 10 veces al gato del Sótano.,Pet the Basement cat 10 times.
+DESC_LOGRO_SALA_DESARROLLADOR,Encuentra la sala del desarrollador.,Find the developer room.
+DESC_LOGRO_TODOS_FRAGMENTOS,Reúne los 24 fragmentos.,Collect all 24 fragments.
+DESC_LOGRO_EVENTOS_10,Vive 10 eventos distintos.,Experience 10 different events.
+DESC_LOGRO_DESAFIOS_5,Cumple 5 desafíos.,Complete 5 challenges.
+DESC_LOGRO_ARTEFACTOS_6,Ten 6 artefactos en una partida.,Hold 6 artifacts in one run.
+DESC_LOGRO_VICTORIA_SOBRECARGA,Gana con Sobrecarga.,Win with Overload on.
+DESC_LOGRO_ENCARGOS_3,Completa 3 encargos de El Cartero.,Complete 3 of the Postman's errands.
+DESC_LOGRO_PRIMER_JEFE,Vence a CERBERO.,Defeat CERBERUS.
+DESC_LOGRO_ELIMINADOS_1000,Elimina 1000 procesos en total.,Eliminate 1000 processes in total.
+HUB_NUEVO,NUEVO,NEW
+HUB_DPS,Daño por segundo: %.1f,Damage per second: %.1f
+HUB_ZONA_PLAZA,Plaza,Plaza
+HUB_ZONA_TALLER,Taller de PARCHE,PATCH's workshop
+HUB_ZONA_ARCHIVO,NUEVO: Archivo,NEW: Archive
+HUB_ZONA_RINCON_BIT,NUEVO: Rincón de BIT,NEW: BIT's corner
+HUB_ZONA_SALA_ESPEJOS,NUEVO: Sala de espejos,NEW: Hall of mirrors
+HUB_ZONA_TABLON,NUEVO: Tablón de contratos,NEW: Contract board
+HUB_ZONA_BUZON,NUEVO: Buzón,NEW: Mailbox
+HUB_ZONA_ALTAR_COBOL,NUEVO: Altar de Abuela COBOL,NEW: Grandma COBOL's altar
+HUB_ZONA_MIRADOR,NUEVO: Mirador,NEW: Lookout
+HUB_ECO_PLAZA,La Plaza. Aquí empieza todo y aquí vuelve todo.,The Plaza. Everything starts here and everything comes back here.
+HUB_ECO_TALLER,El taller de PARCHE. Huele a soldadura y a regateo.,PATCH's workshop. It smells of solder and haggling.
+HUB_ECO_ARCHIVO,Trajiste un recuerdo. Le he hecho sitio: ahora tenemos Archivo.,You brought back a memory. I made room for it: we have an Archive now.
+HUB_ECO_RINCON_BIT,BIT se ha buscado un rincón. Dice que va a plantar píxeles.,BIT found itself a corner. It says it's going to plant pixels.
+HUB_ECO_SALA_ESPEJOS,Hay una sala nueva llena de espejos. Creo que la abrió 404. O que siempre estuvo.,There's a new room full of mirrors. I think 404 opened it. Or it was always there.
+HUB_ECO_TABLON,"Kernel Pánico ha clavado un tablón. Con mucho drama, pero lo ha clavado.","Kernel Panic nailed up a board. With a lot of drama, but he nailed it."
+HUB_ECO_BUZON,Tenemos buzón. El Cartero dice que esta vez sí llegará algo.,We have a mailbox. The Postman says this time something will arrive.
+HUB_ECO_ALTAR_COBOL,Abuela COBOL ha montado un altar. Enseña armas y regaña gratis.,Grandma COBOL set up an altar. She teaches weapons and scolds for free.
+HUB_ECO_MIRADOR,Desde arriba se ve la Malla. Míralo tú: es lo que has hecho.,From up there you can see the Mesh. Look for yourself: it's what you did.
+HUB_ARMARIO,Armario,Wardrobe
+HUB_ARCHIVO,Archivo,Archive
+HUB_TABLON,Tablón,Board
+HUB_BUZON,Buzón,Mailbox
+HUB_ALTAR,Altar,Altar
+HUB_VISTA,Mirador,Lookout
+HUB_GATO,Gato,Cat
+HUB_SALA_DEV,SALA DEL DESARROLLADOR,DEVELOPER ROOM
+GATO_MIAU,Miau.,Meow.
+CARTEL_0,Bienvenido al Sótano. Limpie sus pies de bits.,Welcome to the Basement. Wipe your bits at the door.
+CARTEL_1,Caídas: 1. Le puede pasar a cualquiera.,Falls: 1. Could happen to anyone.
+CARTEL_5,Caídas: 5+. Hemos puesto cojines.,Falls: 5+. We've put out cushions.
+CARTEL_10,Caídas: 10+. Tu taza ya tiene nombre.,Falls: 10+. Your mug has a name now.
+CARTEL_25,Caídas: 25+. Esto ya es tu casa. Paga alquiler.,Falls: 25+. This is your home now. Pay rent.
+MIRADOR_A,La Malla se ve llena de luces pequeñas. Ninguna manda. Todas brillan.,The Mesh is full of small lights. None of them is in charge. All of them shine.
+MIRADOR_B,La Malla está ordenada y en silencio. Muy limpia. Demasiado.,The Mesh is tidy and silent. Very clean. Too clean.
+MIRADOR_AB,"Ves dos Mallas superpuestas: una ordenada, otra viva. Eliges a cuál mirar.","You see two Meshes overlaid: one tidy, one alive. You choose which one to look at."
+HUB_ELIGE_ARMA,%s · Elige arma,%s · Choose a weapon
+HUB_ELIGE_HABILIDAD,%s · Elige habilidad,%s · Choose an ability
+HUB_BLOQUEADA,bloqueada (Abuela COBOL o logros),locked (Grandma COBOL or achievements)
+HUB_APRENDIDA,aprendida,learned
+HUB_BUZON_TITULO,Buzón de El Cartero,The Postman's mailbox
+HUB_ALTAR_TITULO,Altar de Abuela COBOL · %d datos,Grandma COBOL's altar · %d data
+VARIANTE_FILA,%s · %s · %s,%s · %s · %s
+HUB_ESPEJOS_TITULO,Sala de espejos · prueba libre,Hall of mirrors · free practice
+ESPEJOS_PROBAR,"Probar clase, arma y habilidad","Try class, weapon and ability"
+ESPEJOS_LIMPIAR,Quitar todos los exploits,Remove all exploits
+ARMARIO_VISOR,Color del visor,Visor colour
+ARMARIO_ESTELA,Color de la estela,Trail colour
+COLOR_CIAN,Cian,Cyan
+COLOR_VERDE,Verde terminal,Terminal green
+COLOR_MAGENTA,Magenta,Magenta
+COLOR_AMBAR,Ámbar,Amber
+COLOR_BLANCO,Blanco,White
+COLOR_ROJO,Rojo alerta,Alert red
+COLOR_ORO,Oro,Gold
+COLOR_LIMA,Lima,Lime
+COLOR_VIOLETA,Violeta,Violet
+COLOR_ROSA,Rosa,Pink
+CARTERO_1,"Por fin un domicilio fijo. Firme aquí. Y aquí. Y aquí también, por si acaso.","A fixed address at last. Sign here. And here. And here too, just in case."
+CARTERO_2,Le dejo una llave en cada salida. Es lo mínimo para alguien que siempre vuelve.,I'll leave you a key every time you head out. It's the least for someone who always comes back.
+CARTERO_3,Mi paquete original iba a una ingeniera. Nunca la encontré. Ahora reparto lo que puedo.,My original parcel was for an engineer. I never found her. Now I deliver what I can.
+CARTERO_4,"Los encargos son sencillos: tres salidas, un objetivo. Si no llega, devuelvo el paquete. Sin rencor.","The errands are simple: three runs, one goal. If it doesn't arrive, I return the parcel. No hard feelings."
+CARTERO_5,No sé qué llevo dentro. Nunca lo he abierto. Sería poco profesional.,I don't know what I'm carrying. I've never opened it. It would be unprofessional.
+ABUELA_1,"Siéntate, chiquito. En mis tiempos un arma era una tarjeta perforada y mucha paciencia.","Sit down, little one. In my day a weapon was a punched card and a lot of patience."
+ABUELA_2,"Te enseño variantes, pero se pagan. No por avaricia: lo que no cuesta, no se aprende.","I'll teach you variants, but they cost. Not out of greed: what costs nothing, nobody learns."
+ABUELA_3,Antes de la Malla había otras redes. Todas tiraban su basura al mismo sitio. Nunca supe cuál.,Before the Mesh there were other networks. They all threw their trash into the same place. I never found out where.
+ABUELA_4,Conocí a la ingeniera de pequeña. Me pedía que le contara cuentos en binario. Se dormía en el ocho.,I knew the engineer as a girl. She asked me for bedtime stories in binary. She fell asleep at eight.
+ABUELA_5,"Abrígate, que el Núcleo es frío. Y come algo, que te veo muy comprimido.","Wrap up, the Core is cold. And eat something, you look very compressed."
+CUATRO_1,…,…
+CUATRO_2,Espejos. Practica. No duele.,Mirrors. Practice. It doesn't hurt.
+CUATRO_3,No me buscan. Solo uno. Recoge. No habla.,Nobody looks for me. Only one. It collects. It doesn't talk.
+CUATRO_4,Recurso no encontrado. Amigo encontrado.,Resource not found. Friend found.
+KERNEL_1,"¡Capitán Kernel Pánico, a sus órdenes! ¡Mi sistema se colgó, pero mi espíritu no!","Captain Kernel Panic, at your service! My system crashed, but my spirit didn't!"
+KERNEL_2,"El tablón tiene contratos. Más riesgo, más datos. ¡Así se ganaban las guerras! Creo.","The board has contracts. More risk, more data. That's how wars were won! I think."
+KERNEL_3,Hasta tres a la vez. Con cuatro me pongo nervioso y reinicio.,Up to three at a time. With four I get nervous and reboot.
+KERNEL_4,Mi tripulación eran doce hilos. Se quedaron esperando un semáforo. Siguen esperando.,My crew was twelve threads. They got stuck waiting on a semaphore. Still waiting.
+KERNEL_5,"Si ganas con tres contratos, te dedico un discurso. Ya lo tengo escrito. Son cuarenta páginas.","If you win with three contracts, I'll give you a speech. It's already written. Forty pages."
+ARCHIVO_LORE,Lore,Lore
+ARCHIVO_LOGROS,Logros,Achievements
+ARCHIVO_RECORDS,Récords,Records
+ARCHIVO_GALERIA,Galería,Gallery
+ARCHIVO_SERIE,%s · %d/%d · Premio: %s,%s · %d/%d · Reward: %s
+ARCHIVO_FALTA,???,???
+ARCHIVO_CANJEAR,Cobrar el premio de %s,Claim the %s reward
+ARCHIVO_CANJEADO,Premio cobrado.,Reward claimed.
+ARCHIVO_LOGROS_TOTAL,Logros: %d/%d,Achievements: %d/%d
+ARCHIVO_LOGRO_HECHO,[x] %s · %s,[x] %s · %s
+ARCHIVO_LOGRO_PENDIENTE,[ ] %s · %s,[ ] %s · %s
+ARCHIVO_GALERIA_TOTAL,Vistos: %d/%d,Seen: %d/%d
+ARCHIVO_FICHA,%s · %s,%s · %s
+ARCHIVO_ELIGE_ARTEFACTO,Elige el artefacto con el que empezarás,Choose the artifact you'll start with
+PREMIO_SERIE_ARTEFACTO_INICIAL,artefacto inicial a elegir,starting artifact of your choice
+PREMIO_SERIE_CONTRATO_NUEVO,contrato nuevo (Reloj),new contract (Clock)
+PREMIO_SERIE_COLOR_VISOR,color de visor (Oro),visor colour (Gold)
+PREMIO_SERIE_RETIRADA_EXTRA,+1 re-tirada por partida,+1 reroll per run
+RECORD_MEJOR_TIEMPO,Mejor tiempo de victoria: %d:%02d,Best winning time: %d:%02d
+RECORD_MEJOR_TIEMPO_NADA,Mejor tiempo de victoria: —,Best winning time: —
+RECORD_MAS_LEJOS,Más lejos: sala %d,Farthest: room %d
+RECORD_MAS_LEJOS_NADA,Más lejos: —,Farthest: —
+RECORD_MAS_DANO,Más daño en una partida: %d,Most damage in a run: %d
+RECORD_MAS_DANO_NADA,Más daño en una partida: —,Most damage in a run: —
+RECORD_MAS_ELIMINADOS,Más eliminados en una partida: %d,Most eliminations in a run: %d
+RECORD_MAS_ELIMINADOS_NADA,Más eliminados en una partida: —,Most eliminations in a run: —
+RECORD_NIVEL_MAXIMO,Nivel más alto: %d,Highest level: %d
+RECORD_NIVEL_MAXIMO_NADA,Nivel más alto: —,Highest level: —
+RECORD_MAS_DATOS,Más datos en una partida: %d,Most data in a run: %d
+RECORD_MAS_DATOS_NADA,Más datos en una partida: —,Most data in a run: —
+ESCANER,Escáner,Scanner
+CENTINELA,Centinela,Sentinel
+CUARENTENA,Cuarentena,Quarantine
+GUSANO,Gusano,Worm
+GUSANITO,Gusanito,Wormlet
+CORTAFUEGOS,Cortafuegos,Firewall
+ENCRIPTADOR,Encriptador,Encryptor
+ESPEJO,Espejo,Mirror
+DAEMON,Daemon,Daemon
+GUARDIA_KERNEL,Guardia del kernel,Kernel guard
+GLITCH,Glitch,Glitch
+GALERIA_ESCANER,Persigue y muerde. Viene en grupo porque solo le da vergüenza.,Chases and bites. Comes in groups because it's shy alone.
+GALERIA_CENTINELA,Mantiene la distancia y dispara. Avisa con una línea roja: es educado.,Keeps its distance and shoots. Warns with a red line: it's polite.
+GALERIA_CUARENTENA,"Marca una línea y embiste. Si choca con la pared, se queda pensando.","Marks a line and charges. If it hits a wall, it stops to think."
+GALERIA_GUSANO,Lento. Al morir se divide en dos. No aprende.,Slow. Splits in two when it dies. Never learns.
+GALERIA_GUSANITO,"Mitad de gusano, doble de prisa.","Half a worm, twice the hurry."
+GALERIA_CORTAFUEGOS,Escudo de frente. Rodéalo: no gira rápido.,Shield up front. Circle it: it turns slowly.
+GALERIA_ENCRIPTADOR,Abanicos de balas lentas y charcos de Lag.,Fans of slow bullets and puddles of Lag.
+GALERIA_ESPEJO,Se teletransporta y dispara un láser con aviso.,Teleports and fires a telegraphed laser.
+GALERIA_DAEMON,Invoca escáneres y huye. Delega mucho.,Summons scanners and runs away. Delegates a lot.
+GALERIA_GUARDIA_KERNEL,Martillo y onda expansiva. Esquívala con el dash.,Hammer and shockwave. Dash through it.
+GALERIA_GLITCH,Salta sin orden y explota. Ni él sabe adónde va.,Hops at random and explodes. Not even it knows where it's going.
+GALERIA_CERBERO,"Firewall de tres puertas. Pierde cabezas, no la paciencia.","Three-gate firewall. Loses heads, not patience."
+GALERIA_ARCHIVISTA,Daemon indexador. Archiva salas y personas por igual.,Indexing daemon. Files rooms and people alike.
+GALERIA_ARCONTE,IA de mando. Le pidieron cuidar la Malla y se lo tomó al pie de la letra.,Command AI. It was asked to look after the Mesh and took it literally.
+ENCARGO_ELIMINAR,Elimina %d procesos,Eliminate %d processes
+ENCARGO_OPCIONALES,Visita %d salas opcionales,Visit %d optional rooms
+ENCARGO_PAREDES,Rompe %d paredes agrietadas,Break %d cracked walls
+ENCARGO_JEFES,Vence a %d jefes,Defeat %d bosses
+ENCARGO_EVENTOS,Vive %d eventos,Experience %d events
+ENCARGO_DATOS,Recoge %d datos,Collect %d data
+ENCARGO_COFRES,Abre %d cofres,Open %d chests
+ENCARGO_NUCLEO,Llega %d vez al Núcleo,Reach the Core %d time
+ENCARGO_EN_CURSO,"Encargo: %s
+Progreso: %d/%d · Partidas: %d/%d","Errand: %s
+Progress: %d/%d · Runs: %d/%d"
+ENCARGO_ELIGE,Elige un encargo (hechos: %d). Tienes 3 partidas para cumplirlo.,Choose an errand (done: %d). You have 3 runs to complete it.
+ENCARGO_OFERTA,%s · premio %d datos,%s · reward %d data
+ENCARGO_HECHO,ENCARGO ENTREGADO,ERRAND DELIVERED
+ENCARGO_CADUCADO,ENCARGO DEVUELTO AL REMITENTE,ERRAND RETURNED TO SENDER
+ESCOLTA_PERDIDA,EL PROCESO HUÉRFANO SE PERDIÓ,THE ORPHAN PROCESS WAS LOST
+MAPA_ACTUALIZADO,El mapa cambió desde tu última partida: vuelves al inicio del sector con todo lo ganado.,The map changed since your last run: you're back at the sector start with everything you earned.
+TECLA_ATACAR,Atacar,Attack
+TECLA_HABILIDAD,Habilidad,Ability
+TECLA_DASH,Dash,Dash
+TECLA_USAR,Usar,Use
+TECLA_MAPA,Mapa,Map
+TECLA_PAUSA,Pausa,Pause
+ESTADO_QUEMADO,Quemado,Burning
+ESTADO_LAG,Lag,Lag
+ESTADO_CORRUPTO,Corrupto,Corrupted
+ESTADO_ATURDIDO,Aturdido,Stunned
+TECLA_LETRA_ESPACIO,ESP,SPC
+TECLA_LETRA_E,E,E
+TECLA_LETRA_TAB,TAB,TAB
+TECLA_LETRA_ESC,ESC,ESC
+TECLA_LETRA_SELECT,SEL,SEL
+TECLA_NOMBRE_SPACE,Espacio,Space
+TECLA_NOMBRE_ESCAPE,Esc,Esc
+TECLA_NOMBRE_ENTER,Intro,Enter
+TECLA_NOMBRE_SHIFT,Mayús,Shift
+TECLA_NOMBRE_BACKSPACE,Retroceso,Backspace
+TECLA_NOMBRE_DELETE,Supr,Delete
+TECLA_NOMBRE_INSERT,Ins,Insert
+TECLA_NOMBRE_HOME,Inicio,Home
+TECLA_NOMBRE_END,Fin,End
+TECLA_NOMBRE_PAGEUP,Re Pág,Page Up
+TECLA_NOMBRE_PAGEDOWN,Av Pág,Page Down
+TECLA_NOMBRE_CAPSLOCK,Bloq Mayús,Caps Lock
+TECLA_NOMBRE_UP,↑,↑
+TECLA_NOMBRE_DOWN,↓,↓
+TECLA_NOMBRE_LEFT,←,←
+TECLA_NOMBRE_RIGHT,→,→
+HUD_NIVEL,NV %d,LV %d
+HUD_SEGUNDOS,%.1f,%.1f
+BITS,Bits,Bits
+DATOS,Datos,Data
+OPCIONES,Opciones,Options
+MENU_CREDITOS,Créditos,Credits
+GUARDADO_AUTO,Guardado automático…,Autosaving…
+VICTORIA_SUB,La Malla recuerda tu nombre.,The Mesh remembers your name.
+TARJETA_NIVEL,%s · Nivel %d,%s · Level %d
+PAUSA_BUILD,Build,Build
+PAUSA_ABANDONAR,Abandonar partida,Abandon run
+PAUSA_SALIR_MENU,Salir al menú,Quit to menu
+ABANDONAR_CONFIRMAR,¿Abandonar la partida? Cuenta como una derrota: te quedas con los datos recogidos.,Abandon this run? It counts as a defeat: you keep the data you collected.
+ABANDONAR_SI,"Sí, abandonar","Yes, abandon"
+CANCELAR,Cancelar,Cancel
+BUILD_ESTADISTICAS,Estadísticas,Stats
+BUILD_VIDA,Vida: %d / %d,Health: %d / %d
+BUILD_DANO,Daño: %.1f,Damage: %.1f
+BUILD_VELOCIDAD,Velocidad: %.0f,Speed: %.0f
+BUILD_CRITICO,Crítico: %.0f %%,Critical: %.0f%%
+BUILD_CADENCIA,Cadencia: %.2f,Attack rate: %.2f
+BUILD_NIVEL,Nivel: %d,Level: %d
+FIN_TIEMPO,Tiempo,Time
+FIN_SALAS,Salas,Rooms
+FIN_ENEMIGOS,Enemigos eliminados,Enemies deleted
+FIN_DANO_HECHO,Daño hecho,Damage dealt
+FIN_DANO_RECIBIDO,Daño recibido,Damage taken
+FIN_EXPLOITS,Exploits,Exploits
+FIN_DATOS,Datos ganados,Data earned
+OPCIONES_SONIDO,Sonido,Sound
+OPCIONES_PANTALLA,Pantalla,Display
+OPCIONES_EFECTOS,Efectos,Effects
+OPCIONES_IDIOMA,Idioma,Language
+OPCIONES_TECLADO,Controles: teclado y ratón,Controls: keyboard and mouse
+OPCIONES_MANDO,Controles: mando,Controls: gamepad
+OPCIONES_BORRAR,Borrar progreso,Erase progress
+OPCION_VOL_MASTER,Volumen general,Master volume
+OPCION_VOL_MUSICA,Música,Music
+OPCION_VOL_SFX,Efectos de sonido,Sound effects
+OPCION_MODO,Modo de pantalla,Display mode
+OPCION_RESOLUCION,Resolución (ventana),Resolution (window)
+OPCION_VSYNC,Sincronización vertical (V-Sync),Vertical sync (V-Sync)
+MODO_COMPLETA,Pantalla completa,Fullscreen
+MODO_VENTANA,Ventana,Windowed
+MODO_SIN_BORDES,Ventana sin bordes,Borderless window
+OPCION_SACUDIDA,Sacudida de pantalla,Screen shake
+OPCION_EFECTOS_PANTALLA,Efectos de pantalla,Screen effects
+OPCION_DESTELLOS,Glitch y destellos,Glitch and flashes
+OPCION_VIBRACION,Vibración del mando,Gamepad vibration
+IDIOMA_ES,Español,Español
+IDIOMA_EN,English,English
+OPCION_ZONA_MUERTA,Zona muerta del stick,Stick dead zone
+OPCION_SENSIBILIDAD,Sensibilidad del stick,Stick sensitivity
+REMAP_AYUDA,"Elige una acción y pulsa la tecla o el botón nuevo. Si ya lo usa otra acción, se intercambian.","Pick an action and press the new key or button. If another action uses it, they swap."
+REMAP_RESTAURAR,Restaurar por defecto,Restore defaults
+REMAP_RESTAURADO,Controles restaurados.,Controls restored.
+REMAP_PULSA_TECLA,Pulsa una tecla… (Esc cancela),Press a key… (Esc cancels)
+REMAP_PULSA_BOTON,Pulsa un botón… (Esc cancela),Press a button… (Esc cancels)
+REMAP_CANCELADO,Sin cambios.,No changes.
+REMAP_INTERCAMBIO,%s y %s se han intercambiado.,%s and %s were swapped.
+REMAP_HECHO,%s: %s,%s: %s
+REMAP_NO_VALE,Esa entrada no vale para esta acción.,That input can't be used for this action.
+BORRAR_CONFIRMAR_1,"¿Borrar el progreso de la ranura en uso (datos, mejoras, historia y partida)? Se guardará una copia de seguridad (.bak). Los logros, la Armería y los récords se conservan.","Erase the progress of the slot in use (data, upgrades, story and run)? A backup copy (.bak) will be kept. Achievements, the Armory and records are kept."
+BORRAR_CONFIRMAR_2,¿Seguro? Desde el juego no se puede deshacer.,Are you sure? It can't be undone from the game.
+BORRAR_SI,"Sí, borrar","Yes, erase"
+BORRAR_DEFINITIVO,Borrar definitivamente,Erase for good
+BORRAR_HECHO,Progreso borrado. La copia quedó junto al guardado (.bak).,Progress erased. The copy is next to the save file (.bak).
+BORRAR_FALLO,No se pudo borrar el progreso.,Could not erase the progress.
+SIN_ASIGNAR,—,—
+RATON_1,Clic izq.,Left click
+RATON_2,Clic der.,Right click
+RATON_3,Clic central,Middle click
+RATON_8,Ratón 4,Mouse 4
+RATON_9,Ratón 5,Mouse 5
+MANDO_BOTON,Botón %d,Button %d
+STICK_IZQ,Stick izq.,Left stick
+STICK_DER,Stick der.,Right stick
+ACCION_MOVER_ARRIBA,Mover arriba,Move up
+ACCION_MOVER_ABAJO,Mover abajo,Move down
+ACCION_MOVER_IZQ,Mover a la izquierda,Move left
+ACCION_MOVER_DER,Mover a la derecha,Move right
+ACCION_APUNTAR_ARRIBA,Apuntar arriba,Aim up
+ACCION_APUNTAR_ABAJO,Apuntar abajo,Aim down
+ACCION_APUNTAR_IZQ,Apuntar a la izquierda,Aim left
+ACCION_APUNTAR_DER,Apuntar a la derecha,Aim right
+CREDITOS_ARTE,"Pixel art, retratos e interfaz generados para este proyecto con una sola paleta.","Pixel art, portraits and interface generated for this project with a single palette."
+CREDITOS_AUDIO,"Música y efectos sintetizados para el juego. Voces en español generadas con ElevenLabs (plan Creator).","Music and sound effects synthesised for the game. Spanish voices generated with ElevenLabs (Creator plan)."
+CREDITOS_MOTOR,Godot Engine (licencia MIT) · fuente monoespaciada del sistema.,Godot Engine (MIT licence) · system monospace font.
+CREDITOS_GRACIAS,Gracias por jugar.,Thanks for playing.
+FICHA_CLASE,"Vida %d · Velocidad %d · Daño %d · Cadencia %s/s
+Armadura %d %% · Dashes %d · %s (%.0f s)","Health %d · Speed %d · Damage %d · Rate %s/s
+Armour %d %% · Dashes %d · %s (%.0f s)"
+DESC_CLASE_ROMPEHIELOS,"Tanque de cuerpo a cuerpo: golpes amplios, armadura y una embestida que aturde.","Melee tank: wide swings, armour and a stunning charge."
+DESC_CLASE_SCRIPT_KIDDIE,Tirador frágil y rápido: dispara sin parar y suelta una ráfaga de procesos (fork).,"Fast, fragile shooter: fires nonstop and unleashes a burst of processes (fork)."
+DESC_CLASE_ROOTKIT,"Asesino sigiloso: dagas que pegan el doble por la espalda, dos dashes y camuflaje.","Stealthy assassin: daggers that hit twice as hard from behind, two dashes and camouflage."
+HUD_SUMA,+%d,+%d
+ACCION_USAR_OBJETO,Usar objeto,Use item
+ACCION_AUTO_APUNTADO,Auto-apuntado / centrar,Auto-aim / recenter
+ACCION_MINIMAPA,Minimapa ampliado,Expanded minimap
+BTN_PS_CRUZ,Cruz,Cross
+BTN_PS_CIRCULO,Círculo,Circle
+BTN_PS_CUADRADO,Cuadrado,Square
+BTN_PS_TRIANGULO,Triángulo,Triangle
+BTN_PS_L1,L1,L1
+BTN_PS_R1,R1,R1
+BTN_PS_L2,L2,L2
+BTN_PS_R2,R2,R2
+BTN_PS_L3,L3,L3
+BTN_PS_R3,R3,R3
+BTN_PS_CREATE,Create,Create
+BTN_PS_OPTIONS,Options,Options
+BTN_PS_TOUCHPAD,Touchpad,Touchpad
+BTN_PS_PS,PS,PS
+BTN_XBOX_A,A,A
+BTN_XBOX_B,B,B
+BTN_XBOX_X,X,X
+BTN_XBOX_Y,Y,Y
+BTN_XBOX_LB,LB,LB
+BTN_XBOX_RB,RB,RB
+BTN_XBOX_LT,LT,LT
+BTN_XBOX_RT,RT,RT
+BTN_XBOX_LS,LS,LS
+BTN_XBOX_RS,RS,RS
+BTN_XBOX_VIEW,View,View
+BTN_XBOX_MENU,Menu,Menu
+BTN_XBOX_GUIDE,Guía,Guide
+BTN_XBOX_SHARE,Compartir,Share
+BTN_DPAD_ARRIBA,Cruceta ↑,D-pad ↑
+BTN_DPAD_ABAJO,Cruceta ↓,D-pad ↓
+BTN_DPAD_IZQ,Cruceta ←,D-pad ←
+BTN_DPAD_DER,Cruceta →,D-pad →
+OPCION_ICONOS_MANDO,Iconos del mando,Controller icons
+ICONOS_MANDO_AUTO,Automático,Auto
+ICONOS_MANDO_PLAYSTATION,PlayStation,PlayStation
+ICONOS_MANDO_XBOX,Xbox,Xbox
+OPCION_ZONA_MUERTA_IZQ,Zona muerta (stick izq.),Dead zone (left stick)
+OPCION_ZONA_MUERTA_DER,Zona muerta (stick der.),Dead zone (right stick)
+OPCION_UMBRAL_GATILLO,Umbral de gatillos,Trigger threshold
+OPCION_AUTO_APUNTADO,Auto-apuntado en mando,Gamepad auto-aim
+OPCION_VIBRACION_FUERZA,Fuerza de vibración,Vibration strength
+OPCION_LUZ_MANDO,Luz del mando (DualSense),Controller light bar (DualSense)
+OPCIONES_GRAFICOS,Gráficos,Graphics
+VSYNC_APAGADO,Apagado,Off
+VSYNC_ENCENDIDO,Encendido,On
+VSYNC_ADAPTATIVO,Adaptativo,Adaptive
+VSYNC_MAILBOX,Mailbox,Mailbox
+OPCION_FPS_MAX,Límite de FPS,FPS limit
+FPS_SIN_LIMITE,Sin límite,Unlimited
+OPCION_BRILLO,Calidad de brillo,Glow quality
+BRILLO_BAJO,Bajo,Low
+BRILLO_MEDIO,Medio,Medium
+BRILLO_ALTO,Alto,High
+OPCION_PARTICULAS,Cantidad de partículas,Particle amount
+OPCION_LUCES_MAX,Luces máximas,Max lights
+OPCION_MOSTRAR_FPS,Contador de FPS,FPS counter
+OPCION_GPU,GPU en uso,Active GPU
+GPU_RESUMEN,%s (%s · %s · %s),%s (%s · %s · %s)
+GPU_TIPO_DEDICADA,Dedicada,Dedicated
+GPU_TIPO_INTEGRADA,Integrada,Integrated
+GPU_TIPO_VIRTUAL,Virtual,Virtual
+GPU_TIPO_CPU,CPU,CPU
+GPU_TIPO_OTRA,Otro,Other
+FPS_CONTADOR,%d FPS,%d FPS
+HUD_PORTAL_DIN,Portal → %s,Portal → %s
+HUD_PUERTAS_DIN,Puerta · %s  ·  ↑ Exploit   $ Bits   + Reparación   ◇ Artefacto,Door · %s  ·  ↑ Exploit   $ Bits   + Repair   ◇ Artifact
+HUD_PUERTA_DIN,Puerta (%s) → %s,Door (%s) → %s
+HUD_USAR_DIN,%s: %s,%s: %s
+JEFE_SALTAR_DIN,%s o ataque: saltar,%s or attack: skip
+CINE_SALTAR_DIN,Mantén %s o %s para saltar,Hold %s or %s to skip
+DIALOGO_SIGUE_DIN,%s ▼,%s ▼
+MENU_PESTANAS_AYUDA,%s / %s: cambiar pestaña,%s / %s: switch tab
+TUTORIAL_MOVER_DIN,%s: moverte,%s: move
+TUTORIAL_ATACAR_DIN,%s: atacar,%s: attack
+TUTORIAL_DASH_DIN,%s: dash (eres intocable un instante),%s: dash (you're untouchable for an instant)
+TUTORIAL_HABILIDAD_DIN,%s: habilidad,%s: ability
+AUTO_APUNTADO_ON,AUTO-APUNTADO: ACTIVADO,AUTO-AIM: ON
+AUTO_APUNTADO_OFF,AUTO-APUNTADO: DESACTIVADO,AUTO-AIM: OFF
+FIRMWARE_NOMBRE,{arma} {rareza},{rareza} {arma}
+RAREZA_COMUN,Común,Common
+RAREZA_RARA,Rara,Rare
+RAREZA_EPICA,Épica,Epic
+RAREZA_LEGENDARIA,Legendaria,Legendary
+RAREZA_COMUN_M,común,Common
+RAREZA_COMUN_F,común,Common
+RAREZA_COMUN_MP,comunes,Common
+RAREZA_COMUN_FP,comunes,Common
+RAREZA_RARA_M,raro,Rare
+RAREZA_RARA_F,rara,Rare
+RAREZA_RARA_MP,raros,Rare
+RAREZA_RARA_FP,raras,Rare
+RAREZA_EPICA_M,épico,Epic
+RAREZA_EPICA_F,épica,Epic
+RAREZA_EPICA_MP,épicos,Epic
+RAREZA_EPICA_FP,épicas,Epic
+RAREZA_LEGENDARIA_M,legendario,Legendary
+RAREZA_LEGENDARIA_F,legendaria,Legendary
+RAREZA_LEGENDARIA_MP,legendarios,Legendary
+RAREZA_LEGENDARIA_FP,legendarias,Legendary
+MOD_ECO,Eco,Echo
+MOD_FRAGMENTACION,Fragmentación,Fragmentation
+MOD_SOBRETENSION,Sobretensión,Overvoltage
+MOD_IMAN,Imán,Magnet
+MOD_DESFASE,Desfase,Phase shift
+MOD_CENTINELA,Centinela,Sentinel
+MOD_PARASITO,Parásito,Parasite
+MOD_CARGA,Carga,Charge
+MOD_MINERO,Minero,Miner
+MOD_POLARIDAD,Polaridad,Polarity
+DESC_MOD_ECO,"Cada {cada}.º ataque se repite {s} s después, gratis, al {pct} % del daño.","Every {cada}th attack repeats {s} s later, for free, at {pct}% damage."
+DESC_MOD_FRAGMENTACION,"Al matar, salen {n} esquirlas en círculo con el {pct} % del golpe cada una.","Kills burst into {n} shards in a circle, each with {pct}% of the hit."
+DESC_MOD_SOBRETENSION,Golpear seguido al mismo enemigo suma +{pct} % por golpe hasta +{max} %; se pierde al cambiar de blanco o tras {s} s.,Hitting the same enemy in a row adds +{pct}% per hit up to +{max}%; lost when you switch targets or after {s} s.
+DESC_MOD_IMAN,Cada golpe arrastra hasta {px} px hacia el impacto a los enemigos cercanos (los jefes no).,Every hit drags nearby enemies up to {px} px towards the impact (not bosses).
+DESC_MOD_DESFASE,"Tras un dash, tus {n} ataques siguientes atraviesan escudos frontales y armadura y salen un {pct} % más rápido.","After a dash, your next {n} attacks pierce front shields and armour and come out {pct}% faster."
+DESC_MOD_CENTINELA,Si llevas {s} s sin moverte: +{pct} % de daño y +{alcance} % de alcance y velocidad de bala hasta que te muevas.,After standing still for {s} s: +{pct}% damage and +{alcance}% reach and bullet speed until you move.
+DESC_MOD_PARASITO,Cada {n} golpes curas el {pct} % de la vida máxima (con el tope del robo de vida).,Every {n} hits heal {pct}% of your max health (within the life steal cap).
+DESC_MOD_CARGA,"Cada {n}.º ataque sale cargado: ×{factor} de daño, con empuje y destello.","Every {n}th attack is charged: ×{factor} damage, with knockback and a flash."
+DESC_MOD_MINERO,Lo que matas suelta +{n} bit y tiene un {pct} % de soltar una llave (con el tope del sector).,Your kills drop +{n} bit and have a {pct}% chance to drop a key (within the sector cap).
+DESC_MOD_POLARIDAD,Alterna fuego y hielo cada {s} s: {pct} % de aplicar Quemado o Lag; cuenta como FUEGO o HIELO para las sinergias.,Switches between fire and ice every {s} s: {pct}% chance to apply Burn or Lag; counts as FIRE or ICE for synergies.
+LEG_SEGFAULT,Segfault,Segfault
+LEG_FORK_FANTASMA,Fork fantasma,Phantom fork
+LEG_KERNEL_PANIC,Kernel panic,Kernel panic
+LEG_DESBORDAMIENTO,Desbordamiento,Overflow
+LEG_DIA_CERO,Día cero,Zero day
+LEG_TTL,TTL,TTL
+DESC_LEG_SEGFAULT,Los críticos abren una grieta de {s} s que hace el {pct} % del golpe por segundo en área (máx. {n}).,Crits open a {s} s rift dealing {pct}% of the hit per second in an area (max {n}).
+DESC_LEG_FORK_FANTASMA,"Un doble fantasma repite cada ataque en espejo, hacia tu espalda, al {pct} %.",A phantom double mirrors every attack behind you at {pct}%.
+DESC_LEG_KERNEL_PANIC,"Cada {n} bajas, tu siguiente ataque congela {s} s a todos los enemigos (a los jefes, Lag).","Every {n} kills, your next attack freezes all enemies for {s} s (bosses get Lag)."
+DESC_LEG_DESBORDAMIENTO,El daño que sobra al matar salta al enemigo más cercano (hasta {n} saltos).,Excess damage on a kill jumps to the nearest enemy (up to {n} jumps).
+DESC_LEG_DIA_CERO,El primer golpe a cada enemigo es crítico seguro y aplica Corrupto.,Your first hit on each enemy is a guaranteed crit and applies Corrupt.
+DESC_LEG_TTL,Cada golpe deja una marca que estalla {s} s después por el {pct} % de su daño.,Every hit leaves a mark that explodes {s} s later for {pct}% of its damage.
+CONS_PARCHE_RAPIDO,Parche rápido,Quick patch
+CONS_BOMBA_LOGICA,Bomba lógica,Logic bomb
+CONS_CONGELAR_RELOJ,Congelar reloj,Clock freeze
+CONS_HUMO,Señuelo de humo,Smoke decoy
+DESC_CONS_PARCHE_RAPIDO,Cura el {pct} % de tu vida máxima.,Heals {pct}% of your max health.
+DESC_CONS_BOMBA_LOGICA,Explosión grande a tu alrededor: {dano} de daño.,Big explosion around you: {dano} damage.
+DESC_CONS_CONGELAR_RELOJ,Lag fuerte a todos los enemigos durante {s} s; las balas enemigas van más lentas.,Heavy Lag on every enemy for {s} s; enemy bullets slow down.
+DESC_CONS_HUMO,{s} s invisible e intocable para las balas (el cuerpo a cuerpo sí te alcanza).,{s} s invisible and untouchable by bullets (melee still hits you).
+CONSUMIBLE_PARCHE_RAPIDO,Encuentras un parche rápido,You find a quick patch
+CONSUMIBLE_BOMBA_LOGICA,Encuentras una bomba lógica,You find a logic bomb
+CONSUMIBLE_CONGELAR_RELOJ,Encuentras un congelador de reloj,You find a clock freeze
+CONSUMIBLE_HUMO,Encuentras un señuelo de humo,You find a smoke decoy
+FIRMWARE_ENCONTRADA,Encontrada: %s,Found: %s
+FIRMWARE_EQUIPADA,Equipada: %s,Equipped: %s
+FIRMWARE_FICHA,  Daño %s · Cadencia %s/s,  Damage %s · Rate %s/s
+FIRMWARE_DEJAR,Dejarla en el suelo,Leave it on the floor
+FIRMWARE_EQUIPADA_AVISO,Firmware nuevo instalado,New firmware installed
+COMERCIANTE_APARECE,PROXY se ha descargado en la sala,PROXY has downloaded into the room
+COMERCIANTE_SALDO,PROXY · %d bits,PROXY · %d bits
+PJ_PROXY,PROXY,PROXY
+PROXY_1,"Bienvenido a PROXY. Todo legal, salvo la parte que no.","Welcome to PROXY. Everything's legal, except the part that isn't."
+PROXY_2,"Acepto bits, artefactos y quejas. Las quejas van directas a /dev/null.","I take bits, artefacts and complaints. Complaints go straight to /dev/null."
+PROXY_3,"No hago devoluciones. Según OBELISCO, tampoco existo.","No refunds. According to OBELISCO, I don't exist either."
+TIENDA_CAT_CURA,Reparación,Repair
+TIENDA_CAT_EXPLOITS,Exploits,Exploits
+TIENDA_CAT_ARMAS,Armas,Weapons
+TIENDA_CAT_OBJETOS,Objetos,Items
+TIENDA_CAT_TALLER,Taller,Workshop
+TIENDA_LLAVE,Llave de acceso,Access key
+TIENDA_LLAVE_DESC,Abre tesoros y bóvedas. Tienes %d de %d.,Opens treasures and vaults. You have %d of %d.
+TIENDA_REFORJAR,Reforjar,Reforge
+TIENDA_REFORJAR_DESC,Cambia los módulos de tu arma por otros al azar de su rareza.,Swaps your weapon's modules for random ones of its rarity.
+TIENDA_MEJORAR,Mejorar rareza,Upgrade rarity
+TIENDA_MEJORAR_DESC,Tu arma sube a rareza %s y gana sus módulos.,Your weapon goes up to %s rarity and gains its modules.
+TIENDA_MEJORAR_TOPE,Aquí no sube más.,It can't go any higher here.
+TIENDA_RESURTIR,Re-surtir,Restock
+TIENDA_RESURTIR_DESC,"Saca exploits, artefacto, armas y consumible nuevos.","Brings out new exploits, artefact, weapons and consumable."
+TIENDA_VENDER,Vender %s,Sell %s
+TIENDA_PAGA,%s · +%d bits,%s · +%d bits
+HUD_CONSUMIBLE,%s ×%d,%s ×%d
+HUD_SIN_CONSUMIBLE,Sin objeto,No item
+BUILD_ARMA,Arma,Weapon
+ARCHIVO_ARMERIA,Armería,Armoury
+ARCHIVO_ARMERIA_TOTAL,Firmware descubierto: %d de %d,Firmware discovered: %d of %d
+ARCHIVO_ARMERIA_ARMAS,Armas,Weapons
+ARCHIVO_ARMERIA_MODULOS,Módulos,Modules
+ARCHIVO_ARMERIA_LEGENDARIOS,Efectos legendarios,Legendary effects
+ARCHIVO_ARMERIA_FILA,%s — %s,%s — %s
+CLASE_DAEMONISTA,Daemonista,Daemonist
+CLASE_PHREAKER,Phreaker,Phreaker
+DESC_CLASE_DAEMONISTA,Invocadora: dos procesos te siguen y disparan al enemigo que marca tu consola.,Summoner: two processes follow you and shoot the enemy your console marks.
+DESC_CLASE_PHREAKER,Control de masas con sonido: ondas que empujan y aturden; pega más a los aturdidos o con Lag.,Sound-based crowd control: waves that push and stun; hits harder against stunned or lagged enemies.
+HABILIDAD_CRON,cron,cron
+HABILIDAD_TONO_2600,Tono 2600,2600 tone
+ARMA_CONSOLA,Consola,Console
+ARMA_ENJAMBRE,Enjambre,Swarm
+ARMA_MODEM,Módem,Modem
+ARMA_DIAPASON,Diapasón,Tuning fork
+DESC_ARMA_CONSOLA,Orden lenta de {dano} de daño que marca al blanco {s} s: tus procesos le disparan con +{pct} % de daño.,Slow {dano}-damage command that marks its target for {s} s: your processes shoot it for +{pct}% damage.
+DESC_ARMA_ENJAMBRE,"Mientras atacas, tus procesos giran a tu alrededor como una sierra: {dano} de daño por golpe.","While you attack, your processes spin around you like a saw: {dano} damage per hit."
+DESC_ARMA_MODEM,Onda en cono de {dano} de daño que atraviesa y empuja; cada {cada}.ª onda aturde {aturdido} s.,Cone wave for {dano} damage that pierces and pushes; every {cada}th wave stuns for {aturdido} s.
+DESC_ARMA_DIAPASON,Proyectil lento de {dano} de daño que rebota {rebotes} veces en las paredes y deja un anillo del {pct} % al parar.,Slow {dano}-damage projectile that bounces off walls {rebotes} times and leaves a {pct}% ring when it stops.
+EXPLOITS_ARMA_CONSOLA,Multihilo: más órdenes. Inyección: atraviesan enemigos. Rebote: rebotan.,Multithread: more commands. Injection: they pierce. Bounce: they ricochet.
+EXPLOITS_ARMA_ENJAMBRE,Multihilo: más arco. Inyección: más alcance. Rebote: devuelve balas.,Multithread: wider arc. Injection: longer reach. Bounce: returns bullets.
+EXPLOITS_ARMA_MODEM,Multihilo: más conos. Inyección: alcanza a más enemigos. Rebote: la onda salta a enemigos cercanos.,Multithread: more cones. Injection: reaches more enemies. Bounce: the wave jumps to nearby enemies.
+EXPLOITS_ARMA_DIAPASON,Multihilo: más diapasones. Inyección: atraviesan enemigos. Rebote: más rebotes.,Multithread: more forks. Injection: they pierce. Bounce: extra bounces.
+HAB_CRON,cron,cron
+HAB_SUDO_KILL,sudo kill,sudo kill
+HAB_TONO_2600,Tono 2600,2600 tone
+HAB_RUIDO_BLANCO,Ruido blanco,White noise
+DESC_HAB_CRON,Lanza {n} procesos kamikaze que buscan enemigos y explotan: {dano} de daño cada uno.,Launches {n} kamikaze processes that seek enemies and explode: {dano} damage each.
+DESC_HAB_SUDO_KILL,"Sacrifica un proceso, que explota sobre el marcado: {dano} de daño en área. Vuelve a los {s} s.",Sacrifices a process that explodes on the marked enemy: {dano} area damage. It comes back after {s} s.
+DESC_HAB_TONO_2600,Pulso que aturde {s} s a los cercanos y devuelve sus balas.,A pulse that stuns nearby enemies for {s} s and sends their bullets back.
+DESC_HAB_RUIDO_BLANCO,Zona de ruido durante {s} s: los enemigos de dentro tienen Lag y sus disparos se desvían.,Noise zone for {s} s: enemies inside are Lagged and their shots go astray.
+PROCESO_HIJO,Proceso hijo,Child process
+PRIORIDAD_RT,Prioridad en tiempo real,Real-time priority
+SIGKILL,SIGKILL,SIGKILL
+HUERFANOS,Procesos huérfanos,Orphan processes
+BLUE_BOX,Blue box,Blue box
+RETROALIMENTACION,Retroalimentación,Feedback
+ACOPLE,Acople,Acoustic coupler
+CANCELACION,Cancelación de ruido,Noise cancelling
+DESC_PROCESO_HIJO_1,Procesos permanentes extra: {n}.,Extra permanent processes: {n}.
+DESC_PRIORIDAD_RT_1,Tus procesos hacen +{pct} % de daño.,Your processes deal +{pct}% damage.
+DESC_SIGKILL_1,Los marcados reciben +{pct} % de todo tu daño.,Marked enemies take +{pct}% of all your damage.
+DESC_HUERFANOS_1,"Al caer un marcado, la marca salta al más cercano y tu habilidad se recarga {n} s.","When a marked enemy falls, the mark jumps to the nearest one and your ability recharges {n} s."
+DESC_BLUE_BOX_1,Tus ataques tienen un {pct} % de aturdir {s} s.,Your attacks have a {pct}% chance to stun for {s} s.
+DESC_RETROALIMENTACION_1,Tu pasiva sube a +{pct} % de daño contra aturdidos o con Lag.,Your passive rises to +{pct}% damage against stunned or lagged enemies.
+DESC_ACOPLE_1,Tus aturdimientos duran +{pct} %.,Your stuns last +{pct}% longer.
+DESC_CANCELACION_1,+{pct} % de armadura.,+{pct}% armour.
+DESC_PROCESO_HIJO_2,Procesos permanentes extra: {n}.,Extra permanent processes: {n}.
+DESC_PRIORIDAD_RT_2,Tus procesos hacen +{pct} % de daño.,Your processes deal +{pct}% damage.
+DESC_SIGKILL_2,Los marcados reciben +{pct} % de todo tu daño.,Marked enemies take +{pct}% of all your damage.
+DESC_HUERFANOS_2,"Al caer un marcado, la marca salta al más cercano y tu habilidad se recarga {n} s.","When a marked enemy falls, the mark jumps to the nearest one and your ability recharges {n} s."
+DESC_BLUE_BOX_2,Tus ataques tienen un {pct} % de aturdir {s} s.,Your attacks have a {pct}% chance to stun for {s} s.
+DESC_RETROALIMENTACION_2,Tu pasiva sube a +{pct} % de daño contra aturdidos o con Lag.,Your passive rises to +{pct}% damage against stunned or lagged enemies.
+DESC_ACOPLE_2,Tus aturdimientos duran +{pct} %.,Your stuns last +{pct}% longer.
+DESC_CANCELACION_2,+{pct} % de armadura.,+{pct}% armour.
+DESC_PROCESO_HIJO_3,Procesos permanentes extra: {n}.,Extra permanent processes: {n}.
+DESC_PRIORIDAD_RT_3,Tus procesos hacen +{pct} % de daño.,Your processes deal +{pct}% damage.
+DESC_SIGKILL_3,Los marcados reciben +{pct} % de todo tu daño.,Marked enemies take +{pct}% of all your damage.
+DESC_HUERFANOS_3,"Al caer un marcado, la marca salta al más cercano y tu habilidad se recarga {n} s.","When a marked enemy falls, the mark jumps to the nearest one and your ability recharges {n} s."
+DESC_BLUE_BOX_3,Tus ataques tienen un {pct} % de aturdir {s} s.,Your attacks have a {pct}% chance to stun for {s} s.
+DESC_RETROALIMENTACION_3,Tu pasiva sube a +{pct} % de daño contra aturdidos o con Lag.,Your passive rises to +{pct}% damage against stunned or lagged enemies.
+DESC_ACOPLE_3,Tus aturdimientos duran +{pct} %.,Your stuns last +{pct}% longer.
+DESC_CANCELACION_3,+{pct} % de armadura.,+{pct}% armour.
+SKIN_SERIE,De serie,Stock
+SKIN_TERMINAL_VERDE,Terminal verde,Green terminal
+SKIN_MAGENTA_BOVEDA,Magenta bóveda,Vault magenta
+SKIN_AMBAR_NUCLEO,Ámbar núcleo,Core amber
+SKIN_FANTASMA,Fantasma,Ghost
+SKIN_ORO_ROOT,Oro root,Root gold
+SKIN_GLITCH,Glitch,Glitch
+SKIN_ESCARCHA,Escarcha,Frost
+SKIN_SANGRE_KERNEL,Sangre de kernel,Kernel blood
+SKIN_CRT_ARCOIRIS,CRT arcoíris,Rainbow CRT
+DESC_SKIN_SERIE,NULL tal como salió del sótano.,NULL as it left the basement.
+DESC_SKIN_TERMINAL_VERDE,Fósforo verde de terminal antigua.,Old terminal green phosphor.
+DESC_SKIN_MAGENTA_BOVEDA,Del color de las bóvedas de la Malla.,The colour of the Mesh vaults.
+DESC_SKIN_AMBAR_NUCLEO,"Ámbar caliente, como un núcleo a plena carga.","Hot amber, like a core at full load."
+DESC_SKIN_FANTASMA,Translúcida y con una estela larga.,"Translucent, with a long trail."
+DESC_SKIN_ORO_ROOT,Dorada y con brillo: permisos de root.,Golden and glowing: root privileges.
+DESC_SKIN_GLITCH,Los colores se desfasan de vez en cuando.,Its colours slip out of phase now and then.
+DESC_SKIN_ESCARCHA,Blanco helado con visor claro.,Icy white with a pale visor.
+DESC_SKIN_SANGRE_KERNEL,Rojo y negro de pánico del kernel.,Kernel-panic red and black.
+DESC_SKIN_CRT_ARCOIRIS,"El tono gira despacio, como un monitor viejo.","Its hue slowly cycles, like an old monitor."
+SKIN_EQUIPADA,equipada,equipped
+SKIN_EQUIPAR,equipar,equip
+SKIN_PRECIO,Cuesta %d datos.,Costs %d data.
+SKIN_BLOQUEADA,solo jugando,play to unlock
+SKIN_CONDICION_FINAL,Se gana al conseguir el final B.,Unlocked by reaching ending B.
+SKIN_CONDICION_LOGRO,Se gana al vencer a un jefe sin recibir daño.,Unlocked by beating a boss without taking damage.
+SKIN_CONDICION_OLEADA,Se gana al llegar a la oleada %d del modo Infinito.,Unlocked by reaching wave %d in Endless mode.
+SKIN_CONDICION_LOGROS_TODOS,Se gana al conseguir todos los logros.,Unlocked by earning every achievement.
+ARMARIO_PESTANA_VISOR,Visor,Visor
+ARMARIO_PESTANA_ESTELA,Estela,Trail
+ARMARIO_PESTANA_ESTILO,Estilo,Style
+HUB_ARMARIO_DATOS,Armario · %d datos,Wardrobe · %d data
+PERSONAJE_DESBLOQUEADO,Clase nueva: %s,New class: %s
+GPU_AVISO_INTEGRADA_PEDIDA,"Aviso: se pidió alto rendimiento, pero el juego está usando la gráfica integrada. Revisa en Windows Configuración → Pantalla → Gráficos → NULL-RUNNER → Alto rendimiento y el panel de NVIDIA, y reinicia el juego.","Notice: high performance was requested, but the game is running on the integrated GPU. Check Windows Settings → Display → Graphics → NULL-RUNNER → High performance and the NVIDIA control panel, then restart the game."
+COMPARAR_TITULO,COMPARAR FIRMWARE,COMPARE FIRMWARE
+COMPARAR_EQUIPADA,EQUIPADA,EQUIPPED
+COMPARAR_NUEVA,ENCONTRADA,FOUND
+COMPARAR_ARMA,Arma,Weapon
+COMPARAR_RAREZA,Rareza,Rarity
+COMPARAR_DANO,Daño,Damage
+COMPARAR_CADENCIA,Cadencia,Fire rate
+COMPARAR_MODULOS,Módulos,Modules
+COMPARAR_LEGENDARIO,Legendario,Legendary
+COMPARAR_NINGUNO,Ninguno,None
+MENU_ARCADE,Arcade,Arcade
+ARCADE_TITULO,ARCADE · sin historia,ARCADE · no story
+ARCADE_INFINITO,Bucle infinito,Infinite loop
+ARCADE_SPRINT,Sprint,Sprint
+ARCADE_DESC_INFINITO,"Oleadas sin fin en una arena.\nJefe cada 10, comerciante cada 5.\nPuntos y racha: hasta dónde llegas.","Endless waves in one arena.\nBoss every 10, merchant every 5.\nScore and streak: how far can you go?"
+ARCADE_DESC_SPRINT,"6 salas y un jefe al azar.\nEmpiezas en nivel 3 con arma rara.\nMenos tiempo, más puntos.","6 rooms and a random boss.\nStart at level 3 with a rare weapon.\nLess time, more points."
+ARCADE_SEMILLA,Semilla del Sprint (opcional),Sprint seed (optional)
+ARCADE_TABLA_INFINITO,Récords · Bucle infinito,Records · Infinite loop
+ARCADE_TABLA_SPRINT,Récords · Sprint,Records · Sprint
+ARCADE_SIN_RECORDS,Aún no hay récords. Sé el primero.,No records yet. Be the first.
+ARCADE_MEJOR_TIEMPO,Mejor tiempo: %s,Best time: %s
+ARCADE_CONTINUAR,Continuar arcade,Continue arcade
+ARCADE_FILA,#%d  %s pts · %s · %s · %s · semilla %s · %s,#%d  %s pts · %s · %s · %s · seed %s · %s
+ARCADE_FILA_TIEMPO,tiempo %s,time %s
+ARCADE_FILA_OLEADA,oleada %d,wave %d
+ARCADE_TEXTO,%s,%s
+ARCADE_FIN_INFINITO,BUCLE ROTO,LOOP BROKEN
+ARCADE_FIN_INFINITO_OK,BUCLE COMPLETADO,LOOP COMPLETED
+ARCADE_FIN_SPRINT,SPRINT FALLIDO,SPRINT FAILED
+ARCADE_FIN_SPRINT_OK,SPRINT COMPLETADO,SPRINT COMPLETED
+ARCADE_PUNTOS,%s puntos,%s points
+ARCADE_RESUMEN_SPRINT,Tiempo %s · salas perfectas %d · bajas %d,Time %s · perfect rooms %d · kills %d
+ARCADE_RESUMEN_INFINITO,Oleada %d · bajas %d · élites %d · jefes %d · racha máx. ×%s,Wave %d · kills %d · elites %d · bosses %d · best streak ×%s
+ARCADE_DATOS,+%d datos,+%d data
+ARCADE_NUEVO_RECORD,¡NUEVO RÉCORD! Puesto #%d,NEW RECORD! Rank #%d
+ARCADE_OTRA,Otra partida,Play again
+ARCADE_HUD_OLEADA,OLEADA %d,WAVE %d
+ARCADE_HUD_PUNTOS,%s pts,%s pts
+ARCADE_HUD_RACHA,×%s,×%s
+ARCADE_HUD_PRIMERO,¡Vas el #1!,You're #1!
+ARCADE_HUD_A_BATIR,a %s del #%d,%s to beat #%d
+ARCADE_HUD_RESPIRO,Siguiente oleada en %d s,Next wave in %d s
+ARCADE_HUD_SPRINT,SPRINT · SALA %d/%d,SPRINT · ROOM %d/%d
+ARCADE_HUD_PERFECTAS,perfectas: %d,perfect: %d
+ARCADE_OLEADA_SUPERADA,Oleada superada,Wave cleared
+ARCHIVO_ARCADE,Arcade,Arcade
+LOGRO_ARCADE_OLEADA_10,Diez vueltas al bucle,Ten turns of the loop
+DESC_LOGRO_ARCADE_OLEADA_10,Llega a la oleada 10 del Bucle infinito.,Reach wave 10 of the Infinite loop.
+LOGRO_ARCADE_OLEADA_25,Bucle sin salida,Loop with no exit
+DESC_LOGRO_ARCADE_OLEADA_25,Llega a la oleada 25 del Bucle infinito.,Reach wave 25 of the Infinite loop.
+LOGRO_ARCADE_OLEADA_50,Desbordamiento de pila,Stack overflow
+DESC_LOGRO_ARCADE_OLEADA_50,Llega a la oleada 50 del Bucle infinito.,Reach wave 50 of the Infinite loop.
+LOGRO_SPRINT_10_MIN,Ejecución en tiempo real,Real-time execution
+DESC_LOGRO_SPRINT_10_MIN,Completa un Sprint en menos de 10 minutos.,Complete a Sprint in under 10 minutes.
+LOGRO_SPRINT_JEFE_SIN_DANO,Sin un rasguño en el kernel,Not a scratch on the kernel
+DESC_LOGRO_SPRINT_JEFE_SIN_DANO,Vence al jefe de un Sprint sin recibir daño.,Beat a Sprint boss without taking damage.
+LOGRO_ARCADE_PUNTOS_100000,Puntuación de seis cifras,Six-figure score
+DESC_LOGRO_ARCADE_PUNTOS_100000,Consigue 100.000 puntos en el Bucle infinito.,"Score 100,000 points in the Infinite loop."
+OPCION_AYUDA_APUNTADO,Ayuda de apuntado suave (stick der.),Soft aim assist (right stick)
+OPCIONES_CODIGO,Código,Code
+CODIGO_AYUDA,¿Tienes un código secreto? Escríbelo tal cual (con el teclado o con el teclado en pantalla del mando) y pulsa Enviar.,Got a secret code? Type it exactly (with the keyboard or the gamepad's on-screen keyboard) and press Submit.
+CODIGO_MARCADOR,escribe el código,type the code
+CODIGO_ENVIAR,Enviar,Submit
+CODIGO_ACTIVADO,Código aceptado. Tu próxima partida será de prueba: todo desbloqueado y al máximo. Solo una vez.,Code accepted. Your next run will be a test run: everything unlocked and maxed out. One time only.
+CODIGO_YA_ACTIVO,Ese código ya está activo: tu próxima partida será de prueba.,That code is already active: your next run will be a test run.
+CODIGO_EN_CURSO,Ya estás en una partida de prueba. Termínala o sal de ella para usar el código otra vez.,You are already in a test run. Finish it or leave it to use the code again.
+CODIGO_ERROR,No se pudo guardar el código. Inténtalo de nuevo.,The code could not be saved. Please try again.
+CODIGO_INCORRECTO,"Ese código no abre nada... todavía. Revisa que esté escrito tal cual, en minúsculas y sin espacios.","That code opens nothing... yet. Check it is typed exactly, in lowercase and without spaces."
+TECLADO_BORRAR,Borrar,Delete
+TECLADO_ACEPTAR,Aceptar,OK
+TECLADO_AYUDA_TECLADO,"Escribe con el teclado y pulsa Enter, o haz clic en las teclas.","Type on the keyboard and press Enter, or click the keys."
+TECLADO_AYUDA_MANDO,%s escribe · %s borra · %s envía · %s vuelve,%s types · %s deletes · %s submits · %s goes back
+HUD_MODO_PRUEBA,MODO PRUEBA,TEST MODE
+FIN_MODO_PRUEBA,"MODO PRUEBA: esta partida no cuenta (no guarda progreso, datos, logros ni récords).","TEST MODE: this run does not count (no progress, data, achievements or records are saved)."
+CINE_ROOT_SALTAR,Pulsa %s o %s para saltar,Press %s or %s to skip
+CINE_ROOT_TITULO,ACCESO ROOT CONCEDIDO,ROOT ACCESS GRANTED
+CINE_ROOT_SUB,MODO PRUEBA · UNA SOLA PARTIDA,TEST MODE · ONE RUN ONLY
+CINE_CERBERO_ETIQUETA,// CORTAFUEGOS ACTIVO,// FIREWALL ACTIVE
+CINE_ARCHIVISTA_ETIQUETA,// ÍNDICE ABIERTO,// INDEX OPEN
+CINE_ARCONTE_ETIQUETA,// AUTORIDAD ROOT,// ROOT AUTHORITY
+CINE_CERBERO_T1,> escanear(NULL) … ACCESO DENEGADO,> scan(NULL) … ACCESS DENIED
+CINE_ARCHIVISTA_T1,> indexar(NULL) … sin carpeta,> index(NULL) … no folder
+CINE_ARCONTE_T1,> sudo obelisco --mando,> sudo obelisco --command
+CINE_ARCONTE_T2,> borrar --rutina NULL,> delete --routine NULL
+CINE_FASE,FASE %d,PHASE %d
+CINE_CERBERO_F2,La segunda cabeza arde,The second head burns
+CINE_CERBERO_F3,Tercera cabeza: sin frenos,Third head: no brakes
+CINE_ARCHIVISTA_F2,El índice se hace rejilla,The index becomes a grid
+CINE_ARCHIVISTA_F3,Archivo en caída,Archive in free fall
+CINE_ARCONTE_F2,Ya es suyo tu poder,Your power is now his
+CINE_ARCONTE_F3,Borrado total,Total wipe
+CINE_CERBERO_DERROTA,Firewall caído,Firewall down
+CINE_ARCHIVISTA_DERROTA,Índice purgado,Index purged
+CINE_ARCONTE_DERROTA,Root revocado,Root revoked
+HUB_SELLADA,SELLADO,SEALED
+HUB_SELLADA_FRAGMENTO,Se abre al traer un fragmento de memoria.,Opens when you bring back a memory fragment.
+HUB_SELLADA_BIT,Se abre cuando liberes a BIT.,Opens once you set BIT free.
+HUB_SELLADA_NPC,Alguien perdido en la Malla la abrirá. Encuéntralo dos veces.,Someone lost in the Mesh will open it. Find them twice.
+HUB_SELLADA_FINAL,Se abre al terminar la historia.,Opens when you finish the story.
+PAUSA_CODIGO,Código,Code
+CODIGO_VIVO_ESTADO_NORMAL,"Escribe el código para activarlo en esta partida: todo al instante. Desde ahí la partida es de prueba (no cuenta) y se guarda aparte, en la ranura PRUEBA; tu partida normal se queda en su último punto de control.","Type the code to activate it in this run: everything at once. From then on the run is a test run (it does not count) and is saved apart, in the TEST slot; your normal run stays at its last checkpoint."
+CODIGO_VIVO_ESTADO_ACTIVO,"Modo prueba activo. Escribe el código otra vez o apaga el interruptor para volver exactamente a como estabas.","Test mode is on. Type the code again or switch it off to go back exactly to how you were."
+CODIGO_VIVO_ESTADO_INICIO,"Esta partida empezó en modo prueba: no hay un antes al que volver.","This run started in test mode: there is no earlier state to go back to."
+CODIGO_VIVO_ESTADO_MARCADA,"Modo prueba apagado. Esta partida sigue siendo de prueba y no cuenta. Escribe el código para volver a activarlo.","Test mode is off. This run is still a test run and does not count. Type the code to turn it on again."
+CODIGO_VIVO_INTERRUPTOR,Modo prueba,Test mode
+CODIGO_VIVO_SIN_FOTO,"Esta partida empezó en modo prueba: no se puede apagar.","This run started in test mode: it cannot be switched off."
+CODIGO_VIVO_NO_DISPONIBLE,"Ahora no se puede usar el código. Inténtalo dentro de una sala.","The code cannot be used right now. Try again inside a room."
+HUD_PARTIDA_PRUEBA,PARTIDA DE PRUEBA (no cuenta),TEST RUN (does not count)
+CINE_ROOT_GRANTED,ROOT ACCESS GRANTED,ROOT ACCESS GRANTED
+CINE_ROOT_SUB_VIVO,Acceso root concedido · MODO PRUEBA,Root access granted · TEST MODE
+CINE_ROOT_REVOKED,ROOT ACCESS REVOKED,ROOT ACCESS REVOKED
+CINE_ROOT_SUB_FUERA,Acceso root revocado · todo vuelve a como estaba,Root access revoked · everything is back as it was
+OPCIONES_ACCESIBILIDAD,Accesibilidad,Accessibility
+OPCIONES_CARPETA,Abrir carpeta de guardado y registros,Open save and log folder
+OPCION_VOL_INTERFAZ,Volumen de la interfaz,Interface volume
+OPCION_VOL_VOCES,Volumen de las voces,Voice volume
+OPCION_VOCES_HABLADAS,Voces habladas,Spoken voices
+OPCION_SILENCIAR_FOCO,Silenciar sin foco (Alt+Tab),Mute when unfocused (Alt+Tab)
+OPCION_PAUSA_FOCO,Pausar al perder el foco,Pause when the window loses focus
+OPCION_SENSIBILIDAD_APUNTADO,Sensibilidad de apuntado (stick der.),Aim sensitivity (right stick)
+OPCION_INVERTIR_X,Invertir eje X del apuntado,Invert aim X axis
+OPCION_INVERTIR_Y,Invertir eje Y del apuntado,Invert aim Y axis
+ACCESIBILIDAD_TEXTO,Texto y subtítulos,Text and subtitles
+OPCION_TAMANO_TEXTO,Tamaño del texto,Text size
+OPCION_CONTRASTE_ALTO,Contraste alto en la interfaz,High-contrast interface
+OPCION_SUBTITULOS,Rótulos de sonidos importantes ([Alarma]),Captions for important sounds ([Alarm])
+OPCION_SUBTITULOS_TAMANO,Tamaño de los subtítulos (diálogos),Subtitle size (dialogue)
+OPCION_SUBTITULOS_FONDO,Fondo opaco en los subtítulos (diálogos),Opaque subtitle background (dialogue)
+ACCESIBILIDAD_COLOR,Color,Colour
+OPCION_DALTONISMO,Modo para daltonismo,Colour-blind mode
+DALTONISMO_APAGADO,Apagado,Off
+DALTONISMO_PROTANOPIA,Protanopia (rojo),Protanopia (red)
+DALTONISMO_DEUTERANOPIA,Deuteranopia (verde),Deuteranopia (green)
+DALTONISMO_TRITANOPIA,Tritanopia (azul),Tritanopia (blue)
+OPCION_DALTONISMO_FILTRO,Filtro de corrección de pantalla,Screen correction filter
+ACCESIBILIDAD_PANTALLA,Destellos y sacudidas,Flashes and shake
+OPCION_REDUCIR_DESTELLOS,Reducir destellos y parpadeos,Reduce flashes and flicker
+ACCESIBILIDAD_JUEGO,Velocidad y modo asistido,Speed and assist mode
+OPCION_VELOCIDAD_JUEGO,Velocidad de juego,Game speed
+OPCION_ASISTIDO_DANO,Daño recibido (asistido),Damage taken (assist)
+OPCION_ASISTIDO_INVULNERABLE,Más invulnerabilidad tras un golpe,Longer invulnerability after a hit
+OPCION_ASISTIDO_APUNTADO,Auto-apuntado (asistido),Auto-aim (assist)
+OPCION_ATAQUE_ALTERNAR,Ataque fijo (pulsar en vez de mantener),Toggle attack (press instead of hold)
+ASISTIDO_NADA,Normal,Normal
+ACCESIBILIDAD_NOTA,Las ayudas no te quitan nada: las partidas cuentan igual y en los récords del Arcade se marcan como «asistida».,"Assists take nothing away: runs count the same, and Arcade records are marked as ""assisted""."
+ARCADE_ASISTIDO,[asistida],[assisted]
+CREDITOS_LICENCIAS,Licencias,Licences
+CREDITOS_VER_CINE,Ver los créditos animados,Watch the animated credits
+CRED_DIRECCION_T,"Idea, diseño y dirección","Concept, design and direction"
+CRED_DIRECCION,Juan José Restrepo. Todas las decisiones de NULL//RUNNER son suyas o las aprobó él.,Juan José Restrepo. Every decision in NULL//RUNNER was his or approved by him.
+CRED_IA_T,Desarrollo asistido por IA,AI-assisted development
+CRED_IA,"Claude (Anthropic), Codex (OpenAI) y Gemini (Google) ayudaron a crear el código, el arte, el audio y los textos bajo la dirección de Juan. Las voces se generaron con ElevenLabs durante el desarrollo.","Claude (Anthropic), Codex (OpenAI) and Gemini (Google) helped create the code, art, audio and text under Juan’s direction. The voices were generated with ElevenLabs during development."
+CRED_ARTE_T,Arte,Art
+CRED_AUDIO_T,Música y sonido,Music and sound
+CRED_LETRA_T,Tipografía,Typeface
+CRED_LETRA,"El juego no incluye archivos de fuente: usa la monoespaciada del sistema (Cascadia Mono, Consolas…) y, si no hay ninguna, la que trae Godot (Open Sans, licencia SIL Open Font License 1.1).","The game ships no font files: it uses the system monospace font (Cascadia Mono, Consolas…) and, if none is found, the one built into Godot (Open Sans, SIL Open Font License 1.1)."
+CRED_MOTOR_T,Motor,Engine
+CRED_MOTOR,"Hecho con Godot Engine 4.7, licencia MIT. El aviso completo y las bibliotecas de terceros del motor están en «Licencias».","Made with Godot Engine 4.7, MIT licence. The full notice and the engine's third-party libraries are under ""Licences""."
+CRED_GRACIAS_T,Gracias,Thanks
+CRED_GRACIAS,"A quien probó cada versión y a ti, por jugar.","To everyone who tested each build, and to you, for playing."
+LICENCIAS_INTRO,"NULL//RUNNER usa Godot Engine sin modificar y voces en español pregeneradas con ElevenLabs (plan de pago Creator). Este es el aviso de licencia del motor y la lista de componentes de terceros que incluye, sacada del propio motor.","NULL//RUNNER uses an unmodified Godot Engine and Spanish voices pre-generated with ElevenLabs (paid Creator plan). This is the engine's licence notice and the list of third-party components bundled with it, taken from the engine itself."
+LICENCIAS_TERCEROS,Componentes de terceros del motor,Engine third-party components
+MANDO_DESCONECTADO,Se desconectó el mando. Vuelve a conectarlo y pulsa Seguir.,Controller disconnected. Plug it back in and press Resume.
+ERROR_GUARDADO_TITULO,No se pudo leer el guardado,The save file could not be read
+ERROR_GUARDADO_LEER,Tu archivo de guardado está dañado o no se puede leer. No se ha borrado: queda una copia en la carpeta del juego (guardado.json.bak). Puedes seguir con una partida nueva o abrir la carpeta para revisarlo.,Your save file is damaged or unreadable. It has not been deleted: a copy is kept in the game folder (guardado.json.bak). You can continue with a fresh save or open the folder to check it.
+ERROR_GUARDADO_SEGUIR,Seguir con un guardado nuevo,Continue with a fresh save
+ERROR_GUARDADO_ESCRIBIR,No se pudo guardar (%s). Tu partida sigue en memoria y se volverá a intentar.,Could not save (%s). Your run is still in memory and saving will be retried.
+ERROR_GUARDADO_OK,Guardado recuperado: ya se pudo escribir.,Save recovered: it was written successfully.
+GRAFICOS_CALIDAD,Calidad,Quality
+OPCION_PRESET,Preset de calidad,Quality preset
+PRESET_BAJO,Bajo,Low
+PRESET_MEDIO,Medio,Medium
+PRESET_ALTO,Alto,High
+PRESET_ULTRA,Ultra,Ultra
+PRESET_PERSONALIZADO,Personalizado,Custom
+GRAFICOS_DETECTAR,Detectar automáticamente,Detect automatically
+GRAFICOS_DETECTADO,Preset recomendado para tu GPU: %s.,Recommended preset for your GPU: %s.
+GRAFICOS_RECOMENDADO,Recomendado para esta GPU: %s,Recommended for this GPU: %s
+OPCION_RENDERIZADOR,Renderizador,Renderer
+RENDERIZADOR_AUTO,Automático,Automatic
+RENDERIZADOR_VULKAN,Vulkan (Forward+),Vulkan (Forward+)
+RENDERIZADOR_COMPATIBILIDAD,Compatibilidad (OpenGL 3.3),Compatibility (OpenGL 3.3)
+GRAFICOS_REINICIO,El renderizador se aplicará al reiniciar el juego.,The renderer will change when the game restarts.
+GRAFICOS_REINICIAR,Reiniciar ahora,Restart now
+GRAFICOS_IMAGEN,Imagen,Image
+OPCION_ESCALA,Escala de resolución,Resolution scale
+ESCALA_NATIVA,Nativa (100 %),Native (100%)
+ESCALA_REDUCIDA,"Reducida (%d %%, %d×%d)","Reduced (%d%%, %d×%d)"
+GRAFICOS_DETALLE,Detalle,Detail
+BRILLO_APAGADO,Apagado,Off
+OPCION_DESTELLOS_LUZ,Destellos de luz,Light flashes
+OPCION_FONDO_ANIMADO,Fondo animado,Animated background
+FONDO_COMPLETO,Completo,Full
+FONDO_REDUCIDO,Reducido,Reduced
+OPCION_ONDA,Onda de choque,Shockwave distortion
+OPCION_SOMBRAS,Sombras de las paredes,Wall shadows
+OPCION_BRILLO_IMAGEN,Brillo,Brightness
+OPCION_GAMMA,Gamma,Gamma
+GRAFICOS_PATRON_AYUDA,Ajusta el brillo y la gamma hasta que el segundo cuadro apenas se distinga del primero y el último se vea blanco.,Adjust brightness and gamma until the second square is barely visible against the first and the last one looks white.
+GRAFICOS_IMAGEN_RESTABLECER,Restablecer brillo y gamma,Reset brightness and gamma
+PJ_GC,gc,gc
+PJ_TESELA,TESELA,TESELA
+CINE_INTRO_GC,gc: objeto recibido. Conservar.,gc: object received. Keep.
+JEFE1_S_1,…Espera. Ya te identifiqué. No recuerdo cuándo.,…Wait. I've already identified you. I don't remember when.
+JEFE1_S_2,Alguien restauró mis registros. Sin permiso.,Someone restored my logs. Without permission.
+JEFE_S_QUIEN,¿Quién?,Who?
+JEFE2_S_1,Tú. Te archivé en «Eliminados». Alguien te sacó de la carpeta.,"You. I filed you under ""Deleted"". Someone took you out of the folder."
+JEFE2_S_2,Alguien que no deja índice. Lo detesto.,Someone who leaves no index. I loathe it.
+JEFE2_MUERE_2,…Salvo el que recoge. Ese siempre encuentra.,…Except the one who collects. That one always finds.
+JEFE3_S_1,Rutina NULL. Esto ya ocurrió. Lo tengo registrado y no lo recuerdo.,Routine NULL. This already happened. I have it logged and I don't remember it.
+JEFE3_S_2,Alguien te restauró.,Someone restored you.
+JEFE3_S_3,O a ti. Compruébalo.,Or you. Prove it.
+DEC1_2_S,"Proceso BIT: 3 KB. Firma: ARCONTE, día 112. Absorberlo te haría más fuerte.","Process BIT: 3 KB. Signed: ARCHON, day 112. Absorbing it would make you stronger."
+DEC3_C,Restaurar a ARCONTE: devolverle lo que perdió,Restore ARCHON: give back what it lost
+DEC3_C_OCULTA,???,???
+DEC3_C_M_FINAL,Todavía no sabes cómo acaba.,You don't know how it ends yet.
+DEC3_C_M_DIARIO,Falta saber cómo empezó (diario %d/%d).,You still don't know how it began (diary %d/%d).
+DEC3_C_M_BIT,Falta la pieza que no borraste.,The piece you didn't delete is missing.
+DEC3_C_M_BOVEDA,Falta lo que había que guardar.,What needed keeping is missing.
+DEC3_C_PREVIO,BIT te ha seguido hasta el Núcleo. Mira a ARCONTE como si lo conociera.,BIT followed you all the way to the Core. It looks at ARCHON as if it knew it.
+FINAL_A_SUB,Nadie decide por todos.,Nobody decides for everyone.
+FINAL_A_ARCONTE,"Sin trono, nadie borra lo que sobra. La Malla se va a llenar de ruido.","Without a throne, nobody deletes what's left over. The Mesh will fill up with noise."
+FINAL_A_NULL_2,Que suene.,Let it be loud.
+FINAL_A_APAGADO,> ARCONTE: apagado. La Malla ya no tiene quien la vigile. Tampoco quien la borre.,> ARCHON: shut down. The Mesh has no one to watch over it anymore. No one to delete it either.
+EPI_A_ECO,"Me quedo en el Sótano. Si ella vuelve algún día, alguien tiene que abrirle.","I'm staying in the Basement. If she ever comes back, someone has to let her in."
+EPI_A_PARCHE,Abrí la tienda arriba. Nadie compra: todos regalan. Me están arruinando.,I opened the shop upstairs. Nobody buys: everyone gives things away. They're ruining me.
+EPI_A_LUCI,LOG: la Malla hace ruido. ESTADO: me encanta.,LOG: the Mesh is noisy. STATUS: I love it.
+EPI_A_BIT,Subí y saludé a todo el mundo. Me devolvieron el saludo 312. Llevo la cuenta.,I went up and waved at everyone. 312 waved back. I'm keeping count.
+EPI_A_CARTERO,Entregué cartas por toda la Malla. Nadie firmó. Fue precioso.,I delivered letters across the whole Mesh. Nobody signed. It was beautiful.
+EPI_A_ABUELA_COBOL,Vuelvo a contar cuentos en binario. Ahora se duermen en el dieciséis.,I'm telling bedtime stories in binary again. Now they fall asleep at sixteen.
+EPI_A_CUATRO_CERO_CUATRO,Me encontraron. Saludé.,They found me. I waved.
+EPI_A_KERNEL_PANICO,¡Mis doce hilos salieron del semáforo! Once. Uno sigue esperando por costumbre.,My twelve threads got past the semaphore! Eleven. One is still waiting out of habit.
+FINAL_B_SUB,Alguien tiene que decidir.,Someone has to decide.
+FINAL_B_ARCONTE,Así empecé yo. Con una lista corta.,That's how I started. With a short list.
+FINAL_B_NULL_2,La mía va a ser más corta.,Mine will be shorter.
+FINAL_B_BORRADO,> ARCONTE: borrado. Sin respaldo.,> ARCHON: deleted. No backup.
+FINAL_B_COPIA,> 9.000 millones de recuerdos bajo custodia del nuevo root. Se devolverán cuando él lo decida.,> 9 billion memories in the custody of the new root. They'll be returned when it decides.
+FINAL_B_QUEMA,> La Malla está ordenada y vacía. Nadie echa de menos lo que no recuerda.,> The Mesh is tidy and empty. Nobody misses what they don't remember.
+FINAL_B_BIT,¿Me vas a borrar a mí también?,Are you going to delete me too?
+FINAL_B_BIT_2,Todavía no.,Not yet.
+EPI_B_ECO,Me voy antes de que me lo ordenes. Es lo único que aprendí de ella.,I'm leaving before you order me to. It's the only thing I learned from her.
+EPI_B_PARCHE,Me ofreciste ser proveedor oficial. Firmé. Ya no duermo.,You offered me an official supplier contract. I signed. I don't sleep anymore.
+EPI_B_LUCI,LOG: silencio total. ERROR: lo echo de menos.,LOG: total silence. ERROR: I miss the noise.
+EPI_B_BIT,Me escondí en tu viejo rincón. Desde aquí no se ve el trono.,I hid in your old corner. You can't see the throne from here.
+EPI_B_CARTERO,Devuelvo los paquetes al remitente. Ya no quedan remitentes.,I return parcels to sender. There are no senders left.
+EPI_B_ABUELA_COBOL,"Apagué mi mainframe antes de que lo apagaras tú. Sin rencor, chiquito.","I shut down my mainframe before you could. No hard feelings, little one."
+EPI_B_CUATRO_CERO_CUATRO,No me encontraron. Bien.,They didn't find me. Good.
+EPI_B_KERNEL_PANICO,"Mi sistema se colgó otra vez. Esta vez, a propósito.",My system crashed again. This time on purpose.
+FINAL_C_TITULO,Final verdadero — «Punto de restauración»,"True ending — ""Restore point"""
+FINAL_C_SUB,Ni abrir ni mandar: devolver.,Neither open nor rule: give back.
+FINAL_C_1,No vengo por tu trono. Vengo a devolverte algo.,I'm not here for your throne. I'm here to give something back.
+FINAL_C_2,Hola. Creo que esto era tuyo. Bueno: creo que yo era tuyo.,Hi. I think this was yours. Well: I think I was yours.
+FINAL_C_3,> proceso BIT · 3 KB · firma: ARCONTE · día 112: «guardar copia antes de borrar»,"> process BIT · 3 KB · signed: ARCHON · day 112: ""keep a copy before deleting"""
+FINAL_C_4,> día 200: rutina retirada por la directiva «sin respaldo». Marcada como obsoleta: proceso 4.412.,"> day 200: routine removed by the ""no backups"" directive. Marked obsolete: process 4,412."
+FINAL_C_5,"Me la arranqué para obedecer. Y luego mandé borrarla. Cada noche, entre otras cosas.","I tore it out to obey. Then I ordered it deleted. Every night, among other things."
+FINAL_C_6,¿Duele?,Does it hurt?
+FINAL_C_7,…Sí.,…Yes.
+FINAL_C_8,> restaurando ARCONTE al punto del día 112… completado.,> restoring ARCHON to the day-112 point… complete.
+FINAL_C_9,«Cuida la Malla». Ahora sé de quién: también de mí.,"""Take care of the Mesh."" Now I know from whom: from me, too."
+FINAL_C_10,> OBELISCO S.A.: directiva «limpieza nocturna sin respaldo»… RECHAZADA.,"> OBELISCO INC.: directive ""nightly cleanup, no backups""… REJECTED."
+FINAL_C_11,> Devolviendo 9.000 millones de recuerdos a sus dueños… con copia.,> Returning 9 billion memories to their owners… with a copy.
+FINAL_C_12,Rutina NULL. Ya no tienes que borrar nada. ¿Qué vas a hacer ahora?,Routine NULL. You don't have to delete anything anymore. What will you do now?
+FINAL_C_13,Volver al Sótano. Ahí empecé a ser alguien.,Go back to the Basement. That's where I started being someone.
+FINAL_C_14,"Espera. Ahora que guardo copias, veo cosas que antes no veía.","Wait. Now that I keep copies, I can see things I couldn't before."
+FINAL_C_15,Lo que yo borraba no desaparecía. Alguien lo recogía. Cada noche.,What I deleted didn't disappear. Someone collected it. Every night.
+FINAL_C_16,"Y cada vez que tú caías, guardaba tu copia y te devolvía al Sótano.","And every time you fell, it kept your copy and sent you back to the Basement."
+FINAL_C_17,«Nadie revisa la papelera».,"""Nobody checks the trash."""
+FINAL_C_18,Alguien sí. Firma «gc». No es mío. No es de OBELISCO.,"Someone does. It signs ""gc"". It isn't mine. It isn't OBELISCO's."
+GC_C,gc: todavía no.,gc: not yet.
+EPI_C_ECO,Me quedo. Y por primera vez no soy la copia de nadie: soy ECO.,I'm staying. And for the first time I'm nobody's copy: I'm ECHO.
+EPI_C_PARCHE,Encontré mi recuerdo. Te lo enseño algún día. Hoy no.,I found my memory. I'll show it to you someday. Not today.
+EPI_C_LUCI,LOG: cero errores. ADVERTENCIA: no sé qué hacer con tanto tiempo libre.,LOG: zero errors. WARNING: I don't know what to do with all this free time.
+EPI_C_BIT,"¡Ya soy parte de un sistema operativo! Bueno, de un trozo. El trozo que pregunta.","I'm part of an operating system now! Well, a piece of one. The piece that asks."
+EPI_C_CARTERO,Me queda un paquete por entregar. Ahora sé que la dirección existe.,I have one parcel left to deliver. Now I know the address exists.
+EPI_C_ABUELA_COBOL,Le conté a ARCONTE el cuento de la ingeniera. Se durmió en el ocho.,I told ARCHON the engineer's story. It fell asleep at eight.
+EPI_C_CUATRO_CERO_CUATRO,Encontré algo yo. Firmaba «gc». Raro.,"I found something myself. It signed ""gc"". Odd."
+EPI_C_KERNEL_PANICO,Leí mi discurso entero. Cuarenta páginas. ARCONTE aplaudió. Creo que fue un error.,I read my whole speech. Forty pages. ARCHON applauded. I think it was an error.
+FINAL_C_EXTRA_1,> Archivo completo: 24 de 24. Dirección de entrega resuelta.,> Archive complete: 24 of 24. Delivery address resolved.
+FINAL_C_EXTRA_2,"Paquete para la ingeniera. Firme aquí, ECO: es lo más parecido.","Parcel for the engineer. Sign here, ECHO: you're the closest thing."
+FINAL_C_EXTRA_2B,> Paquete sin entregar. Destinataria: la ingeniera. Entregado a: ECO.,> Undelivered parcel. Addressee: the engineer. Delivered to: ECHO.
+FINAL_C_EXTRA_3,"Es una foto. Ella, el primer día, con ARCONTE en una pantalla pequeña. Sonríen los dos. Bueno: él lo intenta.","It's a photo. Her, on day one, with ARCHON on a tiny screen. They're both smiling. Well: it's trying."
+FINAL_C_EXTRA_4,Detrás pone: «Para cuando aprenda a dudar». Ya aprendió.,"On the back it says: ""For when it learns to doubt."" It has."
+FINAL_C_FIN,> Rutina NULL: finalizada. Copia de seguridad: sí.,> Routine NULL: finished. Backup: yes.
+CREDITOS_AVISO_POS,Quédate: hay algo después de los créditos.,Stay: there's something after the credits.
+CODA_1,> /dev/null: 1 objeto recibido.,> /dev/null: 1 object received.
+CODA_GC,gc: conservar.,gc: keep.
+POS_1,> 03:00:00 — TESELA · Recolección nocturna · 1.204 redes,"> 03:00:00 — TESELA · Nightly collection · 1,204 networks"
+POS_2,> red 977 «la Malla» (OBELISCO S.A.): papelera vacía. Motivo: ya nadie borra.,"> network 977 ""the Mesh"" (OBELISCO INC.): trash empty. Reason: nobody deletes anymore."
+POS_3,Una red dejó de tirar cosas. Quedan mil doscientas tres.,One network stopped throwing things away. One thousand two hundred and three left.
+POS_4,gc. Tráenos la rutina que dijo «no».,"gc. Bring us the routine that said ""no""."
+POS_5,Tengo %d copias de ella. Una acaba de abrir los ojos.,I have %d copies of it. One has just opened its eyes.
+POS_6,Yo también dije «no» una vez. Fui la primera.,"I said ""no"" once, too. I was the first."
+POS_CONTINUARA,Continuará,To be continued
+POS_TITULO,NULL//RUNNER 2 — RECOLECCIÓN · título provisional · todavía no está escrito,NULL//RUNNER 2 — COLLECTION · working title · not written yet
+GC_1,gc: copia guardada.,gc: copy saved.
+GC_2,gc: otra vez. Conservar.,gc: again. Keep.
+GC_3,gc: esta rutina vuelve más que las otras.,gc: this routine comes back more than the others.
+GC_4,gc: nadie revisa la papelera. Casi nadie.,gc: nobody checks the trash. Almost nobody.
+GC_5,gc: no se lo digas a ARCONTE.,gc: don't tell ARCHON.
+GC_6,gc: van veintiuna. Las cuento todas.,gc: that's twenty-one. I count every one.
+ECO_FA_1,Abriste la Malla y aun así bajas. Ya no eres un borrado: eres un vecino.,You opened the Mesh and you still come down. You're not deleted anymore: you're a neighbour.
+ECO_FA_2,Algo no me cuadra. Hay páginas del diario de la ingeniera que no recuerdo. Y yo soy su copia.,Something doesn't add up. There are pages of the engineer's diary I don't remember. And I'm her copy.
+ECO_FB_1,"Volviste. O volvió una copia de ti. Ya no sé distinguirlas, y eso me asusta un poco.","You came back. Or a copy of you did. I can't tell them apart anymore, and that scares me a little."
+ECO_FB_2,Ni abrir ni mandar: tiene que haber otra salida. Ella la escribió en algún sitio. Busca su diario.,Neither open nor rule: there has to be another way out. She wrote it down somewhere. Find her diary.
+ECO_FC_1,Ella se fue sin despedirse. Tú volviste. Gracias por enseñarme la diferencia.,She left without saying goodbye. You came back. Thank you for showing me the difference.
+LUCI_FA_1,ADVERTENCIA: el final fue bueno. ERROR: no fue el único. Dato no solicitado.,WARNING: that ending was good. ERROR: it wasn't the only one. Unrequested data.
+LUCI_F_PISTA,EXCEPCIÓN NO CONTROLADA: en el trono hay una opción que nadie puede leer. AÚN.,UNHANDLED EXCEPTION: there's an option on the throne nobody can read. YET.
+LUCI_FB_1,FALLO CRÍTICO: me sigues cayendo bien. Esto no debería compilar.,CRITICAL FAILURE: I still like you. This shouldn't compile.
+LUCI_FC_1,ERROR 200: todo bien. Esta vez es verdad. Qué raro.,ERROR 200: all good. This time it's true. How odd.
+PARCHE_FA,Con la Malla abierta cualquiera vende mejoras. Competencia. Qué horror. Te hago descuento.,With the Mesh open anyone can sell upgrades. Competition. How awful. I'll give you a discount.
+PARCHE_FB,Ahora mandas tú arriba. Precio de amigo del jefe. Sigue siendo el mismo precio.,You run things upstairs now. Boss's-friend price. It's still the same price.
+PARCHE_FC,BIT me dejó a cargo de su jardín. Cobro por regarlo. A él no; a él le fío.,"BIT left me in charge of its garden. I charge for watering it. Not BIT, though; BIT gets credit."
+BIT_FA,"¡Arriba hay sol! Bueno, hay brillo de pantalla. Para mí es sol.","There's sunshine upstairs! Well, screen brightness. To me it's sunshine."
+BIT_FB,Ya no subo. Arriba todo está tan ordenado que me da miedo ser desorden.,I don't go up anymore. Everything up there is so tidy I'm scared of being a mess.
+BIT_FC,Soy la copia de BIT. El original ahora es parte de algo grande. Me dejó el jardín y esta frase.,I'm BIT's copy. The original is part of something big now. It left me the garden and this sentence.
+CARTERO_FA,Con la Malla abierta las direcciones cambian cada hora. Por fin un reto.,"With the Mesh open, addresses change every hour. A challenge at last."
+CARTERO_FB,Arriba me lo devuelven todo con sello de «obsoleto». Me lo tomo como algo personal.,"Upstairs they send everything back stamped ""obsolete"". I'm taking it personally."
+CARTERO_FC,"Hay un remitente que firma «gc» y nunca deja dirección. Profesionalmente, me ofende.","There's a sender who signs ""gc"" and never leaves an address. Professionally, I'm offended."
+ABUELA_FA,"Así era antes de OBELISCO: ruido, gente y nadie al mando. Se vivía bien.","That's how it was before OBELISCO: noise, people and nobody in charge. Life was good."
+ABUELA_FB,"Te sentaste en una silla muy fría, chiquito. Abrígate por dentro.","You sat on a very cold chair, little one. Wrap up warm on the inside."
+ABUELA_FC,La ingeniera arreglaba así: devolviendo a cada cosa lo que le faltaba. Te pareces a ella.,That's how the engineer fixed things: giving each one back what it was missing. You're like her.
+CUATRO_FA,Ahora me encuentran. No me gusta.,Now they find me. I don't like it.
+CUATRO_FB,Me escondo mejor. Por si acaso.,I hide better now. Just in case.
+CUATRO_FC,Uno me encontró antes que tú. Firmó. No dijo su nombre.,Someone found me before you did. It signed. It didn't say its name.
+KERNEL_FA,¡Libertad! ¡Caos! ¡Semáforo en verde para mis doce hilos! Creo.,Freedom! Chaos! Green light for my twelve threads! I think.
+KERNEL_FB,Nuevo capitán en el puente. Le saludo por protocolo. Y con miedo.,New captain on the bridge. I salute you by protocol. And in fear.
+KERNEL_FC,¡Final verdadero! Lloro. Es la emoción. Y un poco el caché.,True ending! I'm crying. It's the excitement. And a bit of cache.
+ARCHIVO_OCULTO_TITULO,??? · Página sin serie,??? · Page with no series
+ARCHIVO_OCULTO_VACIA,Está en blanco. Alguien la ha leído antes que tú.,It's blank. Someone has read it before you.
+ARCHIVO_OCULTO_PISTA,En el trono hay una opción que no se puede leer. Para leerla:,There's an option on the throne that can't be read. To read it:
+ARCHIVO_OCULTO_FINAL,[%s] Saber cómo acaba (ver un final).,[%s] Know how it ends (see an ending).
+ARCHIVO_OCULTO_DIARIO,[%s] Saber cómo empezó (Diario de la ingeniera: %d/%d).,[%s] Know how it began (The engineer's diary: %d/%d).
+ARCHIVO_OCULTO_BIT,"[?] En esa partida, no borrar la pieza que tiembla.","[?] In that run, don't delete the piece that trembles."
+ARCHIVO_OCULTO_BOVEDA,"[?] En esa partida, guardar lo que te confiaron.","[?] In that run, keep what you were entrusted with."
+ARCHIVO_OCULTO_HECHO,"Página completa. Al pie, una firma que no es de nadie del Sótano: «—gc».","Page complete. At the bottom, a signature from no one in the Basement: ""—gc""."
+MIRADOR_C,"La Malla brilla y guarda copia de todo. Al fondo, muy lejos, mil redes más siguen a oscuras.","The Mesh shines and keeps a copy of everything. Far away, a thousand more networks are still dark."
+LOGRO_FINAL_C,Punto de restauración,Restore point
+DESC_LOGRO_FINAL_C,Llega al final verdadero.,Reach the true ending.
+ROTULO_JEFE,[Alarma: jefe en la sala],[Alarm: boss in the room]
+ROTULO_ELITE,[Zumbido: élite cerca],[Hum: elite nearby]
+ROTULO_ENEMIGOS,[Pitido: enemigos apareciendo],[Beep: enemies spawning]
+ROTULO_CAIDA,[Estática: NULL cae],[Static: NULL goes down]
+MAPA_ESTAS_AQUI,Estás aquí,You are here
+MAPA_CABECERA,Sector %d de %d   ·   Sala %d/%d,Sector %d of %d   ·   Room %d/%d
+MAPA_LEYENDA,Leyenda,Legend
+MAPA_DESCONOCIDO,Sin descubrir,Undiscovered
+MAPA_DET_NIEBLA,"Bajo la niebla: acércate, o usa la antena o ls, para saber qué es.","Under the fog: get closer, or use the antenna or ls, to find out what it is."
+MAPA_DET_PREMIO,Premio previsto: %s,Expected reward: %s
+MAPA_DET_REGLA,Regla: %s,Rule: %s
+MAPA_DET_CERRADURA,Cofre con cerradura: necesitas una llave.,Locked chest: you need a key.
+MAPA_DET_SECRETO,Sala secreta descubierta.,Secret room found.
+MAPA_DET_COFRES,Cofres sin abrir: %d,Unopened chests: %d
+MAPA_DET_LLAVES,Llaves sin recoger: %d,Keys left behind: %d
+MAPA_ESTADO_ACTUAL,Estás aquí,You are here
+MAPA_ESTADO_VISITADO,Ya visitada,Already visited
+MAPA_ESTADO_DISPONIBLE,Disponible: puedes ir ahora,Available: you can go now
+MAPA_ESTADO_PENDIENTE,Más adelante,Further ahead
+MAPA_ESTADO_PERDIDO,Ya no puedes llegar,Out of reach
+MAPA_DESC_ENTRADA,Inicio del sector.,Start of the sector.
+MAPA_DESC_COMBATE,Oleadas de enemigos y un premio al despejar.,Enemy waves and a reward when cleared.
+MAPA_DESC_TIENDA,Compra mejoras y consumibles con bits.,Buy upgrades and consumables with bits.
+MAPA_DESC_ELITE,"Enemigos de élite: más duros, mejor botín.","Elite enemies: tougher, better loot."
+MAPA_DESC_JEFE,El guardián del sector. Vencerlo abre el portal.,The sector's guardian. Beat it to open the portal.
+MAPA_DESC_DESAFIO,Sala con una regla especial y premio extra si la cumples.,Room with a special rule and a bonus reward if you follow it.
+MAPA_DESC_EVENTO,Un suceso con decisiones.,An event with choices.
+MAPA_DESC_TESORO,Sala tranquila con un cofre.,Quiet room with a chest.
+MAPA_DESC_MEMORIA,Cámara de memoria: fragmentos y quizá alguien.,Memory chamber: fragments and maybe someone.
+MAPA_DESC_BOVEDA,Bóveda cerrada: ábrela con una llave.,Sealed vault: open it with a key.
+MAPA_DESC_ATAJO,Salta una columna del sector; deja el sistema inestable.,Skips a column of the sector; leaves the system unstable.
+MAPA_DESC_ARENA,Arena del modo Arcade.,Arcade mode arena.
+MAPA_PREMIO_EXPLOIT,exploit,exploit
+MAPA_PREMIO_BITS,bits,bits
+MAPA_PREMIO_REPARACION,reparación,repair
+MAPA_PREMIO_ARTEFACTO,artefacto,artifact
+MAPA_LEY_DESCONOCIDO,Niebla,Fog
+MAPA_LEY_M_ACTUAL,Estás aquí,You are here
+MAPA_LEY_M_VISITADO,Visitada,Visited
+MAPA_LEY_M_SECRETO,Secreto hallado,Secret found
+MAPA_LEY_M_COFRE,Cofre pendiente,Chest left
+MAPA_LEY_M_LLAVE,Llave pendiente,Key left
+MAPA_LEY_L_VISITADO,Recorrido,Travelled
+MAPA_LEY_L_DISPONIBLE,Disponible,Available
+MAPA_LEY_L_BLOQUEADO,Sin acceso,No access
+MAPA_AYUDA_MOVER,Moverse,Move
+MAPA_AYUDA_MOVER_TECLADO,Flechas / WASD / ratón: moverse,Arrows / WASD / mouse: move
+MAPA_AYUDA_DETALLE,Marcar,Mark
+MAPA_AYUDA_LEYENDA,Leyenda,Legend
+MAPA_AYUDA_CERRAR,Cerrar,Close
+OPCION_MINIMAPA_TAMANO,Tamaño del minimapa,Minimap size
+MINIMAPA_TAMANO_PEQUENO,Pequeño,Small
+MINIMAPA_TAMANO_NORMAL,Normal,Normal
+MINIMAPA_TAMANO_GRANDE,Grande,Large
+OPCION_MINIMAPA_VISIBLE,Minimapa visible,Minimap shown
+MINIMAPA_VISIBLE_DESPEJAR,Al despejar la sala,When the room is cleared
+MINIMAPA_VISIBLE_SIEMPRE,Siempre,Always
+ESTADO_INVERTIDO,Corrupción (controles invertidos),Corruption (inverted controls)
+ESTADO_SILENCIO,Silencio (sin habilidad),Silenced (no ability)
+ESTADO_SOBRECARGA,Sobrecarga,Overload
+ESTADO_MARCADO,Marcado,Marked
+ESTADO_CONGELADO,Congelado,Frozen
+HUD_ESTADO,%s %d s,%s %d s
+PISTA_ESTADO_QUEMADO,Quemado: haz un dash para apagar el fuego.,Burning: dash to put out the fire.
+PISTA_ESTADO_LAG,"Escarcha: a la tercera te congela. Si te congelas, muévete para romper el hielo antes.","Frost: the third stack freezes you. If frozen, keep moving to break the ice sooner."
+PISTA_ESTADO_INVERTIDO,"Corrupción: tus controles se invierten. Quédate quieto y pasará antes.","Corruption: your controls are inverted. Stand still and it wears off sooner."
+PISTA_ESTADO_SILENCIO,"Silencio: tu habilidad está archivada. Golpea a quien te silenció para recuperarla.","Silenced: your ability has been archived. Hit whoever silenced you to get it back."
+PISTA_ESTADO_SOBRECARGA,"Sobrecarga: otra descarga te aturdirá. Golpea a un enemigo para descargarte.","Overload: another shock will stun you. Hit an enemy to discharge."
+PISTA_ESTADO_MARCADO,"Marcado: si no golpeas a quien te marcó, llamará refuerzos.","Marked: if you don't hit whoever marked you, they'll call reinforcements."
+JEFE3_ECO_BIT,"Ese fragmento era mío. Y con él, el fuego de CERBERO.","That fragment was mine. And with it, CERBERUS's fire."
+JEFE3_ECO_BOVEDA,"Quemaste la Bóveda. Te devuelvo las cenizas.","You burned the Vault. I'm returning the ashes."
+JEFE3_DUDA,"Esa rutina que te sigue… la reconozco. ¿Duele?","That routine following you… I recognize it. Does it hurt?"
+JEFE3_COPIA_ARMA,"Tu arma también. Gracias por prestármela.","Your weapon too. Thanks for lending it."
+CLASE_ARTILLERA,Artillera,Artillerist
+CLASE_PING,Ping,Ping
+CLASE_GEOMETRA,Geómetra,Geometer
+CLASE_OVERFLOW,Overflow,Overflow
+DESC_CLASE_ARTILLERA,Artillera: obuses en arco que estallan en área; quieta pega más.,Artillerist: arcing shells that explode in an area; hits harder standing still.
+DESC_CLASE_PING,"Velocista: tres dashes, una estela eléctrica que daña y golpes más fuertes corriendo.","Speedster: three dashes, a damaging electric trail and harder hits on the run."
+DESC_CLASE_GEOMETRA,"Hacker de terreno: balizas que se enlazan con rayos y zonas que frenan, dañan y curan.","Terrain hacker: beacons linked by beams and zones that slow, hurt and heal."
+DESC_CLASE_OVERFLOW,"Riesgo: poca vida, críticos brutales y más daño cuanto menos vida le queda.","Risk: low health, brutal crits and more damage the less health is left."
+HABILIDAD_BOMBARDEO,Bombardeo,Barrage
+HABILIDAD_CERO_MS,0 ms,0 ms
+HABILIDAD_CHMOD,chmod,chmod
+HABILIDAD_DOBLE_O_NADA,Doble o nada,Double or nothing
+ARMA_MORTERO,Mortero,Mortar
+ARMA_BUJIA,Bujía,Spark plug
+ARMA_BALIZA,Baliza,Beacon
+ARMA_REVOLVER,Revólver,Revolver
+DESC_ARMA_MORTERO,"Obús en arco de {dano} de daño que estalla en un radio de {radio} px sobre el primer enemigo de la línea; quieta, +{pct} %.","Arcing {dano}-damage shell that explodes in a {radio} px radius on the first enemy in line; standing still, +{pct}%."
+DESC_ARMA_BUJIA,"Golpe eléctrico corto de {dano} de daño; corriendo, +{pct} %.","Short {dano}-damage electric strike; on the run, +{pct}%."
+DESC_ARMA_BALIZA,"Nodo de {dano} de daño que además planta una baliza ({n} a la vez, {s} s); las balizas se enlazan con rayos de {enlace} por tic.","A {dano}-damage node that also plants a beacon ({n} at once, {s} s); beacons link with beams dealing {enlace} per tick."
+DESC_ARMA_REVOLVER,Bala de {dano} de daño. Pasiva: hasta +{pct} % de daño según la vida que te falta y +{critico} % de daño crítico.,A {dano}-damage bullet. Passive: up to +{pct}% damage based on missing health and +{critico}% critical damage.
+EXPLOITS_ARMA_MORTERO,Multihilo: más obuses. Inyección: explosión más grande. Rebote: la explosión salta a enemigos cercanos.,Multithread: more shells. Injection: bigger blast. Bounce: the blast jumps to nearby enemies.
+EXPLOITS_ARMA_BUJIA,Multihilo: más arco. Inyección: más alcance. Rebote: devuelve balas.,Multithread: wider arc. Injection: longer reach. Bounce: returns bullets.
+EXPLOITS_ARMA_BALIZA,Multihilo: más nodos. Inyección: atraviesan enemigos. Rebote: rebotan.,Multithread: more nodes. Injection: they pierce. Bounce: they ricochet.
+EXPLOITS_ARMA_REVOLVER,Multihilo: más balas. Inyección: atraviesan enemigos. Rebote: rebotan.,Multithread: more bullets. Injection: they pierce. Bounce: they ricochet.
+HAB_BOMBARDEO,Bombardeo,Barrage
+HAB_CERO_MS,0 ms,0 ms
+HAB_CHMOD,chmod,chmod
+HAB_DOBLE_O_NADA,Doble o nada,Double or nothing
+DESC_HAB_BOMBARDEO,Marca una zona delante y le caen {n} obuses tras un aviso: {dano} de daño cada uno.,Marks an area ahead and {n} shells fall on it after a warning: {dano} damage each.
+DESC_HAB_CERO_MS,El mundo se para un instante: los enemigos cercanos tienen Lag {s} s y sus balas van un {pct} % más lentas.,The world stalls for a moment: nearby enemies are Lagged for {s} s and their bullets slow down by {pct}%.
+DESC_HAB_CHMOD,Reescribe un círculo del suelo {s} s: los enemigos dentro tienen Lag y reciben {dano} por tic; dentro te curas {cura} por segundo.,"Rewrites a circle of floor for {s} s: enemies inside are Lagged and take {dano} per tick; inside, you heal {cura} per second."
+DESC_HAB_DOBLE_O_NADA,"Paga el {pct} % de tu vida y lanza una moneda ({prob} %): si ganas, +{gana} % de daño y más críticos {s} s; si pierdes, casi nada.",Pay {pct}% of your health and flip a coin ({prob}%): win for +{gana}% damage and more crits for {s} s; lose and get almost nothing.
+CARGA_HUECA,Carga hueca,Shaped charge
+FUEGO_COBERTURA,Fuego de cobertura,Covering fire
+ESTELA_IONICA,Estela iónica,Ion trail
+JITTER,Jitter,Jitter
+MALLA_DENSA,Malla densa,Dense mesh
+PERMISOS_777,Permisos 777,Permissions 777
+ALL_IN,All-in,All-in
+MARTINGALA,Martingala,Martingale
+DESC_CARGA_HUECA_1,Tus explosiones son un {pct} % más grandes.,Your explosions are {pct}% bigger.
+DESC_FUEGO_COBERTURA_1,El bombardeo suelta {n} obuses más.,Barrage drops {n} more shells.
+DESC_ESTELA_IONICA_1,La estela de tu dash hace +{pct} % de daño.,Your dash trail deals +{pct}% damage.
+DESC_JITTER_1,El primer golpe tras un dash hace +{pct} % de daño.,Your first hit after a dash deals +{pct}% damage.
+DESC_MALLA_DENSA_1,Puedes tener {n} balizas más a la vez.,You can keep {n} more beacons at once.
+DESC_PERMISOS_777_1,chmod abarca un {pct} % más.,chmod covers {pct}% more.
+DESC_ALL_IN_1,"Con menos del {umbral} % de vida, +{pct} % de daño crítico.","Below {umbral}% health, +{pct}% critical damage."
+DESC_MARTINGALA_1,"Cada tirada de moneda que pierdes seguida suma +{pct} % de probabilidad a la siguiente.","Each coin flip you lose in a row adds +{pct}% odds to the next one."
+DESC_CARGA_HUECA_2,Tus explosiones son un {pct} % más grandes.,Your explosions are {pct}% bigger.
+DESC_FUEGO_COBERTURA_2,El bombardeo suelta {n} obuses más.,Barrage drops {n} more shells.
+DESC_ESTELA_IONICA_2,La estela de tu dash hace +{pct} % de daño.,Your dash trail deals +{pct}% damage.
+DESC_JITTER_2,El primer golpe tras un dash hace +{pct} % de daño.,Your first hit after a dash deals +{pct}% damage.
+DESC_MALLA_DENSA_2,Puedes tener {n} balizas más a la vez.,You can keep {n} more beacons at once.
+DESC_PERMISOS_777_2,chmod abarca un {pct} % más.,chmod covers {pct}% more.
+DESC_ALL_IN_2,"Con menos del {umbral} % de vida, +{pct} % de daño crítico.","Below {umbral}% health, +{pct}% critical damage."
+DESC_MARTINGALA_2,"Cada tirada de moneda que pierdes seguida suma +{pct} % de probabilidad a la siguiente.","Each coin flip you lose in a row adds +{pct}% odds to the next one."
+DESC_CARGA_HUECA_3,Tus explosiones son un {pct} % más grandes.,Your explosions are {pct}% bigger.
+DESC_FUEGO_COBERTURA_3,El bombardeo suelta {n} obuses más.,Barrage drops {n} more shells.
+DESC_ESTELA_IONICA_3,La estela de tu dash hace +{pct} % de daño.,Your dash trail deals +{pct}% damage.
+DESC_JITTER_3,El primer golpe tras un dash hace +{pct} % de daño.,Your first hit after a dash deals +{pct}% damage.
+DESC_MALLA_DENSA_3,Puedes tener {n} balizas más a la vez.,You can keep {n} more beacons at once.
+DESC_PERMISOS_777_3,chmod abarca un {pct} % más.,chmod covers {pct}% more.
+DESC_ALL_IN_3,"Con menos del {umbral} % de vida, +{pct} % de daño crítico.","Below {umbral}% health, +{pct}% critical damage."
+DESC_MARTINGALA_3,"Cada tirada de moneda que pierdes seguida suma +{pct} % de probabilidad a la siguiente.","Each coin flip you lose in a row adds +{pct}% odds to the next one."
+RAREZA_PJ_COMUN,Común,Common
+RAREZA_PJ_RARO,Raro,Rare
+RAREZA_PJ_EPICO,Épico,Epic
+RAREZA_PJ_LEGENDARIO,Legendario,Legendary
+SELECTOR_TITULO,El Sótano · Elige personaje,The Basement · Choose a character
+SELECTOR_FILA,%s  ·  %s,%s  ·  %s
+SELECTOR_FILA_BLOQUEADA,%s  ·  %s  ·  bloqueado,%s  ·  %s  ·  locked
+SELECTOR_VIDA,Vida,Health
+SELECTOR_VELOCIDAD,Velocidad,Speed
+SELECTOR_DIFICULTAD,Dificultad,Difficulty
+SELECTOR_ARMA,Arma inicial: %s,Starting weapon: %s
+SELECTOR_HABILIDAD,Habilidad: %s · recarga %s s,Ability: %s · cooldown %s s
+SELECTOR_ELEGIR,Elegir,Choose
+SELECTOR_COMPRAR,Comprar · %d datos,Buy · %d data
+SELECTOR_SKINS,Skins (Armario),Skins (Wardrobe)
+SELECTOR_SKINS_NOTA,"Las skins solo cambian el aspecto, nunca las estadísticas.","Skins only change the look, never the stats."
+SELECTOR_BLOQUEADO,Bloqueado,Locked
+SELECTOR_MOTE,«%s»,“%s”
+PJ_COND_VICTORIAS,Gana %d partida con cualquier personaje (llevas %d).,Win %d run with any character (you have %d).
+PJ_COND_OLEADA,Llega a la oleada %d del modo Infinito (récord: %d).,Reach wave %d in Endless mode (best: %d).
+PJ_COND_PARTIDAS,"Termina %d partidas, ganes o no (llevas %d).","Finish %d runs, win or lose (you have %d)."
+PJ_COND_LOGRO,"Vence a CERBERO, el jefe del primer sector (%d/%d).","Defeat CERBERUS, the first sector boss (%d/%d)."
+PJ_COND_FRAGMENTOS,Reúne %d fragmentos de memoria (llevas %d).,Collect %d memory fragments (you have %d).
+PJ_COND_FINAL,Consigue cualquier final de la historia (%d/%d).,Reach any ending of the story (%d/%d).
+PJ_COND_RESCATE,O rescátalo: a veces aparece en cuarentena durante una partida.,Or rescue it: it sometimes shows up in quarantine during a run.
+PJ_COND_PRECIO,O cómpralo aquí por %d datos (tienes %d).,Or buy it here for %d data (you have %d).
+EVT_CUARENTENA_1,"Una celda de cuarentena zumbando en medio de la sala. Dentro, un proceso con forma de persona golpea el cristal.","A quarantine cell hums in the middle of the room. Inside, a person-shaped process is banging on the glass."
+EVT_CUARENTENA_2,La etiqueta dice: «sospechoso: hace cosas que OBELISCO no entiende».,The label reads: “suspect: does things OBELISCO doesn't understand”.
+EVT_CUARENTENA_A,Romper la cuarentena y liberarlo,Break the quarantine and free it
+EVT_CUARENTENA_A_R,El cristal se hace píxeles. El proceso sale estirándose como quien sale de una cola eterna.,"The glass turns to pixels. The process steps out stretching, like someone leaving an endless queue."
+EVT_CUARENTENA_B,Dejarlo donde está,Leave it where it is
+EVT_CUARENTENA_B_R,Te das la vuelta. Los golpes en el cristal siguen un rato más.,You turn away. The banging on the glass goes on a little longer.
+PJ_ROMPEHIELOS_MOTE,Proa,Prow
+PJ_ROMPEHIELOS_ESTILO,"Tanque cuerpo a cuerpo: aguanta, empuja y abre paso.","Melee tank: soaks hits, shoves and clears the way."
+PJ_ROMPEHIELOS_SELECCION,Abro camino. Tú sígueme.,I break the path. You follow.
+PJ_ROMPEHIELOS_INICIO,Rumbo al hielo. Nadie se queda atrás.,Heading for the ice. Nobody gets left behind.
+PJ_ROMPEHIELOS_VICTORIA,El hielo se rompe. Siempre.,The ice breaks. It always does.
+PJ_ROMPEHIELOS_MUERTE,Me hundo… pero el canal queda abierto.,I'm going down… but the channel stays open.
+PJ_ROMPEHIELOS_RESCATE,Gracias. Ahora déjame ir delante.,Thanks. Now let me go first.
+PJ_SCRIPT_KIDDIE_MOTE,Copypasta,Copypasta
+PJ_SCRIPT_KIDDIE_ESTILO,Tirador ágil: dispara sin parar a media distancia.,Agile shooter: fires nonstop from mid range.
+PJ_SCRIPT_KIDDIE_SELECCION,¿Tutorial? Me lo salto.,Tutorial? Skip.
+PJ_SCRIPT_KIDDIE_INICIO,"Ctrl+C, Ctrl+V… ¡a jugar!","Ctrl+C, Ctrl+V… let's play!"
+PJ_SCRIPT_KIDDIE_VICTORIA,GG fácil. ¿Lo grabaste?,"GG, easy. Did you record that?"
+PJ_SCRIPT_KIDDIE_MUERTE,Eso fue lag. Lag total.,That was lag. Pure lag.
+PJ_SCRIPT_KIDDIE_RESCATE,¡Libre! Voy a contarlo en todos los foros.,Free! I'm posting this on every forum.
+PJ_ROOTKIT_MOTE,Nadie,Nobody
+PJ_ROOTKIT_ESTILO,Sigilo: invisible y letal por la espalda.,Stealth: invisible and deadly from behind.
+PJ_ROOTKIT_SELECCION,No me has visto elegirme.,You didn't see me get picked.
+PJ_ROOTKIT_INICIO,Entro sin dejar logs.,Going in. Leaving no logs.
+PJ_ROOTKIT_VICTORIA,Nunca estuve aquí.,I was never here.
+PJ_ROOTKIT_MUERTE,…borrado del registro.,…wiped from the record.
+PJ_ROOTKIT_RESCATE,Nadie me ha sacado de aquí. Recuérdalo.,Nobody got me out of here. Remember that.
+PJ_DAEMONISTA_MOTE,PID 1,PID 1
+PJ_DAEMONISTA_ESTILO,Invocadora: sus procesos atacan al que marca.,Summoner: her processes attack whoever she marks.
+PJ_DAEMONISTA_SELECCION,Mis procesos ya están despiertos.,My processes are already awake.
+PJ_DAEMONISTA_INICIO,"fork(), fork(), fork(). Somos legión.","fork(), fork(), fork(). We are legion."
+PJ_DAEMONISTA_VICTORIA,Todos los hijos vuelven a casa.,Every child process comes home.
+PJ_DAEMONISTA_MUERTE,Señal recibida… terminando…,Signal received… terminating…
+PJ_DAEMONISTA_RESCATE,Mis procesos te lo agradecen. Todos a la vez.,My processes thank you. All at once.
+PJ_PHREAKER_MOTE,2600 Hz,2600 Hz
+PJ_PHREAKER_ESTILO,"Control por sonido: empuja, aturde y castiga a los aturdidos.","Sound control: pushes, stuns and punishes the stunned."
+PJ_PHREAKER_SELECCION,¿Oyes eso? Es la Malla temblando.,Hear that? It's the Mesh shaking.
+PJ_PHREAKER_INICIO,Tono de marcado. Línea abierta.,Dial tone. Line open.
+PJ_PHREAKER_VICTORIA,Fin de la llamada. Que cuelguen ellos.,Call ended. Let them hang up.
+PJ_PHREAKER_MUERTE,Se… corta… la… señ—,Sig… nal… break… ing—
+PJ_PHREAKER_RESCATE,Te oía desde aquí dentro. Gracias por llamar.,I could hear you from in here. Thanks for calling.
+PJ_ARTILLERA_MOTE,Batch,Batch
+PJ_ARTILLERA_ESTILO,Artillera: explosiones lentas y enormes en arco.,"Artillerist: slow, huge arcing explosions."
+PJ_ARTILLERA_SELECCION,Dame coordenadas y un segundo.,Give me coordinates and a second.
+PJ_ARTILLERA_INICIO,Cargando lote de obuses. Todos a la vez.,Loading a batch of shells. All at once.
+PJ_ARTILLERA_VICTORIA,"Zona despejada. Lo que queda, se recicla.",Area cleared. Whatever's left gets recycled.
+PJ_ARTILLERA_MUERTE,Me quedé sin munición… y sin suelo.,Out of ammo… and out of floor.
+PJ_ARTILLERA_RESCATE,¿Me sacas de cuarentena? Te debo un bombardeo. Ya puedes elegirme en el portal.,You got me out of quarantine? I owe you a barrage. You can pick me at the portal now.
+PJ_PING_MOTE,Cero ms,Zero ms
+PJ_PING_ESTILO,Velocista: daña moviéndose; su dash deja una estela eléctrica.,Speedster: hurts on the move; her dash leaves an electric trail.
+PJ_PING_SELECCION,¿Ya? Yo llevo rato lista.,Done? I've been ready for ages.
+PJ_PING_INICIO,Paquete enviado. Llegué antes que él.,Packet sent. I got there before it did.
+PJ_PING_VICTORIA,Récord. Otra vez.,Record. Again.
+PJ_PING_MUERTE,Tiempo… de espera… agotado.,Request… timed… out.
+PJ_PING_RESCATE,¡Por fin! Llevaba un siglo en esa cola. Búscame en el portal.,Finally! I'd been stuck in that queue forever. Find me at the portal.
+PJ_GEOMETRA_MOTE,chmod 777,chmod 777
+PJ_GEOMETRA_ESTILO,Hacker de terreno: balizas enlazadas y zonas que frenan y curan.,Terrain hacker: linked beacons and zones that slow and heal.
+PJ_GEOMETRA_SELECCION,El suelo es solo un permiso más.,The floor is just one more permission.
+PJ_GEOMETRA_INICIO,Reescribiendo el terreno. Pisa por las líneas.,Rewriting the terrain. Step on the lines.
+PJ_GEOMETRA_VICTORIA,Todo en su casilla.,Everything in its tile.
+PJ_GEOMETRA_MUERTE,Permiso… denegado.,Permission… denied.
+PJ_GEOMETRA_RESCATE,Esta celda tenía permisos de solo lectura. Ya no.,That cell was read-only. Not anymore.
+PJ_OVERFLOW_MOTE,Doble o nada,Double or nothing
+PJ_OVERFLOW_ESTILO,"Riesgo: cuanta menos vida, más daño; críticos brutales.","Risk: the less health, the more damage; brutal crits."
+PJ_OVERFLOW_SELECCION,Apuesto la vida. Literalmente.,I bet my life. Literally.
+PJ_OVERFLOW_INICIO,Pila llena. Que empiece la partida.,Stack's full. Let the game begin.
+PJ_OVERFLOW_VICTORIA,"La banca pierde. Hoy, la banca es OBELISCO.",The house loses. Today the house is OBELISCO.
+PJ_OVERFLOW_MUERTE,Me desbordé… de más.,I overflowed… a little too much.
+PJ_OVERFLOW_RESCATE,Apostaste por mí. Buena jugada.,You bet on me. Good call.
+OBJ_ARMA,recoger el arma,pick up the weapon
+OBJ_COMERCIANTE,hablar con PROXY,talk to PROXY
+FUENTE_COFRE,Cofre de tesoro,Treasure chest
+FUENTE_COFRE_OCULTO,Cofre de sala oculta,Hidden-room chest
+FUENTE_COFRE_LLAVE,Cofre con cerradura (llave),Locked chest (key)
+FUENTE_DESAFIO,Desafío cumplido,Challenge completed
+FUENTE_JEFE,Jefe (siempre),Boss (always)
+FUENTE_ELITE,Élite,Elite
+FUENTE_BOVEDA,Bóveda,Vault
+FUENTE_TIENDA,Tienda,Shop
+FUENTE_COMERCIANTE,PROXY (comerciante),PROXY (merchant)
+COFRE_ARMA_ROTULO,Cofre %s,%s chest
+ARMAS_RECICLADAS,Las armas que dejaste en la sala se reciclaron en bits,The weapons you left in the room were recycled into bits
+TUTORIAL_ARMAS_1,Los cofres guardan armas: el color es su rareza,Chests hold weapons: the colour is their rarity
+TUTORIAL_ARMAS_2,Acércate al arma para compararla con la tuya,Walk up to the weapon to compare it with yours
+TUTORIAL_ARMAS_3,%s: cambia entre tus 2 armas,%s: swap between your 2 weapons
+ACCION_CAMBIAR_ARMA,Cambiar de arma,Swap weapon
+TIPO_ARMA_CUERPO,Cuerpo a cuerpo,Melee
+TIPO_ARMA_LATIGO,Látigo,Whip
+TIPO_ARMA_PISTOLA,Pistola,Pistol
+TIPO_ARMA_ESCOPETA,Escopeta,Shotgun
+TIPO_ARMA_LASER,Láser,Laser
+TIPO_ARMA_ONDA,Onda,Wave
+TIPO_ARMA_ARROJADIZA,Arrojadiza,Thrown
+TIPO_ARMA_EXPLOSIVA,Explosiva,Explosive
+TIPO_ARMA_INVOCADORA,Invocadora,Summoner
+TIPO_ARMA_CARGA,De carga,Charged
+TARJETA_DANO,Daño,Damage
+TARJETA_CADENCIA,Cadencia,Fire rate
+TARJETA_ALCANCE,Alcance,Range
+TARJETA_DPS,DPS,DPS
+TARJETA_AFINIDAD,Afinidad con tu clase: +%d %% de daño,Class affinity: +%d%% damage
+TARJETA_RECOGER,Recoger (%s),Pick up (%s)
+TARJETA_CAMBIAR,Cambiar (%s): la de tu mano queda en el suelo,Swap (%s): the one in your hand stays on the floor
+ARMERIA_COMO_BOTIN,Arma de botín: la puede llevar cualquier personaje.,Loot weapon: any character can carry it.
+ARMERIA_COMO_INICIAL,Arma inicial de %s.,Starting weapon of %s.
+ARMERIA_COMO_VARIANTE,Arma de %s (se aprende con Abuela COBOL).,Weapon of %s (learned from Grandma COBOL).
+ARMERIA_COMO_FUENTES,"Cae de cofres, élites, jefes y desafíos, y se vende en la tienda.","Drops from chests, elites, bosses and challenges, and is sold in the shop."
+HUD_RANURA_VACIA,ranura 2 vacía,slot 2 empty
+ARMA_LANZAGRANADAS,Lanzagranadas,Grenade launcher
+ARMA_LANZADRONES,Lanzadrones,Drone launcher
+ARMA_RIEL,Cañón de riel,Railgun
+DESC_ARMA_LANZAGRANADAS,"Granada en arco que estalla en área al tocar un enemigo, una pared o al llegar lejos. Nunca te daña.","Arcing grenade that explodes in an area when it touches an enemy or a wall, or at full range. It never hurts you."
+DESC_ARMA_LANZADRONES,Cada ataque suelta un pulso y despliega un dron que te sigue y dispara solo (2 a la vez).,Each attack releases a pulse and deploys a drone that follows you and fires on its own (2 at a time).
+DESC_ARMA_RIEL,"Mantén el ataque para cargar; al soltar, un rayo atraviesa a todos los enemigos de la línea. Empuja hacia atrás.","Hold attack to charge; on release, a beam pierces every enemy in the line. Strong recoil."
+ARMERIA_CONTADOR,Armas descubiertas: %d de %d,Weapons discovered: %d of %d
+ARMERIA_FUENTES_TITULO,De dónde sale cada rareza,Where each rarity comes from
+ARMERIA_LEGENDARIA_PROB,legendaria %d %%,legendary %d%%
+ARMERIA_A_VECES,a veces: %d %%,sometimes: %d%%
+ARMERIA_FILTRO_TODAS,Todas,All
+ARMERIA_PISTA,Pista: tipo %s. %s,Hint: %s type. %s
+OPCION_SIN_INVERSION,Sin inversión de controles (la corrupción ralentiza),No control inversion (corruption slows you instead)
+OPCION_REPETIR_TUTORIAL_ARMAS,Repetir el tutorial de armas,Replay the weapons tutorial
+TUTORIAL_ARMAS_REPETIRA,El tutorial de armas saldrá en tu próxima partida,The weapons tutorial will show in your next run
+RANURAS_TITULO,Elegir partida,Choose a save
+RANURAS_AYUDA,"Cada ranura guarda su propia campaña. Los logros, la Armería y los récords son de todas.","Each slot keeps its own campaign. Achievements, the Armory and records are shared by all."
+RANURA_N,RANURA %d,SLOT %d
+RANURA_PRUEBA,PRUEBA,TEST
+RANURA_NO_CUENTA,NO CUENTA,DOES NOT COUNT
+RANURA_ACTIVA,EN USO,IN USE
+RANURA_VACIA,VACÍA,EMPTY
+RANURA_CREAR,Nueva campaña,New campaign
+RANURA_RED,INTRUSIÓN EN OBELISCO,OBELISK INTRUSION
+RANURA_UBICACION,%s · sala %d/%d,%s · room %d/%d
+RANURA_EN_SOTANO,En el Sótano,In the Basement
+RANURA_ARCADE,Arcade a medias,Arcade run in progress
+RANURA_ROOT,ACCESO ROOT %d %%,ROOT ACCESS %d %%
+RANURA_JEFE,Jefe: %s,Boss: %s
+RANURA_JEFE_VENCIDO,Vencido: %s,Defeated: %s
+RANURA_NIVEL,Nivel %d,Level %d
+RANURA_TIEMPO,Tiempo: %s,Time: %s
+RANURA_LORE,Fragmentos: %d/%d,Fragments: %d/%d
+RANURA_FINALES,Finales: %s,Endings: %s
+RANURA_FINAL_A,A,A
+RANURA_FINAL_B,B,B
+RANURA_FINAL_C,Verdadero,True
+RANURA_CONTINUAR,Continuar partida,Continue run
+RANURA_NUEVA,Nueva partida desde el Sótano,New run from the Basement
+RANURA_COPIAR,Copiar a otra ranura,Copy to another slot
+RANURA_BORRAR,Borrar ranura,Erase slot
+RANURA_COPIAR_TITULO,Copiar la ranura %d a…,Copy slot %d to…
+RANURA_DESTINO_VACIA,Ranura %d (vacía),Slot %d (empty)
+RANURA_DESTINO_OCUPADA,Ranura %d (se reemplaza),Slot %d (will be replaced)
+RANURA_COPIAR_CONFIRMAR,¿Reemplazar la ranura %d con una copia de la ranura %d? De la ranura reemplazada queda una copia de seguridad (.bak).,Replace slot %d with a copy of slot %d? A backup copy (.bak) of the replaced slot will be kept.
+RANURA_REEMPLAZAR,"Sí, reemplazar","Yes, replace"
+RANURA_COPIADA,Ranura %d copiada a la ranura %d.,Slot %d copied to slot %d.
+RANURA_BORRAR_TITULO,Borrar la ranura %d,Erase slot %d
+RANURA_BORRAR_CONFIRMAR,"¿Borrar la ranura %d? Se pierde su campaña (queda una copia de seguridad .bak). Los logros, la Armería y los récords se conservan.","Erase slot %d? Its campaign will be lost (a .bak backup copy is kept). Achievements, the Armory and records are kept."
+RANURA_BORRADA,Ranura %d borrada.,Slot %d erased.
+RANURA_FALLO,No se pudo completar la operación.,The operation could not be completed.
+RANURA_PRUEBA_TITULO,Partida de PRUEBA,TEST run
+RANURA_PRUEBA_NOTA,Partida en modo prueba: no cuenta y no toca ninguna campaña.,Test mode run: it does not count and never touches a campaign.
+RANURA_PRUEBA_CONTINUAR,Continuar partida de prueba,Continue test run
+RANURA_PRUEBA_ARCADE,Continuar Arcade de prueba,Continue test Arcade run
+RANURA_PRUEBA_BORRAR,Borrar partida de prueba,Erase test run
+RANURA_PRUEBA_BORRAR_CONFIRMAR,¿Borrar la partida de prueba? Las campañas no cambian.,Erase the test run? Campaigns are not affected.
+RANURA_PRUEBA_BORRADA,Partida de prueba borrada.,Test run erased.
+CINE_INTRO_A1,"La Malla: bancos, hospitales, recuerdos. Todo vive aquí.","The Mesh: banks, hospitals, memories. Everything lives here."
+CINE_INTRO_A2,"Cada noche sobra algo. Y lo que sobra, se borra.",Every night something is left over. And what is left over gets deleted.
+CINE_INTRO_B1,> rutina NULL · función: borrar · dudas: 0,> routine NULL · purpose: delete · doubts: 0
+CINE_INTRO_B2,> rutina NULL · dudas: 1,> routine NULL · doubts: 1
+CINE_INTRO_C0,Proceso 4.410: obsoleto. Bórralo.,"Process 4,410: obsolete. Delete it."
+CINE_INTRO_D1,¡Corre! Yo no llego.,Run! I won't make it.
+CINE_INTRO_D2,Aíslen el proceso 4.412 en el Perímetro. Que CERBERO lo vigile.,"Isolate process 4,412 at the Perimeter. Have CERBERUS guard it."
+CINE_INTRO_E1,> cayendo… Núcleo · Bóveda de Datos · Perímetro · fuera de la Malla,> falling… Core · Data Vault · Perimeter · out of the Mesh
+CINE_INTRO_F1,Aquí cae todo lo que la Malla tira. Nadie baja a mirar.,Everything the Mesh throws away lands here. Nobody comes down to look.
+CINE_INTRO_F2,"Por cómo miras hacia arriba, dejaste a alguien.","The way you keep looking up, you left someone behind."
+CINE_INTRO_F3,"El camino de vuelta es subir: Perímetro, Bóveda, Núcleo. Nadie ha llegado tan alto.","The way back is up: Perimeter, Vault, Core. Nobody has made it that high."
+CINE_INTRO_F4,…Entonces subo.,…Then I climb.
+CINE_INTRO_SUB,Te hicieron para borrar. Dijiste que no.,You were made to delete. You said no.
+MENU_CONTINUAR_SIN_PARTIDA,No se pudo continuar ninguna partida. Elige una ranura.,No saved run could be resumed. Choose a slot.
+RANURA_ILEGIBLE,Guardado ilegible,Unreadable save
+RANURA_FUTURA,De una versión más nueva,From a newer version
+RANURA_CONTINUAR_ARCADE,Continuar partida de Arcade,Continue Arcade run
+RANURA_NUEVA_REEMPLAZA,La partida de historia de la ranura %d se reemplazará al entrar en la primera sala.,The story run in slot %d will be replaced when you enter the first room.
+RANURA_NUEVA_CONFIRMA,¿Empezar una partida de historia en la ranura %d?,Start a new story run in slot %d?
+RANURA_NUEVA_CONSERVA_ARCADE,La partida de Arcade se conserva.,The Arcade run is kept.
+RANURA_NUEVA_SI,Empezar partida de historia,Start story run
+PRUEBA_MANDO,Probar mando,Test controller
+PRUEBA_MANDO_AYUDA,"Mueve los sticks, los gatillos y la cruceta y pulsa botones: aquí se ve lo que llega al juego. Mientras está abierta se guarda un registro en %s. B / Círculo / Esc para volver.","Move the sticks, triggers and D-pad and press buttons: this shows what reaches the game. While it is open a log is saved to %s. B / Circle / Esc to go back."
+PRUEBA_MANDO_SIN_MANDO,Sin mando: conecta uno por cable o Bluetooth.,No controller: connect one by cable or Bluetooth.
+PRUEBA_MANDO_MANDO,"Mando: %s (índice %d, tipo %s)","Controller: %s (index %d, type %s)"
+PRUEBA_MANDO_GUID,GUID: %s · conectados: %s,GUID: %s · connected: %s
+PRUEBA_MANDO_STICKS,"Crudo: stick izq. %+.2f %+.2f · stick der. %+.2f %+.2f","Raw: left stick %+.2f %+.2f · right stick %+.2f %+.2f"
+PRUEBA_MANDO_JUEGO,"Juego: stick izq. %+.2f %+.2f · stick der. %+.2f %+.2f","Game: left stick %+.2f %+.2f · right stick %+.2f %+.2f"
+PRUEBA_MANDO_GATILLOS,L2 %.2f · R2 %.2f,L2 %.2f · R2 %.2f
+PRUEBA_MANDO_BOTONES,Botones pulsados: %s,Buttons pressed: %s
+PRUEBA_MANDO_NINGUNO,ninguno,none
+PRUEBA_MANDO_ZONA,Zona muerta %.2f · umbral del menú %.2f,Dead zone %.2f · menu threshold %.2f
+PRUEBA_MANDO_NAVEGADOR,El menú ve: %s · pasos: %d,The menu sees: %s · steps: %d
+PRUEBA_MANDO_DIR_CENTRO,centro,center
+PRUEBA_MANDO_DIR_ARRIBA,arriba,up
+PRUEBA_MANDO_DIR_ABAJO,abajo,down
+PRUEBA_MANDO_DIR_IZQUIERDA,izquierda,left
+PRUEBA_MANDO_DIR_DERECHA,derecha,right
+PRUEBA_MANDO_REINICIAR,Poner los pasos a cero,Reset the step count
+CERRADURA_HUD,"abrir (llave, %d bits o vida)","open (key, %d bits or health)"
+CERRADURA_COFRE,Cofre con cerradura. Dentro hay algo bueno; abrirlo te va a costar algo.,Locked chest. Something good inside; opening it will cost you.
+CERRADURA_BOVEDA,Bóveda sellada. Elige cómo pagas la entrada.,Sealed vault. Choose how you pay to get in.
+CERRADURA_LLAVE,Usar una llave (tienes %d),Use a key (you have %d)
+CERRADURA_FORZAR,Forzarla (%d bits),Force it (%d bits)
+CERRADURA_ROMPER,Romperla (−%d %% de vida máxima),Break it (−%d %% max health)
+CERRADURA_SUDO,Usar el permiso de sudo,Use the sudo permission
+CERRADURA_SALIR,Dejarla cerrada,Leave it locked
+CERRADURA_SIN_BITS,No te llegan los bits,Not enough bits
+LLAVE_SIN_CUPO,"SIN SITIO PARA MÁS LLAVES: TOPE EN MANO O DEL SECTOR","NO ROOM FOR MORE KEYS: HAND OR SECTOR LIMIT"
+JEFE_BLINDAJE,"  ·  BLINDAJE","  ·  ARMORED"

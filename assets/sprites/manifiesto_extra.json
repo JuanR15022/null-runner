@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "generador": "tools/arte/gen_extra.py",
+ "escala_motor": 3,
+ "filtro": "nearest",
+ "notas": "Arte que faltaba (fase 4B): armario y Sobrecarga del hub, trono de la cinemática final y retrato de SISTEMA. Mismo formato que manifiesto_expansion.json.",
+ "sprites": {
+  "armario": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/extra/",
+   "ancho": 24,
+   "alto": 32,
+   "pivote": [
+    12,
+    31
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/extra/armario.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 3,
+     "loop": true
+    }
+   }
+  },
+  "sobrecarga": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/extra/",
+   "ancho": 16,
+   "alto": 32,
+   "pivote": [
+    8,
+    31
+   ],
+   "animaciones": {
+    "apagada": {
+     "archivo": "res://assets/sprites/expansion/extra/sobrecarga_apagada.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "activa": {
+     "archivo": "res://assets/sprites/expansion/extra/sobrecarga_activa.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 4,
+     "loop": true
+    }
+   }
+  },
+  "trono": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/extra/",
+   "ancho": 48,
+   "alto": 48,
+   "pivote": [
+    24,
+    47
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/extra/trono.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 3,
+     "loop": true
+    }
+   }
+  }
+ },
+ "retratos": {
+  "sistema": {
+   "normal": "res://assets/retratos/sistema.png",
+   "habla": "res://assets/retratos/sistema_habla.png",
+   "ancho": 96,
+   "alto": 96
+  }
+ },
+ "iconos": {},
+ "atlas": {},
+ "ui": {}
+}

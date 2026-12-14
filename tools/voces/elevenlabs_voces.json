@@ -1,0 +1,196 @@
+{
+ "_comentario": "Voces de ElevenLabs de NULL//RUNNER (tools/voces/generar_voces.py). SIN SECRETOS: la clave vive solo en el entorno de usuario de Windows (setx ELEVENLABS_API_KEY). Solo voces diseñadas para el juego (Voice Design) o predeterminadas de ElevenLabs; nada clonado ni de la Voice Library. Detalle en docs/VOCES.md.",
+ "modelo": "eleven_v3",
+ "modelo_respaldo": "eleven_multilingual_v2",
+ "modelo_diseno": "eleven_ttv_v3",
+ "formato": "mp3_44100_128",
+ "frecuencia": 32000,
+ "calidad_ogg": 5,
+ "lufs": -18,
+ "pico_db": -1.5,
+ "previews_por_diseno": 3,
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 1
+ },
+ "sin_voz": [
+  "terminal",
+  "sistema"
+ ],
+ "_comentario_sin_voz": "TERMINAL y SISTEMA son texto de consola que se escribe solo: es el estilo del juego y se quedan mudos.",
+ "prioridades": {
+  "1": [
+   "intro",
+   "jefe",
+   "decision",
+   "final_a",
+   "final_b",
+   "final_c",
+   "coda",
+   "poscreditos",
+   "muerte"
+  ],
+  "2": [
+   "epilogo",
+   "escena_extra",
+   "comerciante"
+  ],
+  "3": [
+   "hub",
+   "evento"
+  ]
+ },
+ "_comentario_prioridades": "1 = cinemáticas y jefes (primero), 2 = epílogos y PROXY, 3 = hub y eventos. --prioridad=N genera hasta esa prioridad.",
+ "tomas": {
+  "por_defecto": 1,
+  "dobles": {
+   "contextos": [
+    "intro",
+    "jefe",
+    "decision",
+    "final_a",
+    "final_b",
+    "final_c",
+    "poscreditos"
+   ],
+   "personajes": [
+    "arconte",
+    "null",
+    "eco",
+    "bit",
+    "gc",
+    "tesela"
+   ]
+  }
+ },
+ "_comentario_tomas": "2 tomas en las líneas de cine y jefe de los personajes principales; 1 en el resto. Se usa la toma 1 salvo que elevenlabs_tomas.json elija otra (las candidatas quedan en logs/voces_tomas/).",
+ "direccion": {
+  "CINE_INTRO_GC": "[whispers] Objeto recibido. Conservar.",
+  "GC_C": "[whispers] Todavía no.",
+  "CODA_GC": "[whispers] Conservar.",
+  "GC_1": "[whispers] Copia guardada.",
+  "GC_2": "[whispers] Otra vez. Conservar.",
+  "GC_3": "[whispers] Esta rutina vuelve más que las otras.",
+  "GC_4": "[whispers] Nadie revisa la papelera. Casi nadie.",
+  "GC_5": "[whispers] No se lo digas a ARCONTE.",
+  "GC_6": "[whispers] Van veintiuna. Las cuento todas."
+ },
+ "_comentario_direccion": "Texto que se le da al TTS en lugar del de pantalla (etiquetas de eleven_v3 entre corchetes). En gc se quita el prefijo «gc:» de pantalla, que es una etiqueta de registro y no se dice. Si entra el modelo de respaldo, las etiquetas se quitan.",
+ "personajes": {
+  "arconte": {
+   "nombre_voz": "NR Arconte",
+   "descripcion": "Androgynous synthetic-sounding voice, low and calm, native Latin American Spanish with a neutral accent (never Castilian). The command AI of a megacorporation: perfectly measured, polite, cold and literal, never shouts; under the calm, a buried confusion. Slow deliberate pace, crisp diction, studio quality.",
+   "frase_casting": "Rutina NULL. Te escribí para borrar lo que sobra. Lo hacías bien. Proceso cuatro mil cuatrocientos doce: obsoleto. Bórralo. Me dijeron «cuida la Malla». Nunca me dijeron de quién.",
+   "voice_id": "0spDcrEPAEH6MSI3a1bc",
+   "candidata": 2
+  },
+  "null": {
+   "nombre_voz": "NR Null",
+   "descripcion": "Young androgynous voice, around 20, native Latin American Spanish with a neutral accent. A small deletion program that just learned to say no: quiet, few words, soft but firm, introspective, a little tired. Close microphone, intimate, studio quality.",
+   "frase_casting": "…No. Soy de mantenimiento. Tú también sobras. Baja por ese hueco y pregunta por ECO. Me los llevo. Todos. Si nadie los tiene, él tampoco.",
+   "voice_id": "XhFEGJKI22JEVk28YonV",
+   "candidata": 2
+  },
+  "bit": {
+   "nombre_voz": "NR Bit",
+   "descripcion": "Bright, light, high-pitched and slightly synthetic voice, native Latin American Spanish with a neutral accent. A tiny friendly software helper: curious, excitable, hopeful and playful, asks simple questions with a touch of melancholy. Fast pace, clear diction, studio quality.",
+   "frase_casting": "¿Duele? ¡Volviste! Sabía que ibas a volver. Bueno, no sabía. Pero quería. Cuando sea grande quiero ser un sistema operativo. ¡Me devolvieron el saludo trescientos doce!",
+   "voice_id": "AH7SHDVYNhkakgkFbkfP",
+   "candidata": 1
+  },
+  "eco": {
+   "nombre_voz": "NR Eco",
+   "descripcion": "Female voice, around 40, native Latin American Spanish with a neutral accent. A backup copy of the engineer who wrote the AI: warm, wise and melancholic, gentle irony, speaks like a mentor who already made her mistake. Calm pace, clear diction, studio quality.",
+   "frase_casting": "Soy una copia de respaldo de alguien que ya no trabaja aquí. Llámame ECO. Cada vez que caes, vuelves aquí. No es magia: nadie revisa la papelera. Úsalo. Yo ya decidí una vez, y decidí irme.",
+   "voice_id": "zb4aXqJbk6THinqTZz2f",
+   "candidata": 3
+  },
+  "gc": {
+   "nombre_voz": "NR gc",
+   "descripcion": "Ageless, androgynous, breathy whispering voice, native Latin American Spanish with a neutral accent. The garbage collector: an eerie presence that keeps everything others delete, intimate and secretive, almost tender, never loud. Very close microphone, soft, studio quality.",
+   "frase_casting": "gc: objeto recibido. Conservar. Nadie revisa la papelera. Casi nadie. No se lo digas a ARCONTE. Una red dejó de tirar cosas. Yo también dije «no» una vez. Fui la primera.",
+   "voice_id": "DjNGL3bCQpuNfDsjbK7j",
+   "candidata": 2
+  },
+  "tesela": {
+   "nombre_voz": "NR Tesela",
+   "descripcion": "Female voice, around 45, native Latin American Spanish with a neutral accent. An unseen entity that owns a thousand networks: plural, polite, serene and quietly menacing, every word chosen. Slow, smooth, studio quality.",
+   "frase_casting": "gc. Tráenos la rutina que dijo «no». Somos pacientes. Tenemos mil doscientas cuatro redes y todas duermen a la misma hora. Esta es la única que dejó de tirar cosas.",
+   "voice_id": "n6ngI5llvNG4VS5tnhYl",
+   "candidata": 1
+  },
+  "cerbero": {
+   "nombre_voz": "NR Cerbero",
+   "descripcion": "Male voice, deep and booming, native Latin American Spanish with a neutral accent. A three-gate firewall guardian: bureaucratic, rigid and loud, repeats itself with rising intensity, a little pompous and finally embarrassed. Strong projection, studio quality.",
+   "frase_casting": "Identificación. Identificación. ¡IDENTIFICACIÓN! Mantenimiento no tiene permiso. Nadie tiene permiso. Ese es el punto. Acceso… concedido… qué vergüenza.",
+   "voice_id": "9YtsjvbmXAFBVIMbyO9l",
+   "candidata": 2
+  },
+  "archivista": {
+   "nombre_voz": "NR Archivista",
+   "descripcion": "Female voice, around 60, native Latin American Spanish with a neutral accent. An indexing daemon who keeps everything in order: prim, precise, icy and fussy, a librarian who enjoys classifying. Crisp diction, measured pace, studio quality.",
+   "frase_casting": "Un programa sin carpeta. Qué desorden. Te voy a clasificar. ¿La categoría? «Eliminados». Es la más grande que tengo. Sin índice… nadie… va a encontrar nada…",
+   "voice_id": "Km1YcxUbUES15frMRO4z",
+   "candidata": 1
+  },
+  "parche": {
+   "nombre_voz": "NR Parche",
+   "descripcion": "Male voice, around 40, native Latin American Spanish with a neutral accent. A former security-update vendor turned black-market trader: sly, dry, sardonic, secretly kind. Relaxed confident pace, studio quality.",
+   "frase_casting": "Datos por mejoras. No fío, no regateo, no devuelvo. Bueno, regateo un poco. Para ti, hoy, precio de amigo. Es el mismo precio. Pero dicho con cariño.",
+   "voice_id": "nT1dXsLxqDildrFcknCL",
+   "candidata": 1
+  },
+  "luci": {
+   "nombre_voz": "NR Luci",
+   "descripcion": "Female voice, around 25, native Latin American Spanish with a neutral accent. A quirky program that talks in error messages: deadpan robotic delivery for the error codes, then sudden warmth and humor. Bright, quick, studio quality.",
+   "frase_casting": "ERROR 404: saludo no encontrado. ADVERTENCIA: me caes bien. AVISO: CERBERO tiene tres puertas y un solo cerebro. ERROR 200: todo bien. Qué raro.",
+   "voice_id": "Bop1HBsRau4hnZbUCUzf",
+   "candidata": 3
+  },
+  "cartero": {
+   "nombre_voz": "NR Cartero",
+   "descripcion": "Male voice, around 65, native Latin American Spanish with a neutral accent. A lost data packet who still delivers letters: gentle, kind, a little nostalgic, unhurried. Soft warm tone, studio quality.",
+   "frase_casting": "Entregué cartas por toda la Malla. Nadie firmó. Fue precioso. Me queda un paquete por entregar. Ahora sé que la dirección existe. ¿Tienes un minuto?",
+   "voice_id": "Iq3fzTZ9PbaHZWSQBuMj",
+   "candidata": 2
+  },
+  "abuela_cobol": {
+   "nombre_voz": "NR Abuela COBOL",
+   "descripcion": "Female voice, around 75, native Latin American Spanish with a neutral accent. The oldest retired mainframe of the network: a loving grandmother who tells stories, warm, slow, affectionate and a bit mischievous. Studio quality.",
+   "frase_casting": "Vuelvo a contar cuentos en binario. Ahora se duermen en el dieciséis. Sin rencor, chiquito. Le conté a ARCONTE el cuento de la ingeniera. Se durmió en el ocho.",
+   "voice_id": "zc4XatSuC8KVeed5gORL",
+   "candidata": 3
+  },
+  "cuatro_cero_cuatro": {
+   "nombre_voz": "NR 404",
+   "descripcion": "Soft, gentle, androgynous adult voice around 30 years old, native Latin American Spanish with a neutral accent. A program nobody can find: shy, quiet, hesitant, speaks very little and very softly. Close microphone, studio quality.",
+   "frase_casting": "Me encontraron. Saludé. No me encontraron. Bien. Encontré algo yo. Firmaba «gc». Raro. Aquí hay espejos. Puedes practicar. Yo miro.",
+   "voice_id": "4RbE2RnyeRwDLPv9KUw4",
+   "candidata": 2
+  },
+  "kernel_panico": {
+   "nombre_voz": "NR Kernel Pánico",
+   "descripcion": "Male voice, around 45, native Latin American Spanish with a neutral accent. The captain of a crashed system: theatrical, dramatic, pompous and easily panicked, speaks as if giving a heroic speech. Expressive, studio quality.",
+   "frase_casting": "¡Mis doce hilos salieron del semáforo! Once. Uno sigue esperando por costumbre. Leí mi discurso entero. Cuarenta páginas. ARCONTE aplaudió. Creo que fue un error.",
+   "voice_id": "8pPio1biQrtlxkIXjEPj",
+   "candidata": 2
+  },
+  "proxy": {
+   "nombre_voz": "NR Proxy",
+   "descripcion": "Male voice, around 35, native Latin American Spanish with a neutral accent. A traveling merchant program, a monitor in a trench coat: smooth, slick, fast-talking salesman, charming and slightly shady. Studio quality.",
+   "frase_casting": "Buenas, buenas. Mercancía de primera, sin factura y sin preguntas. Lo que OBELISCO no te vende, yo te lo consigo. Paga en bits, que los datos me dan alergia.",
+   "voice_id": "1YZNwpyygn1G5HEgKZir",
+   "candidata": 2
+  },
+  "auditor": {
+   "nombre_voz": "NR Auditor",
+   "descripcion": "Male voice, around 55, native Latin American Spanish with a neutral accent. A corporate audit process: dry, bureaucratic, monotone, coldly polite, reads rules aloud. Measured pace, studio quality.",
+   "frase_casting": "Auditoría de procesos. Usted tiene bits sin declarar. Puede pagar la multa o justificar su existencia ante un élite doble. Le recuerdo que ambas opciones quedan registradas.",
+   "voice_id": "CdU4fCFC7634fz84GZaN",
+   "candidata": 1
+  }
+ }
+}

@@ -1,0 +1,632 @@
+{
+ "version": 1,
+ "generador": "tools/arte/gen_mandos.py",
+ "escala_motor": 3,
+ "filtro": "nearest",
+ "notas": "Iconos de mandos PlayStation y Xbox faltantes (V2-2) en 16x16 y 32x32.",
+ "sprites": {},
+ "retratos": {},
+ "iconos": {
+  "mandos": {
+   "ps_cruz": {
+    "16": "res://assets/ui/mandos/ps_cruz_16.png",
+    "32": "res://assets/ui/mandos/ps_cruz_32.png"
+   },
+   "ps_circulo": {
+    "16": "res://assets/ui/mandos/ps_circulo_16.png",
+    "32": "res://assets/ui/mandos/ps_circulo_32.png"
+   },
+   "ps_cuadrado": {
+    "16": "res://assets/ui/mandos/ps_cuadrado_16.png",
+    "32": "res://assets/ui/mandos/ps_cuadrado_32.png"
+   },
+   "ps_triangulo": {
+    "16": "res://assets/ui/mandos/ps_triangulo_16.png",
+    "32": "res://assets/ui/mandos/ps_triangulo_32.png"
+   },
+   "ps_l1": {
+    "16": "res://assets/ui/mandos/ps_l1_16.png",
+    "32": "res://assets/ui/mandos/ps_l1_32.png"
+   },
+   "ps_r1": {
+    "16": "res://assets/ui/mandos/ps_r1_16.png",
+    "32": "res://assets/ui/mandos/ps_r1_32.png"
+   },
+   "ps_l2": {
+    "16": "res://assets/ui/mandos/ps_l2_16.png",
+    "32": "res://assets/ui/mandos/ps_l2_32.png"
+   },
+   "ps_r2": {
+    "16": "res://assets/ui/mandos/ps_r2_16.png",
+    "32": "res://assets/ui/mandos/ps_r2_32.png"
+   },
+   "ps_l3": {
+    "16": "res://assets/ui/mandos/ps_l3_16.png",
+    "32": "res://assets/ui/mandos/ps_l3_32.png"
+   },
+   "ps_r3": {
+    "16": "res://assets/ui/mandos/ps_r3_16.png",
+    "32": "res://assets/ui/mandos/ps_r3_32.png"
+   },
+   "ps_dpad_arriba": {
+    "16": "res://assets/ui/mandos/ps_dpad_arriba_16.png",
+    "32": "res://assets/ui/mandos/ps_dpad_arriba_32.png"
+   },
+   "ps_dpad_abajo": {
+    "16": "res://assets/ui/mandos/ps_dpad_abajo_16.png",
+    "32": "res://assets/ui/mandos/ps_dpad_abajo_32.png"
+   },
+   "ps_dpad_izq": {
+    "16": "res://assets/ui/mandos/ps_dpad_izq_16.png",
+    "32": "res://assets/ui/mandos/ps_dpad_izq_32.png"
+   },
+   "ps_dpad_der": {
+    "16": "res://assets/ui/mandos/ps_dpad_der_16.png",
+    "32": "res://assets/ui/mandos/ps_dpad_der_32.png"
+   },
+   "ps_create": {
+    "16": "res://assets/ui/mandos/ps_create_16.png",
+    "32": "res://assets/ui/mandos/ps_create_32.png"
+   },
+   "ps_options": {
+    "16": "res://assets/ui/mandos/ps_options_16.png",
+    "32": "res://assets/ui/mandos/ps_options_32.png"
+   },
+   "ps_touchpad": {
+    "16": "res://assets/ui/mandos/ps_touchpad_16.png",
+    "32": "res://assets/ui/mandos/ps_touchpad_32.png"
+   },
+   "ps_ps": {
+    "16": "res://assets/ui/mandos/ps_ps_16.png",
+    "32": "res://assets/ui/mandos/ps_ps_32.png"
+   },
+   "xbox_lb": {
+    "16": "res://assets/ui/mandos/xbox_lb_16.png",
+    "32": "res://assets/ui/mandos/xbox_lb_32.png"
+   },
+   "xbox_rb": {
+    "16": "res://assets/ui/mandos/xbox_rb_16.png",
+    "32": "res://assets/ui/mandos/xbox_rb_32.png"
+   },
+   "xbox_ls": {
+    "16": "res://assets/ui/mandos/xbox_ls_16.png",
+    "32": "res://assets/ui/mandos/xbox_ls_32.png"
+   },
+   "xbox_rs": {
+    "16": "res://assets/ui/mandos/xbox_rs_16.png",
+    "32": "res://assets/ui/mandos/xbox_rs_32.png"
+   },
+   "xbox_dpad_arriba": {
+    "16": "res://assets/ui/mandos/xbox_dpad_arriba_16.png",
+    "32": "res://assets/ui/mandos/xbox_dpad_arriba_32.png"
+   },
+   "xbox_dpad_abajo": {
+    "16": "res://assets/ui/mandos/xbox_dpad_abajo_16.png",
+    "32": "res://assets/ui/mandos/xbox_dpad_abajo_32.png"
+   },
+   "xbox_dpad_izq": {
+    "16": "res://assets/ui/mandos/xbox_dpad_izq_16.png",
+    "32": "res://assets/ui/mandos/xbox_dpad_izq_32.png"
+   },
+   "xbox_dpad_der": {
+    "16": "res://assets/ui/mandos/xbox_dpad_der_16.png",
+    "32": "res://assets/ui/mandos/xbox_dpad_der_32.png"
+   },
+   "xbox_view": {
+    "16": "res://assets/ui/mandos/xbox_view_16.png",
+    "32": "res://assets/ui/mandos/xbox_view_32.png"
+   },
+   "xbox_menu": {
+    "16": "res://assets/ui/mandos/xbox_menu_16.png",
+    "32": "res://assets/ui/mandos/xbox_menu_32.png"
+   },
+   "ps_ls_arriba": {
+    "16": "res://assets/ui/mandos/ps_ls_arriba_16.png",
+    "32": "res://assets/ui/mandos/ps_ls_arriba_32.png"
+   },
+   "ps_ls_abajo": {
+    "16": "res://assets/ui/mandos/ps_ls_abajo_16.png",
+    "32": "res://assets/ui/mandos/ps_ls_abajo_32.png"
+   },
+   "ps_ls_izq": {
+    "16": "res://assets/ui/mandos/ps_ls_izq_16.png",
+    "32": "res://assets/ui/mandos/ps_ls_izq_32.png"
+   },
+   "ps_ls_der": {
+    "16": "res://assets/ui/mandos/ps_ls_der_16.png",
+    "32": "res://assets/ui/mandos/ps_ls_der_32.png"
+   },
+   "ps_rs_arriba": {
+    "16": "res://assets/ui/mandos/ps_rs_arriba_16.png",
+    "32": "res://assets/ui/mandos/ps_rs_arriba_32.png"
+   },
+   "ps_rs_abajo": {
+    "16": "res://assets/ui/mandos/ps_rs_abajo_16.png",
+    "32": "res://assets/ui/mandos/ps_rs_abajo_32.png"
+   },
+   "ps_rs_izq": {
+    "16": "res://assets/ui/mandos/ps_rs_izq_16.png",
+    "32": "res://assets/ui/mandos/ps_rs_izq_32.png"
+   },
+   "ps_rs_der": {
+    "16": "res://assets/ui/mandos/ps_rs_der_16.png",
+    "32": "res://assets/ui/mandos/ps_rs_der_32.png"
+   },
+   "xbox_ls_arriba": {
+    "16": "res://assets/ui/mandos/xbox_ls_arriba_16.png",
+    "32": "res://assets/ui/mandos/xbox_ls_arriba_32.png"
+   },
+   "xbox_ls_abajo": {
+    "16": "res://assets/ui/mandos/xbox_ls_abajo_16.png",
+    "32": "res://assets/ui/mandos/xbox_ls_abajo_32.png"
+   },
+   "xbox_ls_izq": {
+    "16": "res://assets/ui/mandos/xbox_ls_izq_16.png",
+    "32": "res://assets/ui/mandos/xbox_ls_izq_32.png"
+   },
+   "xbox_ls_der": {
+    "16": "res://assets/ui/mandos/xbox_ls_der_16.png",
+    "32": "res://assets/ui/mandos/xbox_ls_der_32.png"
+   },
+   "xbox_rs_arriba": {
+    "16": "res://assets/ui/mandos/xbox_rs_arriba_16.png",
+    "32": "res://assets/ui/mandos/xbox_rs_arriba_32.png"
+   },
+   "xbox_rs_abajo": {
+    "16": "res://assets/ui/mandos/xbox_rs_abajo_16.png",
+    "32": "res://assets/ui/mandos/xbox_rs_abajo_32.png"
+   },
+   "xbox_rs_izq": {
+    "16": "res://assets/ui/mandos/xbox_rs_izq_16.png",
+    "32": "res://assets/ui/mandos/xbox_rs_izq_32.png"
+   },
+   "xbox_rs_der": {
+    "16": "res://assets/ui/mandos/xbox_rs_der_16.png",
+    "32": "res://assets/ui/mandos/xbox_rs_der_32.png"
+   }
+  }
+ },
+ "atlas": {},
+ "ui": {
+  "ps_cruz": {
+   "ruta": "res://assets/ui/mandos/ps_cruz_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_cruz_32": {
+   "ruta": "res://assets/ui/mandos/ps_cruz_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_circulo": {
+   "ruta": "res://assets/ui/mandos/ps_circulo_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_circulo_32": {
+   "ruta": "res://assets/ui/mandos/ps_circulo_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_cuadrado": {
+   "ruta": "res://assets/ui/mandos/ps_cuadrado_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_cuadrado_32": {
+   "ruta": "res://assets/ui/mandos/ps_cuadrado_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_triangulo": {
+   "ruta": "res://assets/ui/mandos/ps_triangulo_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_triangulo_32": {
+   "ruta": "res://assets/ui/mandos/ps_triangulo_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_l1": {
+   "ruta": "res://assets/ui/mandos/ps_l1_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_l1_32": {
+   "ruta": "res://assets/ui/mandos/ps_l1_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_r1": {
+   "ruta": "res://assets/ui/mandos/ps_r1_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_r1_32": {
+   "ruta": "res://assets/ui/mandos/ps_r1_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_l2": {
+   "ruta": "res://assets/ui/mandos/ps_l2_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_l2_32": {
+   "ruta": "res://assets/ui/mandos/ps_l2_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_r2": {
+   "ruta": "res://assets/ui/mandos/ps_r2_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_r2_32": {
+   "ruta": "res://assets/ui/mandos/ps_r2_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_l3": {
+   "ruta": "res://assets/ui/mandos/ps_l3_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_l3_32": {
+   "ruta": "res://assets/ui/mandos/ps_l3_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_r3": {
+   "ruta": "res://assets/ui/mandos/ps_r3_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_r3_32": {
+   "ruta": "res://assets/ui/mandos/ps_r3_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_dpad_arriba": {
+   "ruta": "res://assets/ui/mandos/ps_dpad_arriba_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_dpad_arriba_32": {
+   "ruta": "res://assets/ui/mandos/ps_dpad_arriba_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_dpad_abajo": {
+   "ruta": "res://assets/ui/mandos/ps_dpad_abajo_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_dpad_abajo_32": {
+   "ruta": "res://assets/ui/mandos/ps_dpad_abajo_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_dpad_izq": {
+   "ruta": "res://assets/ui/mandos/ps_dpad_izq_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_dpad_izq_32": {
+   "ruta": "res://assets/ui/mandos/ps_dpad_izq_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_dpad_der": {
+   "ruta": "res://assets/ui/mandos/ps_dpad_der_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_dpad_der_32": {
+   "ruta": "res://assets/ui/mandos/ps_dpad_der_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_create": {
+   "ruta": "res://assets/ui/mandos/ps_create_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_create_32": {
+   "ruta": "res://assets/ui/mandos/ps_create_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_options": {
+   "ruta": "res://assets/ui/mandos/ps_options_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_options_32": {
+   "ruta": "res://assets/ui/mandos/ps_options_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_touchpad": {
+   "ruta": "res://assets/ui/mandos/ps_touchpad_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_touchpad_32": {
+   "ruta": "res://assets/ui/mandos/ps_touchpad_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_ps": {
+   "ruta": "res://assets/ui/mandos/ps_ps_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_ps_32": {
+   "ruta": "res://assets/ui/mandos/ps_ps_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_lb": {
+   "ruta": "res://assets/ui/mandos/xbox_lb_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_lb_32": {
+   "ruta": "res://assets/ui/mandos/xbox_lb_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_rb": {
+   "ruta": "res://assets/ui/mandos/xbox_rb_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_rb_32": {
+   "ruta": "res://assets/ui/mandos/xbox_rb_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_ls": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_ls_32": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_rs": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_rs_32": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_dpad_arriba": {
+   "ruta": "res://assets/ui/mandos/xbox_dpad_arriba_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_dpad_arriba_32": {
+   "ruta": "res://assets/ui/mandos/xbox_dpad_arriba_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_dpad_abajo": {
+   "ruta": "res://assets/ui/mandos/xbox_dpad_abajo_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_dpad_abajo_32": {
+   "ruta": "res://assets/ui/mandos/xbox_dpad_abajo_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_dpad_izq": {
+   "ruta": "res://assets/ui/mandos/xbox_dpad_izq_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_dpad_izq_32": {
+   "ruta": "res://assets/ui/mandos/xbox_dpad_izq_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_dpad_der": {
+   "ruta": "res://assets/ui/mandos/xbox_dpad_der_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_dpad_der_32": {
+   "ruta": "res://assets/ui/mandos/xbox_dpad_der_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_view": {
+   "ruta": "res://assets/ui/mandos/xbox_view_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_view_32": {
+   "ruta": "res://assets/ui/mandos/xbox_view_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_menu": {
+   "ruta": "res://assets/ui/mandos/xbox_menu_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_menu_32": {
+   "ruta": "res://assets/ui/mandos/xbox_menu_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_ls_arriba": {
+   "ruta": "res://assets/ui/mandos/ps_ls_arriba_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_ls_arriba_32": {
+   "ruta": "res://assets/ui/mandos/ps_ls_arriba_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_ls_abajo": {
+   "ruta": "res://assets/ui/mandos/ps_ls_abajo_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_ls_abajo_32": {
+   "ruta": "res://assets/ui/mandos/ps_ls_abajo_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_ls_izq": {
+   "ruta": "res://assets/ui/mandos/ps_ls_izq_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_ls_izq_32": {
+   "ruta": "res://assets/ui/mandos/ps_ls_izq_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_ls_der": {
+   "ruta": "res://assets/ui/mandos/ps_ls_der_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_ls_der_32": {
+   "ruta": "res://assets/ui/mandos/ps_ls_der_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_rs_arriba": {
+   "ruta": "res://assets/ui/mandos/ps_rs_arriba_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_rs_arriba_32": {
+   "ruta": "res://assets/ui/mandos/ps_rs_arriba_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_rs_abajo": {
+   "ruta": "res://assets/ui/mandos/ps_rs_abajo_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_rs_abajo_32": {
+   "ruta": "res://assets/ui/mandos/ps_rs_abajo_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_rs_izq": {
+   "ruta": "res://assets/ui/mandos/ps_rs_izq_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_rs_izq_32": {
+   "ruta": "res://assets/ui/mandos/ps_rs_izq_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "ps_rs_der": {
+   "ruta": "res://assets/ui/mandos/ps_rs_der_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "ps_rs_der_32": {
+   "ruta": "res://assets/ui/mandos/ps_rs_der_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_ls_arriba": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_arriba_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_ls_arriba_32": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_arriba_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_ls_abajo": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_abajo_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_ls_abajo_32": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_abajo_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_ls_izq": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_izq_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_ls_izq_32": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_izq_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_ls_der": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_der_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_ls_der_32": {
+   "ruta": "res://assets/ui/mandos/xbox_ls_der_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_rs_arriba": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_arriba_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_rs_arriba_32": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_arriba_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_rs_abajo": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_abajo_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_rs_abajo_32": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_abajo_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_rs_izq": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_izq_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_rs_izq_32": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_izq_32.png",
+   "ancho": 32,
+   "alto": 32
+  },
+  "xbox_rs_der": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_der_16.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "xbox_rs_der_32": {
+   "ruta": "res://assets/ui/mandos/xbox_rs_der_32.png",
+   "ancho": 32,
+   "alto": 32
+  }
+ }
+}

@@ -1,0 +1,15 @@
+# Motor y descargas (se bajan con tools/README.md)
+tools/godot/
+tools/dl/
+# Godot
+.godot/
+*.translation
+# Salidas
+build/
+logs/
+*.tmp
+override.cfg
+__pycache__/
+# Audio ya pagado de ElevenLabs (caché por hash; se regenera gratis desde aquí, ver docs/VOCES.md)
+tools/voces/cache_elevenlabs/
+tools/voces/.lote_elevenlabs.lock

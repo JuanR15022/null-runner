@@ -1,0 +1,27 @@
+{
+ "version": 1,
+ "generador": "tools/arte/gen_v22_armas.py",
+ "escala_motor": 3,
+ "filtro": "nearest",
+ "notas": "V2.2: iconos de las armas de botín. Arte de la expansión (GDD §14). Tiras horizontales RGBA, fotogramas del mismo tamaño, fondo transparente; personajes y FX miran a la DERECHA (flip_h). \"fotogramas\" y \"frames\" son lo mismo (compatibilidad con los dos manifiestos base). \"pivote\" = centro inferior de lo opaco en el primer fotograma. \"origen\" (FX) = punto que va en la mano/arma/centro del efecto.",
+ "sprites": {},
+ "retratos": {},
+ "iconos": {
+  "armas": {
+   "lanzagranadas": {
+    "16": "res://assets/sprites/v22armas/iconos/16/armas/lanzagranadas.png",
+    "32": "res://assets/sprites/v22armas/iconos/32/armas/lanzagranadas.png"
+   },
+   "lanzadrones": {
+    "16": "res://assets/sprites/v22armas/iconos/16/armas/lanzadrones.png",
+    "32": "res://assets/sprites/v22armas/iconos/32/armas/lanzadrones.png"
+   },
+   "riel": {
+    "16": "res://assets/sprites/v22armas/iconos/16/armas/riel.png",
+    "32": "res://assets/sprites/v22armas/iconos/32/armas/riel.png"
+   }
+  }
+ },
+ "atlas": {},
+ "ui": {}
+}

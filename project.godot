@@ -1,0 +1,170 @@
+config_version=5
+
+[application]
+
+config/name="NULL//RUNNER"
+config/version="2.7.0"
+config/icon="res://assets/ui/icono.png"
+config/windows_native_icon="res://assets/ui/icono.ico"
+run/main_scene="res://src/main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/auto_accept_quit=true
+
+[autoload]
+
+Eventos="*res://src/autoload/eventos.gd"
+Juego="*res://src/autoload/juego.gd"
+Guardado="*res://src/autoload/guardado.gd"
+Ajustes="*res://src/autoload/ajustes.gd"
+Sonido="*res://src/autoload/sonido.gd"
+Efectos="*res://src/autoload/efectos.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[debug]
+
+gdscript/warnings/unused_variable=2
+gdscript/warnings/unused_local_constant=2
+gdscript/warnings/unused_private_class_variable=2
+gdscript/warnings/unused_parameter=2
+gdscript/warnings/unused_signal=2
+gdscript/warnings/inference_on_variant=2
+gdscript/warnings/shadowed_variable=2
+gdscript/warnings/shadowed_variable_base_class=2
+
+[input]
+
+mover_izq={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":65), Object(InputEventJoypadMotion,"axis":0,"axis_value":-1)]
+}
+mover_der={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":68), Object(InputEventJoypadMotion,"axis":0,"axis_value":1)]
+}
+mover_arriba={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":87), Object(InputEventJoypadMotion,"axis":1,"axis_value":-1)]
+}
+mover_abajo={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":83), Object(InputEventJoypadMotion,"axis":1,"axis_value":1)]
+}
+apuntar_izq={
+"deadzone": 0.25,
+"events": [Object(InputEventJoypadMotion,"axis":2,"axis_value":-1)]
+}
+apuntar_der={
+"deadzone": 0.25,
+"events": [Object(InputEventJoypadMotion,"axis":2,"axis_value":1)]
+}
+apuntar_arriba={
+"deadzone": 0.25,
+"events": [Object(InputEventJoypadMotion,"axis":3,"axis_value":-1)]
+}
+apuntar_abajo={
+"deadzone": 0.25,
+"events": [Object(InputEventJoypadMotion,"axis":3,"axis_value":1)]
+}
+atacar={
+"deadzone": 0.25,
+"events": [Object(InputEventMouseButton,"button_index":1), Object(InputEventJoypadMotion,"axis":5,"axis_value":1)]
+}
+habilidad={
+"deadzone": 0.25,
+"events": [Object(InputEventMouseButton,"button_index":2), Object(InputEventJoypadMotion,"axis":4,"axis_value":1)]
+}
+dash={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":32), Object(InputEventJoypadButton,"button_index":0)]
+}
+interactuar={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":69), Object(InputEventJoypadButton,"button_index":2)]
+}
+mapa={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":4194306), Object(InputEventJoypadButton,"button_index":4), Object(InputEventJoypadButton,"button_index":20)]
+}
+pausa={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":4194305), Object(InputEventJoypadButton,"button_index":6)]
+}
+usar_objeto={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":70), Object(InputEventJoypadButton,"button_index":11)]
+}
+cambiar_arma={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":81), Object(InputEventJoypadButton,"button_index":10), Object(InputEventJoypadButton,"button_index":9)]
+}
+auto_apuntado={
+"deadzone": 0.25,
+"events": [Object(InputEventJoypadButton,"button_index":7)]
+}
+minimapa={
+"deadzone": 0.25,
+"events": [Object(InputEventJoypadButton,"button_index":8)]
+}
+ui_tab_izq={
+"deadzone": 0.25,
+"events": [Object(InputEventJoypadButton,"button_index":9)]
+}
+ui_tab_der={
+"deadzone": 0.25,
+"events": [Object(InputEventJoypadButton,"button_index":10)]
+}
+ui_accept={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":4194309), Object(InputEventJoypadButton,"button_index":0)]
+}
+ui_cancel={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":4194305), Object(InputEventJoypadButton,"button_index":1)]
+}
+ui_left={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":4194319), Object(InputEventJoypadButton,"button_index":13), Object(InputEventJoypadMotion,"axis":0,"axis_value":-1)]
+}
+ui_right={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":4194321), Object(InputEventJoypadButton,"button_index":14), Object(InputEventJoypadMotion,"axis":0,"axis_value":1)]
+}
+ui_up={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":4194320), Object(InputEventJoypadButton,"button_index":11), Object(InputEventJoypadMotion,"axis":1,"axis_value":-1)]
+}
+ui_down={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":4194322), Object(InputEventJoypadButton,"button_index":12), Object(InputEventJoypadMotion,"axis":1,"axis_value":1)]
+}
+[internationalization]
+
+locale/translations=PackedStringArray("res://i18n/textos.es.translation", "res://i18n/textos.en.translation")
+locale/fallback="es"
+
+[layer_names]
+
+2d_physics/layer_1="mundo"
+2d_physics/layer_2="jugador"
+2d_physics/layer_3="enemigos"
+2d_physics/layer_4="golpes_jugador"
+2d_physics/layer_5="golpes_enemigos"
+2d_physics/layer_6="recogibles"
+2d_physics/layer_7="interactuables"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+rendering_device/fallback_to_d3d12=true
+rendering_device/fallback_to_opengl3=true
+gl_compatibility/fallback_to_angle=true
+gl_compatibility/fallback_to_native=true
+viewport/hdr_2d=true
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.045, 0.05, 0.065, 1)

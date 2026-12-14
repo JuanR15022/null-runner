@@ -1,0 +1,603 @@
+{
+ "version": 1,
+ "generador": "tools/arte/gen_v24.py",
+ "escala_motor": 3,
+ "filtro": "nearest",
+ "notas": "V2-4: Daemonista y Phreaker (sprites, armas, procesos, FX, iconos y retratos). Arte de la expansión (GDD §14). Tiras horizontales RGBA, fotogramas del mismo tamaño, fondo transparente; personajes y FX miran a la DERECHA (flip_h). \"fotogramas\" y \"frames\" son lo mismo (compatibilidad con los dos manifiestos base). \"pivote\" = centro inferior de lo opaco en el primer fotograma. \"origen\" (FX) = punto que va en la mano/arma/centro del efecto.",
+ "sprites": {
+  "null_daemonista": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v24/personajes/null_daemonista/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    12,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "daemonista"
+  },
+  "null_daemonista_enjambre": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v24/personajes/null_daemonista_enjambre/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    12,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista_enjambre/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista_enjambre/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista_enjambre/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista_enjambre/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista_enjambre/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v24/personajes/null_daemonista_enjambre/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "daemonista"
+  },
+  "null_phreaker": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v24/personajes/null_phreaker/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    13,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "phreaker"
+  },
+  "null_phreaker_diapason": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/v24/personajes/null_phreaker_diapason/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    12,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker_diapason/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker_diapason/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker_diapason/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker_diapason/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker_diapason/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/v24/personajes/null_phreaker_diapason/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "phreaker"
+  },
+  "proceso": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/v24/procesos/",
+   "ancho": 10,
+   "alto": 10,
+   "pivote": [
+    4,
+    9
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v24/procesos/proceso_quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png"
+  },
+  "proceso_kamikaze": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/v24/procesos/",
+   "ancho": 10,
+   "alto": 10,
+   "pivote": [
+    4,
+    9
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/v24/procesos/proceso_kamikaze_quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png"
+  },
+  "orden_consola": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v24/fx/",
+   "ancho": 8,
+   "alto": 8,
+   "pivote": [
+    4,
+    6
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v24/fx/orden_consola.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 10,
+     "loop": true
+    }
+   },
+   "origen": [
+    4,
+    4
+   ]
+  },
+  "bala_proceso": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v24/fx/",
+   "ancho": 6,
+   "alto": 6,
+   "pivote": [
+    2,
+    3
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v24/fx/bala_proceso.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 12,
+     "loop": true
+    }
+   },
+   "origen": [
+    3,
+    3
+   ]
+  },
+  "diapason_bala": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v24/fx/",
+   "ancho": 10,
+   "alto": 10,
+   "pivote": [
+    5,
+    8
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v24/fx/diapason_bala.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 14,
+     "loop": true
+    }
+   },
+   "origen": [
+    5,
+    5
+   ]
+  },
+  "onda_modem": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v24/fx/",
+   "ancho": 64,
+   "alto": 48,
+   "pivote": [
+    22,
+    41
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v24/fx/onda_modem.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 24,
+     "loop": false
+    }
+   },
+   "origen": [
+    2,
+    24
+   ]
+  },
+  "tono_2600": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v24/fx/",
+   "ancho": 64,
+   "alto": 64,
+   "pivote": [
+    32,
+    44
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v24/fx/tono_2600.png",
+     "fila": 0,
+     "fotogramas": 5,
+     "frames": 5,
+     "fps": 16,
+     "loop": false
+    }
+   },
+   "origen": [
+    32,
+    32
+   ]
+  },
+  "anillo_diapason": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v24/fx/",
+   "ancho": 32,
+   "alto": 32,
+   "pivote": [
+    16,
+    21
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v24/fx/anillo_diapason.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 16,
+     "loop": false
+    }
+   },
+   "origen": [
+    16,
+    16
+   ]
+  },
+  "explosion_proceso": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v24/fx/",
+   "ancho": 32,
+   "alto": 32,
+   "pivote": [
+    16,
+    21
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v24/fx/explosion_proceso.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 18,
+     "loop": false
+    }
+   },
+   "origen": [
+    16,
+    16
+   ]
+  },
+  "marca_daemon": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v24/fx/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v24/fx/marca_daemon.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 14,
+     "loop": false
+    }
+   },
+   "origen": [
+    8,
+    8
+   ]
+  },
+  "sierra_procesos": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/v24/fx/",
+   "ancho": 56,
+   "alto": 56,
+   "pivote": [
+    28,
+    53
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/v24/fx/sierra_procesos.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 20,
+     "loop": false
+    }
+   },
+   "origen": [
+    28,
+    28
+   ]
+  }
+ },
+ "retratos": {
+  "null_daemonista": {
+   "normal": "res://assets/retratos/null_daemonista.png",
+   "habla": "res://assets/retratos/null_daemonista_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "null_phreaker": {
+   "normal": "res://assets/retratos/null_phreaker.png",
+   "habla": "res://assets/retratos/null_phreaker_habla.png",
+   "ancho": 96,
+   "alto": 96
+  }
+ },
+ "iconos": {
+  "armas": {
+   "consola": {
+    "16": "res://assets/sprites/v24/iconos/16/armas/consola.png",
+    "32": "res://assets/sprites/v24/iconos/32/armas/consola.png"
+   },
+   "enjambre": {
+    "16": "res://assets/sprites/v24/iconos/16/armas/enjambre.png",
+    "32": "res://assets/sprites/v24/iconos/32/armas/enjambre.png"
+   },
+   "modem": {
+    "16": "res://assets/sprites/v24/iconos/16/armas/modem.png",
+    "32": "res://assets/sprites/v24/iconos/32/armas/modem.png"
+   },
+   "diapason": {
+    "16": "res://assets/sprites/v24/iconos/16/armas/diapason.png",
+    "32": "res://assets/sprites/v24/iconos/32/armas/diapason.png"
+   }
+  },
+  "habilidades": {
+   "cron": {
+    "16": "res://assets/sprites/v24/iconos/16/habilidades/cron.png",
+    "32": "res://assets/sprites/v24/iconos/32/habilidades/cron.png"
+   },
+   "sudo_kill": {
+    "16": "res://assets/sprites/v24/iconos/16/habilidades/sudo_kill.png",
+    "32": "res://assets/sprites/v24/iconos/32/habilidades/sudo_kill.png"
+   },
+   "tono_2600": {
+    "16": "res://assets/sprites/v24/iconos/16/habilidades/tono_2600.png",
+    "32": "res://assets/sprites/v24/iconos/32/habilidades/tono_2600.png"
+   },
+   "ruido_blanco": {
+    "16": "res://assets/sprites/v24/iconos/16/habilidades/ruido_blanco.png",
+    "32": "res://assets/sprites/v24/iconos/32/habilidades/ruido_blanco.png"
+   }
+  },
+  "exploits_clase": {
+   "proceso_hijo": {
+    "16": "res://assets/sprites/v24/iconos/16/exploits_clase/proceso_hijo.png",
+    "32": "res://assets/sprites/v24/iconos/32/exploits_clase/proceso_hijo.png"
+   },
+   "prioridad_rt": {
+    "16": "res://assets/sprites/v24/iconos/16/exploits_clase/prioridad_rt.png",
+    "32": "res://assets/sprites/v24/iconos/32/exploits_clase/prioridad_rt.png"
+   },
+   "sigkill": {
+    "16": "res://assets/sprites/v24/iconos/16/exploits_clase/sigkill.png",
+    "32": "res://assets/sprites/v24/iconos/32/exploits_clase/sigkill.png"
+   },
+   "huerfanos": {
+    "16": "res://assets/sprites/v24/iconos/16/exploits_clase/huerfanos.png",
+    "32": "res://assets/sprites/v24/iconos/32/exploits_clase/huerfanos.png"
+   },
+   "blue_box": {
+    "16": "res://assets/sprites/v24/iconos/16/exploits_clase/blue_box.png",
+    "32": "res://assets/sprites/v24/iconos/32/exploits_clase/blue_box.png"
+   },
+   "retroalimentacion": {
+    "16": "res://assets/sprites/v24/iconos/16/exploits_clase/retroalimentacion.png",
+    "32": "res://assets/sprites/v24/iconos/32/exploits_clase/retroalimentacion.png"
+   },
+   "acople": {
+    "16": "res://assets/sprites/v24/iconos/16/exploits_clase/acople.png",
+    "32": "res://assets/sprites/v24/iconos/32/exploits_clase/acople.png"
+   },
+   "cancelacion": {
+    "16": "res://assets/sprites/v24/iconos/16/exploits_clase/cancelacion.png",
+    "32": "res://assets/sprites/v24/iconos/32/exploits_clase/cancelacion.png"
+   }
+  }
+ },
+ "atlas": {},
+ "ui": {}
+}

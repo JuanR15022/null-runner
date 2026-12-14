@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "generador": "tools/arte/gen_historia.py",
+ "escala_motor": 3,
+ "filtro": "nearest",
+ "notas": "Retratos de la historia v2.2 (gc y TESELA). Mismo formato que manifiesto_expansion.json.",
+ "sprites": {},
+ "retratos": {
+  "gc": {
+   "normal": "res://assets/retratos/gc.png",
+   "habla": "res://assets/retratos/gc_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "tesela": {
+   "normal": "res://assets/retratos/tesela.png",
+   "habla": "res://assets/retratos/tesela_habla.png",
+   "ancho": 96,
+   "alto": 96
+  }
+ },
+ "iconos": {},
+ "atlas": {},
+ "ui": {}
+}

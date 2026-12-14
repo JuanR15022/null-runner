@@ -1,0 +1,38 @@
+api_name,id,nombre_es,descripcion_es,nombre_en,descripcion_en,oculto,icono
+ACH_VICTORIA_ROMPEHIELOS,victoria_rompehielos,Hielo roto,Gana con Rompehielos.,Ice broken,Win as the Icebreaker.,0,logro_victoria_rompehielos.png
+ACH_VICTORIA_SCRIPT_KIDDIE,victoria_script_kiddie,Copiado de internet,Gana con Script-Kiddie.,Copied from the internet,Win as the Script-Kiddie.,0,logro_victoria_script_kiddie.png
+ACH_VICTORIA_ROOTKIT,victoria_rootkit,Nadie te vio,Gana con Rootkit.,Nobody saw you,Win as the Rootkit.,0,logro_victoria_rootkit.png
+ACH_PRIMERA_VICTORIA,primera_victoria,"Hola, Malla",Gana una partida.,"Hello, Mesh",Win a run.,0,logro_primera_victoria.png
+ACH_SIN_COMPRAR,sin_comprar,Minimalista,Gana sin comprar nada.,Minimalist,Win without buying anything.,0,logro_sin_comprar.png
+ACH_SINERGIAS_4,sinergias_4,Todo encaja,Activa 4 sinergias en una partida.,It all fits,Activate 4 synergies in one run.,0,logro_sinergias_4.png
+ACH_PAREDES_20,paredes_20,Albañil inverso,Rompe 20 paredes agrietadas.,Reverse bricklayer,Break 20 cracked walls.,0,logro_paredes_20.png
+ACH_JEFE_SIN_DANO,jefe_sin_dano,Intocable,Vence a un jefe sin recibir daño.,Untouchable,Defeat a boss without taking damage.,0,logro_jefe_sin_dano.png
+ACH_NIVEL_15,nivel_15,Versión final,Llega a nivel 15.,Final version,Reach level 15.,0,logro_nivel_15.png
+ACH_SERIE_DIARIO,serie_diario,Lectora de diarios,Completa el Diario de la ingeniera.,Diary reader,Complete the engineer's diary.,0,logro_serie_diario.png
+ACH_SERIE_ACTAS,serie_actas,Acta levantada,Completa las Actas de OBELISCO.,Minutes taken,Complete the OBELISCO minutes.,0,logro_serie_actas.png
+ACH_SERIE_RECUERDOS,serie_recuerdos,Devuelto al remitente,Completa Recuerdos devueltos.,Return to sender,Complete Returned memories.,0,logro_serie_recuerdos.png
+ACH_SERIE_REGISTROS,serie_registros,Historial limpio,Completa los Registros de NULL.,Clean history,Complete NULL's logs.,0,logro_serie_registros.png
+ACH_TRES_CONTRATOS,tres_contratos,Letra pequeña,Gana con 3 contratos.,Fine print,Win with 3 contracts.,0,logro_tres_contratos.png
+ACH_CUATRO_ESCONDIDOS,cuatro_escondidos,Casa llena,Lleva a los 4 escondidos al hub.,Full house,Bring all 4 hidden NPCs to the hub.,0,logro_cuatro_escondidos.png
+ACH_BOVEDAS_10,bovedas_10,Cerrajería NULL,Abre 10 bóvedas.,NULL Locksmiths,Open 10 vaults.,0,logro_bovedas_10.png
+ACH_VICTORIA_RAPIDA,victoria_rapida,Con prisa,Gana en menos de 25 minutos.,In a hurry,Win in under 25 minutes.,0,logro_victoria_rapida.png
+ACH_MORIR_10,morir_10,Cliente habitual,Muere 10 veces. Premio de consuelo: al menos lo intentas.,Regular customer,Die 10 times. Consolation prize: at least you keep trying.,0,logro_morir_10.png
+ACH_FINAL_A,final_a,Código abierto,Llega al final A.,Open source,Reach ending A.,1,logro_final_a.png
+ACH_FINAL_B,final_b,Nuevo root,Llega al final B.,New root,Reach ending B.,1,logro_final_b.png
+ACH_FINAL_C,final_c,Punto de restauración,Llega al final verdadero.,Restore point,Reach the true ending.,1,logro_final_c.png
+ACH_GATO_10,gato_10,Michi.exe,Acaricia 10 veces al gato del Sótano.,Kitty.exe,Pet the Basement cat 10 times.,1,logro_gato_10.png
+ACH_SALA_DESARROLLADOR,sala_desarrollador,Detrás del telón,Encuentra la sala del desarrollador.,Behind the curtain,Find the developer room.,1,logro_sala_desarrollador.png
+ACH_TODOS_FRAGMENTOS,todos_fragmentos,Memoria completa,Reúne los 24 fragmentos.,Full memory,Collect all 24 fragments.,1,logro_todos_fragmentos.png
+ACH_EVENTOS_10,eventos_10,Pasaba por aquí,Vive 10 eventos distintos.,Just passing through,Experience 10 different events.,0,logro_eventos_10.png
+ACH_DESAFIOS_5,desafios_5,Reglas son reglas,Cumple 5 desafíos.,Rules are rules,Complete 5 challenges.,0,logro_desafios_5.png
+ACH_ARTEFACTOS_6,artefactos_6,Coleccionista,Ten 6 artefactos en una partida.,Collector,Hold 6 artifacts in one run.,0,logro_artefactos_6.png
+ACH_VICTORIA_SOBRECARGA,victoria_sobrecarga,Bajo presión,Gana con Sobrecarga.,Under pressure,Win with Overload on.,0,logro_victoria_sobrecarga.png
+ACH_ENCARGOS_3,encargos_3,Mensajería urgente,Completa 3 encargos de El Cartero.,Express delivery,Complete 3 of the Postman's errands.,0,logro_encargos_3.png
+ACH_PRIMER_JEFE,primer_jefe,Tres cabezas menos,Vence a CERBERO.,Three heads fewer,Defeat CERBERUS.,0,logro_primer_jefe.png
+ACH_ELIMINADOS_1000,eliminados_1000,Recolector oficial,Elimina 1000 procesos en total.,Official collector,Eliminate 1000 processes in total.,0,logro_eliminados_1000.png
+ACH_ARCADE_OLEADA_10,arcade_oleada_10,Diez vueltas al bucle,Llega a la oleada 10 del Bucle infinito.,Ten turns of the loop,Reach wave 10 of the Infinite loop.,0,logro_arcade_oleada_10.png
+ACH_ARCADE_OLEADA_25,arcade_oleada_25,Bucle sin salida,Llega a la oleada 25 del Bucle infinito.,Loop with no exit,Reach wave 25 of the Infinite loop.,0,logro_arcade_oleada_25.png
+ACH_ARCADE_OLEADA_50,arcade_oleada_50,Desbordamiento de pila,Llega a la oleada 50 del Bucle infinito.,Stack overflow,Reach wave 50 of the Infinite loop.,0,logro_arcade_oleada_50.png
+ACH_SPRINT_10_MIN,sprint_10_min,Ejecución en tiempo real,Completa un Sprint en menos de 10 minutos.,Real-time execution,Complete a Sprint in under 10 minutes.,0,logro_sprint_10_min.png
+ACH_SPRINT_JEFE_SIN_DANO,sprint_jefe_sin_dano,Sin un rasguño en el kernel,Vence al jefe de un Sprint sin recibir daño.,Not a scratch on the kernel,Beat a Sprint boss without taking damage.,0,logro_sprint_jefe_sin_dano.png
+ACH_ARCADE_PUNTOS_100000,arcade_puntos_100000,Puntuación de seis cifras,Consigue 100.000 puntos en el Bucle infinito.,Six-figure score,"Score 100,000 points in the Infinite loop.",0,logro_arcade_puntos_100000.png

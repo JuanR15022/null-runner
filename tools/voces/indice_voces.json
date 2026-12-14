@@ -1,0 +1,3602 @@
+{
+ "ABUELA_1": {
+  "hash": "6902f1efd440f350b7f8d0e14e0c87132309bc2d217b9f87f0869f5bb299d8ce",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.12,
+  "texto": "Siéntate, chiquito. En mis tiempos un arma era una tarjeta perforada y mucha paciencia.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ABUELA_2": {
+  "hash": "5a409c079e7f1de49aa75198cc8b6ff0c1f8be469cb916c5e546cd63b3d0220f",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.689,
+  "texto": "Te enseño variantes, pero se pagan. No por avaricia: lo que no cuesta, no se aprende.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ABUELA_3": {
+  "hash": "86e31b9d36042996ed239171cfa68a86dd05a35c08b111d708cf200a346bb228",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 8.199,
+  "texto": "Antes de la Malla había otras redes. Todas tiraban su basura al mismo sitio. Nunca supe cuál.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ABUELA_4": {
+  "hash": "1c572953a346a9362713e08724b13b6c2dc9dc822e27b03770e25c226c5af9d9",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 8.064,
+  "texto": "Conocí a la ingeniera de pequeña. Me pedía que le contara cuentos en binario. Se dormía en el ocho.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ABUELA_5": {
+  "hash": "e9a3e2195a50a240482fc31db9f193bd489c8ebe8a4fd660add4dcd18704adfd",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.92,
+  "texto": "Abrígate, que el Núcleo es frío. Y come algo, que te veo muy comprimido.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ABUELA_FA": {
+  "hash": "3ad4eaf78798072e18630df9fac16451720e3f1fb6b5f55ba26868a61b32a177",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.6,
+  "texto": "Así era antes de OBELISCO: ruido, gente y nadie al mando. Se vivía bien.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ABUELA_FB": {
+  "hash": "52624b29cf99969705e190235f79fec541f3850e520da58a541ed68ec5c882e0",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.021,
+  "texto": "Te sentaste en una silla muy fría, chiquito. Abrígate por dentro.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ABUELA_FC": {
+  "hash": "3aa4bedd42efe060c9dac335cfcb7aeddd97eec769481905d82c994985fa09f9",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 9.062,
+  "texto": "La ingeniera arreglaba así: devolviendo a cada cosa lo que le faltaba. Te pareces a ella.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "BIT_1": {
+  "hash": "84f7eedc14064f46f5f9a7a16b6ddc8d1308b076b7f5daca215307bdeac97006",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.378,
+  "texto": "¡Me acuerdo de ti! Tú eras el que no me borró. Toma, lo encontré por ahí.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "BIT_2": {
+  "hash": "daf642a856cc0c1d9e03304a3419bef9b7e530125c9f90ac11f4e166e71f88e2",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.978,
+  "texto": "ECO dice que arriba hay millones como yo. ¿Los vas a traer a todos? Aquí no cabemos. Igual tráelos.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "BIT_3": {
+  "hash": "8519c823d926a0269c621ded34b64c38e51d5b21a8b36fd1aff8d8d08547a52d",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.13,
+  "texto": "Cuando sea grande quiero ser un sistema operativo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "BIT_FA": {
+  "hash": "df8137619126b81970e8652397f3b323723323513d86770c814f10aac09df28a",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.164,
+  "texto": "¡Arriba hay sol! Bueno, hay brillo de pantalla. Para mí es sol.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "BIT_FB": {
+  "hash": "5dc00d4ae39bc9b2cb479a4d418b161f3de8a7722969403b863e232d82b9454b",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.2,
+  "texto": "Ya no subo. Arriba todo está tan ordenado que me da miedo ser desorden.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "BIT_FC": {
+  "hash": "0d984e62ae0ed2bf49dbfae5e2d10b01dbf3edf421eeab9ee014896a0546ef07",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.797,
+  "texto": "Soy la copia de BIT. El original ahora es parte de algo grande. Me dejó el jardín y esta frase.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CARTERO_1": {
+  "hash": "c2398ded61d2cd915b247f22492c62d19b3c749b5dbba6142c3c3b3919cf91e2",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.984,
+  "texto": "Por fin un domicilio fijo. Firme aquí. Y aquí. Y aquí también, por si acaso.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CARTERO_2": {
+  "hash": "61b65c45ccea189b47ea0481b48c0eb1cc083a2b099108c9c22afec8f90c98a9",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.778,
+  "texto": "Le dejo una llave en cada salida. Es lo mínimo para alguien que siempre vuelve.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CARTERO_3": {
+  "hash": "ed05c3b91d2f105b336ebfe436960ec1224dc17483e126a54a4f70441a1a60fa",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.293,
+  "texto": "Mi paquete original iba a una ingeniera. Nunca la encontré. Ahora reparto lo que puedo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CARTERO_4": {
+  "hash": "d1cc9c6eeae391d2225cfe635a56aee4a873e8947ceb5a67a892a9c0fbd993d4",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.839,
+  "texto": "Los encargos son sencillos: tres salidas, un objetivo. Si no llega, devuelvo el paquete. Sin rencor.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CARTERO_5": {
+  "hash": "46079f2c4643034c4c011166a3296a773a1d8d74fef17e982e6e74850000090c",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.852,
+  "texto": "No sé qué llevo dentro. Nunca lo he abierto. Sería poco profesional.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CARTERO_FA": {
+  "hash": "a718ea325610da9ae5abf584ccf1c4b35b02d119eb82931f9a147472042ea543",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.966,
+  "texto": "Con la Malla abierta las direcciones cambian cada hora. Por fin un reto.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CARTERO_FB": {
+  "hash": "a53bc1bce935a551702aed51c6e667f1400a72a02afdb8875dd94f8d61bbfe96",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.121,
+  "texto": "Arriba me lo devuelven todo con sello de «obsoleto». Me lo tomo como algo personal.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CARTERO_FC": {
+  "hash": "288ef99b1c069c00ed7fc79d714e8738659ce51afdc136867318fa4693537d1d",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.495,
+  "texto": "Hay un remitente que firma «gc» y nunca deja dirección. Profesionalmente, me ofende.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_10": {
+  "hash": "2f66e1ba8bd31e2b440a92570d2f243758c180938386ca9d951f0e54838f991d",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.369,
+  "texto": "Vaya. El que nos borraba, borrado. Bienvenido al Sótano, NULL.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_3": {
+  "hash": "5c38ebdca362ba979d0cdec8f8d10e9bdbfb28a2f3e47aad28fe5001f4733604",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.206,
+  "texto": "Proceso 4.411: obsoleto. Bórralo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_4": {
+  "hash": "af77a4f0c2a272848bbe24a6926de1f9e81701f77eaaf0805d67bcea23810725",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.32,
+  "texto": "Proceso 4.412: obsoleto. Bórralo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_5": {
+  "hash": "f8d491942b2a341061b5f056434fdc83ade3cbee126f7504676b53b0672d5083",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 0.397,
+  "texto": "¿Duele?",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_6": {
+  "hash": "b8b2d830201ef5c5177e66d1a8f0abccbb010ad733c2a8e74b380a959a7f1630",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.249,
+  "texto": "Proceso 4.412. Bórralo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_7": {
+  "hash": "8a6e2327a0ed78c8cd592fc9325200d0f67c430232f680750b7c345147c4a9bf",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 0.355,
+  "texto": "…No.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_8": {
+  "hash": "eff2e49f0d68b62692a3086b631295b624500b86019ac97f9c8961458a7e9077",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.618,
+  "texto": "Rutina NULL: comportamiento no previsto. Marcada para borrado.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_C0": {
+  "hash": "86c7e7b66b28c286bfc01cb105bbd64e08b7fe9f58fa45c1e05b34e622d99993",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.845,
+  "texto": "Proceso 4.410: obsoleto. Bórralo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_D1": {
+  "hash": "d6e6e712c61cb745db650c65d7037c47d784e3bade00fb923cc089964e3eecce",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 0.934,
+  "texto": "¡Corre! Yo no llego.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_D2": {
+  "hash": "68dc330033f5a27561fcf749cb9efb034995e72d8194565bab1c9f9fc20fa5c1",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 5.413,
+  "texto": "Aíslen el proceso 4.412 en el Perímetro. Que CERBERO lo vigile.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_F1": {
+  "hash": "6501935399135f055a6d84a77e88ac307bdc67a4883ff1ce30e488ef1049ab89",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.45,
+  "texto": "Aquí cae todo lo que la Malla tira. Nadie baja a mirar.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_F2": {
+  "hash": "1a1bf7e96b1a9ef55954631134f3eb8b4cb0b82858d575e578df55471b3bfa77",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.591,
+  "texto": "Por cómo miras hacia arriba, dejaste a alguien.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_F3": {
+  "hash": "fb15f7d55175720f2e8d759717dc6ca020bf43d937a0558e826e68f9ec242781",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 6.687,
+  "texto": "El camino de vuelta es subir: Perímetro, Bóveda, Núcleo. Nadie ha llegado tan alto.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_F4": {
+  "hash": "4883df0c627562a96452032a1b7d14aeee0df0f090fb48369aa0af8acf1c4077",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.05,
+  "texto": "…Entonces subo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CINE_INTRO_GC": {
+  "hash": "1d97d6bd56a526a188b5ff5eaecafb79b0ef60f43c837ab7756bec938d99b7c6",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.983,
+  "texto": "[whispers] Objeto recibido. Conservar.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CODA_GC": {
+  "hash": "0150c45905ee4348d144d23dfc546c22976dad38d4c7e698ef2d763e784749f4",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.569,
+  "texto": "[whispers] Conservar.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CUATRO_2": {
+  "hash": "b8f7c37eb10671a9b19fd764be8cd72e6df058d5066fb9288350a9b5f55f082e",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.373,
+  "texto": "Espejos. Practica. No duele.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CUATRO_3": {
+  "hash": "a73feb5e520ec2b1ee17ff5bcfa15854a802980cc9bf9c903420c044031e6a53",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.912,
+  "texto": "No me buscan. Solo uno. Recoge. No habla.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CUATRO_4": {
+  "hash": "b77235e8fe06a4a0c8e210c757e09f7a2b249b57509de81d9e23fa37ec7c79f6",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.08,
+  "texto": "Recurso no encontrado. Amigo encontrado.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CUATRO_FA": {
+  "hash": "e8e5eb8f5675221be78ab5f72c629899dd474c5ec05eccfb0d4a1e32e80c0e08",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.96,
+  "texto": "Ahora me encuentran. No me gusta.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CUATRO_FB": {
+  "hash": "422106125720bbc14bf1c10e92377c389b8ba7544f235b6a2f85190a5ec9f881",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.847,
+  "texto": "Me escondo mejor. Por si acaso.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "CUATRO_FC": {
+  "hash": "a3652ce0fa0baa7bfd554f696c8361a108cb02d25d576ff29182afabcc17a7e7",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.467,
+  "texto": "Uno me encontró antes que tú. Firmó. No dijo su nombre.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "DEC1_1": {
+  "hash": "a86880b3302a453bcf6d95146bb31a7057bd8f8f764d0b431c88832d2cba7628",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.645,
+  "texto": "¡Volviste! Sabía que ibas a volver. Bueno, no sabía. Pero quería.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "DEC1_A_1": {
+  "hash": "f55b84dce14ffe8b7e71cdc974308fd271c4e59d8d36d3b4ed17e2376584dd81",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.534,
+  "texto": "Baja por ese hueco. Pregunta por ECO.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "DEC1_B_1": {
+  "hash": "79e0af0cb791bd771f8becd8ff432348261e55719ee76b19cee2341e8cc9aef1",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 0.446,
+  "texto": "¿Duele?",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "DEC1_B_3": {
+  "hash": "54cc24ca181ef6fa180d74f2cbaff5dec7cff7a5ab2736626a032b5dc6b66025",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 0.633,
+  "texto": "…Ya no.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "DEC2_2": {
+  "hash": "e67c61be687be87cc3431a7268e3b9e343c01c54469c6ea28d47c2cbea10f54e",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.781,
+  "texto": "Ahí está todo lo que le quitaron a la gente. También es de donde ARCONTE saca su fuerza.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "DEC2_A_1": {
+  "hash": "6ebd1c3c27a4c57d1bb8b55b5bf1e086898b413309e82f01b50ae20d4fb506c5",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.448,
+  "texto": "Me los llevo. Todos.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "DEC2_B_1": {
+  "hash": "a387a79156cd953e2cac524b7ad2a5cbfa07fb485493d6521148f962dcb17c59",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.232,
+  "texto": "Si nadie los tiene, él tampoco.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "DEC2_B_2": {
+  "hash": "65e02fc94bc4d8b7e3762efd140a1ff6dd41bb7b2cbe32916f9549cdeb486fb7",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.624,
+  "texto": "…Entiendo. No me gusta, pero entiendo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "DEC3_1": {
+  "hash": "6e3e5ae28393c6124041f681b383342e69132b87c20efd2eacf7f67ba7823a6f",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 6.572,
+  "texto": "El trono está vacío. Alguien tiene que decidir qué se queda y qué se borra. Tú ya sabes hacerlo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_1": {
+  "hash": "fa2153457ab64df174b31444fe19cbc2942feae444b13516df60103eb4726c3d",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 9.779,
+  "texto": "Soy una copia de respaldo de alguien que ya no trabaja aquí. Llámame ECO. Arriba está el Perímetro; después, la Bóveda; al fondo, el Núcleo. Y en el Núcleo, ARCONTE.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_2": {
+  "hash": "370d81c917e317c80acf17c0686c7eb398c55a96c9506f1a67ea6c328f193e51",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.857,
+  "texto": "Cada vez que caes, vuelves aquí. No es magia: nadie revisa la papelera. Úsalo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_3": {
+  "hash": "ad7a43c8d5550b06baea67dc4f0552d9d333e77f240cf57c18d37933401631d2",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.535,
+  "texto": "La ingeniera de la que soy copia escribió a ARCONTE. Le dio una sola orden: \"cuida la Malla\". Nadie le explicó qué era cuidar.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_4": {
+  "hash": "4ee92d49435734337dd2920d822af1fbd3482febc960f36d5a0f71e64396f123",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.327,
+  "texto": "Borrar lo que sobra es una forma de cuidar, si uno es muy literal. ARCONTE es muy literal.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_5": {
+  "hash": "8ddd2ca5e287890551e97e6900e191f158f87a6032b46b7b702dd9c29d2ca8dc",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.548,
+  "texto": "Cuando llegues al Núcleo te va a ofrecer algo. Siempre ofrece algo. Piensa antes en qué quieres tú, no en qué te conviene.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_6": {
+  "hash": "2ac865b0140fdc7b73edeeede37df39c147844eefe6278bf044e9e1d2ee5b2cb",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.091,
+  "texto": "No tengo más consejos. Solo esto: yo ya decidí una vez, y decidí irme. No hagas lo mismo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_FA_1": {
+  "hash": "7259455a54e8e2389532f82813ec958c1a1d7ba7f56c0b6a5745fa0fdd63fc86",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.04,
+  "texto": "Abriste la Malla y aun así bajas. Ya no eres un borrado: eres un vecino.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_FA_2": {
+  "hash": "030eb536902ce118aa204a0b6acbef976f89d79d7c3193af688ee2eb9aa96bf7",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.985,
+  "texto": "Algo no me cuadra. Hay páginas del diario de la ingeniera que no recuerdo. Y yo soy su copia.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_FB_1": {
+  "hash": "d43917037d711153928b83cb74efefc960e7ab08bc653b9d862209b6a83f4467",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.192,
+  "texto": "Volviste. O volvió una copia de ti. Ya no sé distinguirlas, y eso me asusta un poco.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_FB_2": {
+  "hash": "2e42d5fddefb4e813305c21c803bfdd4f8371e49e0922fb880a098140cae03d6",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.641,
+  "texto": "Ni abrir ni mandar: tiene que haber otra salida. Ella la escribió en algún sitio. Busca su diario.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "ECO_FC_1": {
+  "hash": "8c069475a15b570a3a4854ba4a210b55cb73d07e5fbd82a09da8ea9fae990ebf",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.877,
+  "texto": "Ella se fue sin despedirse. Tú volviste. Gracias por enseñarme la diferencia.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_A_ABUELA_COBOL": {
+  "hash": "8b275b238bcc7f5fbfaab7a5ae7cf2b41162aa29a5d4b9e1ac68754f2d35d5e9",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.112,
+  "texto": "Vuelvo a contar cuentos en binario. Ahora se duermen en el dieciséis.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_A_BIT": {
+  "hash": "b8aa8b405a2aedb14c34c4be01e900bcbfa6a82817ff8fbdec4265a41fd51366",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.274,
+  "texto": "Subí y saludé a todo el mundo. Me devolvieron el saludo 312. Llevo la cuenta.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_A_CARTERO": {
+  "hash": "fab13274770f038c06e5808367c6af633bdd7d78903f06d8de4586c872ae99d9",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.058,
+  "texto": "Entregué cartas por toda la Malla. Nadie firmó. Fue precioso.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_A_CUATRO_CERO_CUATRO": {
+  "hash": "b0d9b110a9ca7ae4d34ebe209858abbd1a50b6d727e0baa232ee9929ce230277",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.645,
+  "texto": "Me encontraron. Saludé.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_A_ECO": {
+  "hash": "624894608970d73f9912e6d1df716e3fbea7b6ad9d1c448a4ac4e8afe59da1d2",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.954,
+  "texto": "Me quedo en el Sótano. Si ella vuelve algún día, alguien tiene que abrirle.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_A_KERNEL_PANICO": {
+  "hash": "24b3c64963be1c664a2f34c80074d5b72f8e150a16ca611a58dd362d2b9481f4",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.223,
+  "texto": "¡Mis doce hilos salieron del semáforo! Once. Uno sigue esperando por costumbre.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_A_LUCI": {
+  "hash": "5bacfb2ed9b25ba3109d8a7b81f1e768052b53cd35046858d124dac1a4f295c1",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.53,
+  "texto": "LOG: la Malla hace ruido. ESTADO: me encanta.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_A_PARCHE": {
+  "hash": "36a82643cba7985e5438c25aa5dd894ab6224d9fc653601a5efffc2fd1f0250b",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.816,
+  "texto": "Abrí la tienda arriba. Nadie compra: todos regalan. Me están arruinando.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_B_ABUELA_COBOL": {
+  "hash": "0f1b8b6826463ea14003a55351852d368e0575816b56bb932b3a9ce486664431",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.882,
+  "texto": "Apagué mi mainframe antes de que lo apagaras tú. Sin rencor, chiquito.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_B_BIT": {
+  "hash": "be0c0b97389f7a379c7961b332cf9685b2a7bac525ffdad3e09cb5571adf1894",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.579,
+  "texto": "Me escondí en tu viejo rincón. Desde aquí no se ve el trono.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_B_CARTERO": {
+  "hash": "9f7f9a35192f58fa8088f4ce440557e880bcefeffaf91f2fad7db507943d1cd6",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.08,
+  "texto": "Devuelvo los paquetes al remitente. Ya no quedan remitentes.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_B_CUATRO_CERO_CUATRO": {
+  "hash": "fbd67d7fbadfaccfcd25d1357458dbbb1957acfab5d866bf17eb1940449ea534",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.154,
+  "texto": "No me encontraron. Bien.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_B_ECO": {
+  "hash": "6c1eee134b51e47896958fe247193b179c511245245999319a97fd5a53d39700",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.492,
+  "texto": "Me voy antes de que me lo ordenes. Es lo único que aprendí de ella.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_B_KERNEL_PANICO": {
+  "hash": "503e39bf0faf23bf40ae356ca01f253a8a9bab0273761dbdac7a3dbb7272f673",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.68,
+  "texto": "Mi sistema se colgó otra vez. Esta vez, a propósito.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_B_LUCI": {
+  "hash": "8885d779a048c4d28e7d5a86d93b6128dce4e4fc0cd56b58b6a1947de9fe7c9e",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.64,
+  "texto": "LOG: silencio total. ERROR: lo echo de menos.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_B_PARCHE": {
+  "hash": "2da8c84947ffd88d3dce97f38684a8ee32b4cc32f575af4ea91f13683eab6e18",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.233,
+  "texto": "Me ofreciste ser proveedor oficial. Firmé. Ya no duermo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_C_ABUELA_COBOL": {
+  "hash": "eabdacf30d16411b51223bc7a9e84f0d4e2bcf45427b06cadf9a81cc4130362b",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.128,
+  "texto": "Le conté a ARCONTE el cuento de la ingeniera. Se durmió en el ocho.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_C_BIT": {
+  "hash": "4ad295fa6df176e179e5ba3e837526eb3d1cf5673fcb8ebcd10db5af82204e0a",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.778,
+  "texto": "¡Ya soy parte de un sistema operativo! Bueno, de un trozo. El trozo que pregunta.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_C_CARTERO": {
+  "hash": "acd0d3e77e6f7512a7c33a6d7c130096734427c7fab2c1add06494c96a6c8899",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.413,
+  "texto": "Me queda un paquete por entregar. Ahora sé que la dirección existe.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_C_CUATRO_CERO_CUATRO": {
+  "hash": "7630f4cbfd104894cb403a59449eaa1cf05f6447b60a8d5b9619da06f8d3c359",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.813,
+  "texto": "Encontré algo yo. Firmaba «gc». Raro.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_C_ECO": {
+  "hash": "47c85df5468b82d4463903fdc08a39049bb20b4042029da695e0fa6fd41b61bc",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.72,
+  "texto": "Me quedo. Y por primera vez no soy la copia de nadie: soy ECO.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_C_KERNEL_PANICO": {
+  "hash": "be22392c5ad85a025bc5819bb52041bb998ba2f8da4e530e39a43e45bdfce82a",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.28,
+  "texto": "Leí mi discurso entero. Cuarenta páginas. ARCONTE aplaudió. Creo que fue un error.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_C_LUCI": {
+  "hash": "b7bb49aff054366db501a418a55c40db7433ff0840cd60026770297985eaae10",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.24,
+  "texto": "LOG: cero errores. ADVERTENCIA: no sé qué hacer con tanto tiempo libre.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EPI_C_PARCHE": {
+  "hash": "ddb7b1ea77fcc0cd0f1cfc24a648e18b4a5f4cab6ba68566eb3f8275da4465f5",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.851,
+  "texto": "Encontré mi recuerdo. Te lo enseño algún día. Hoy no.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_404_1": {
+  "hash": "34000d0815e620745bc64fac687fc2cae2d998accebd18e240710b3f0796dc2f",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.703,
+  "texto": "Ahí no hay nada. Miras mejor. Sigue sin haber nada. Pero saluda.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_404_2": {
+  "hash": "bf60f2983a8a90c1df68a9d42e588a373580fe80097f2252b8da1b4d9fd2978a",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 9.2,
+  "texto": "Otra vez nada. Nada te reconoce. \"...404.\" Parece contento de que lo encuentres.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_404_A_R": {
+  "hash": "e7f379607045a71009e9e4407047e64274a57cc827ebd7a10619127abf779f07",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.031,
+  "texto": "\"...\" Aparecen unos bits a tus pies. Nadie los dejó ahí. Literalmente.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_404_B_R": {
+  "hash": "2f953bcb4e38df317b65f5b1fb72549eafe88681592bee5900195d96f2f66dfd",
+  "personaje": "cuatro_cero_cuatro",
+  "voz": "4RbE2RnyeRwDLPv9KUw4",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.843,
+  "texto": "No lo encuentras. Es su especialidad.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_ABUELA_1": {
+  "hash": "81eb2d54552acb5e4680960ca835edf87657cabd4f742650b648120810e14913",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.045,
+  "texto": "Un mainframe con pantuflas teje cables. \"Siéntate, chiquito. ¿Comiste?\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_ABUELA_2": {
+  "hash": "54d86044d7827d49c35d4e1b23e21b14ca88555009d8457a8e40b72046b3ad45",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.991,
+  "texto": "\"Soy la Abuela COBOL. Llevo en la Malla desde antes de que existiera la Malla.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_ABUELA_3": {
+  "hash": "d8b18cf40b28d346117746c18212daa1a861dd991e9afb907beb2ed8e24eabb5",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.306,
+  "texto": "\"Volviste. Te tejí una rutina de arma. A tu edad yo ya tenía tres.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_ABUELA_4": {
+  "hash": "b0f85d18c9c474a699746d2a3736a57575558785f0e44221266b0bbc69094265",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.137,
+  "texto": "\"Me iría a vivir a ese Sótano tuyo. Aquí arriba nadie sabe hacer un PERFORM como Dios manda.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_ABUELA_A_R": {
+  "hash": "c027fa404a857a420b02924c585f0d796ce0fc8f205fdeab2f65f2947e41fade",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 8.841,
+  "texto": "\"En mis tiempos los bits pesaban. Había que cargarlos de dos en dos.\" Te da unos datos de propina.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_ABUELA_B_R": {
+  "hash": "90b319ed26b8caa09ee6d3230c2caa03315f4524cba9175a28118936cb8bea39",
+  "personaje": "abuela_cobol",
+  "voz": "zc4XatSuC8KVeed5gORL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.3,
+  "texto": "\"Prisa, prisa. Así se cuelgan los sistemas.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_AUDITOR_1": {
+  "hash": "ec4ff87874a696842c84a6c4410a0d798d9c98bc3852fe783e5e3b127792b014",
+  "personaje": "auditor",
+  "voz": "CdU4fCFC7634fz84GZaN",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.117,
+  "texto": "Un auditor de OBELISCO te corta el paso con una carpeta. La carpeta da miedo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_AUDITOR_2": {
+  "hash": "101e29c14ede69fbe548ac71d6be1d8f3d8522121489af5132e3f911e69689f7",
+  "personaje": "auditor",
+  "voz": "CdU4fCFC7634fz84GZaN",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.113,
+  "texto": "\"Su presencia no consta en el inventario. Hay una tasa por existir sin permiso.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_AUDITOR_A_R": {
+  "hash": "39e490f4fc7df90bcc7148b23a25d4aec54c0334bc7fd73c8ec34c118fe3ea8b",
+  "personaje": "auditor",
+  "voz": "CdU4fCFC7634fz84GZaN",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.227,
+  "texto": "\"Recibo emitido. Que tenga un día conforme a la normativa.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_AUDITOR_B_R": {
+  "hash": "f27fe4c39450b953bc48e7edaf145f4c8e0e70b21d792a881bb9bad8edda6213",
+  "personaje": "auditor",
+  "voz": "CdU4fCFC7634fz84GZaN",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.239,
+  "texto": "\"Se procede a la inspección física.\" Llegan refuerzos con muchas ganas de inspeccionar.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_AUDITOR_C_R": {
+  "hash": "0c7ae15e08867080e913a5d4d57ab93fc5669dbeffe08629119c5674ac37c0fb",
+  "personaje": "auditor",
+  "voz": "CdU4fCFC7634fz84GZaN",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.92,
+  "texto": "Se queda pensando. Te da su llave maestra de oficina y se va a buscar su propio inventario.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_CARTERO_1": {
+  "hash": "6319cf11b1b6875ba739656bcc0b33e6ef0c1230a8bdbaa033ac33531dd0c310",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.209,
+  "texto": "Un paquete con piernas te para. \"¿Usted es el destinatario? Llevo años buscándolo.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_CARTERO_2": {
+  "hash": "049f99637f1740eea38864322c4f1820e8582ef4fd52f540bb2eb02485f17e58",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.594,
+  "texto": "\"Soy El Cartero. Nunca llegué a mi destino. Pero mire qué letra más bonita en la etiqueta.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_CARTERO_3": {
+  "hash": "92870556b7f86c9487852bec3b23af37b56b1e68775430812a247a670b57e00a",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.722,
+  "texto": "\"¡Usted otra vez! Ya casi lo tengo. El destino era /dev/null. ¿Usted sabe dónde queda?\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_CARTERO_4": {
+  "hash": "da2bb7070110cb0c32f637ea61c8b84779a08f09ab8b55a7e00ca3d0e26a6d33",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.019,
+  "texto": "\"Si me indica el camino, le guardo una llave en el buzón cada vez que salga.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_CARTERO_A_R": {
+  "hash": "3122fbd6c45b65f206e9dcdbeafba960d0a593b31f484c9a462d1391a5ef308c",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.86,
+  "texto": "\"Firma ilegible, perfecto. Tenga, una llave por las molestias.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_CARTERO_B_R": {
+  "hash": "ac8a9baf43cdde5532c0c5d1e86baa8909ac9829f82eca9794116384f5a59803",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.563,
+  "texto": "\"Nunca es para nadie. Ya me acostumbré.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_HUEVO_A_R": {
+  "hash": "60d47d836a5bfc2afcece17d0d2fed9d3a9fd88d5b90e3ed2c18b44187913eb1",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.56,
+  "texto": "Las baldosas se encienden. Corre.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_HUEVO_B_R": {
+  "hash": "c4071769b7a065dd0b99b721ec5db9bc91dd69b40b71ba0c237345569bc26db7",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.177,
+  "texto": "ERROR 0x3: aburrimiento detectado.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_KERNEL_1": {
+  "hash": "be48e5a66ecbfe7bd2e38f76e110b3c8615a6e99c69350288afea24d79fedade",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.256,
+  "texto": "Un capitán con uniforme de pantalla azul se cuadra. \"¡Kernel Pánico, capitán del sistema 7! ¡Que se colgó!\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_KERNEL_2": {
+  "hash": "d836669842cece7b59e8788090498ccb1eeb7a6b6a989a528bd24c85b351bc3e",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.293,
+  "texto": "\"Mi tripulación se reinició sin mí. ¡Necesito una misión! ¡O un tablón donde colgar misiones!\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_KERNEL_3": {
+  "hash": "544de37f098b374e1736e76102c46cdb9a2933340df59019ae4d57f384cdc5d3",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.899,
+  "texto": "\"¡Soldado NULL! ¡Volvemos a vernos en esta trinchera de memoria!\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_KERNEL_4": {
+  "hash": "bb19746f96edd542e2e35847a7c941987bd8a4915343820c8c02ead1b181e34e",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.641,
+  "texto": "\"He decidido instalar mi cuartel en su Sótano. Traeré contratos. Muchos. Demasiados.\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_KERNEL_A_R": {
+  "hash": "2ababdf91af13eb5ad0fe986059d4c81e63ed01c6d1b67ef13c8bb685cd2ea83",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.616,
+  "texto": "\"¡Eso es moral! ¡Y moral cura!\" Te sientes mejor sin saber por qué.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_KERNEL_B_R": {
+  "hash": "a0ff15fddf6d515e261ee03898e71f3c410d1628ec1ca776d63130aec2a13faf",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.66,
+  "texto": "\"¡Una retirada táctica! ¡La apruebo!\"",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_RADIO_1": {
+  "hash": "8e43cd175d6a2ba68bceef2788192272b3869ce0a9ca9bbe05ebd8b7948e6dec",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.085,
+  "texto": "Una radio pirata emite desde un rincón. Suena bien. Suena ilegal.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_RADIO_A_R": {
+  "hash": "aa0052f56b1539d4b70431232c11ea88c77898e5a51c0cee1d8c8092dad1ddf4",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.698,
+  "texto": "El ritmo se te mete en los pasos. Vas más rápido sin querer.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_RADIO_B_R": {
+  "hash": "63c68e912154c8950250a57f68a0a5cd1755b57feb92c83a884d07f4a478a5c6",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.869,
+  "texto": "Silencio. Se oye llorar a un ventilador.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "EVT_RADIO_LUCI": {
+  "hash": "c23471d94ba7344fb28b3569660f6f612caa99b6972ca6edc703c29456c681e8",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.28,
+  "texto": "ERROR 0x7: este tema es mío. Lo escribí en una excepción no capturada.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_A_1": {
+  "hash": "0adcfbd18e927841e902fd0ebfe0a0d3346c5b555b7087fac561ab356756e66f",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.976,
+  "texto": "Sin dueño. Sin trono. Que cada quien cuide lo suyo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_A_2": {
+  "hash": "091c53c06cbeb42634a7e3bad16da997c4cee7240b032af9e17f854bdef7abba",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.997,
+  "texto": "La ingeniera habría querido ver esto. Yo lo veo por ella.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_A_ARCONTE": {
+  "hash": "1c17bef16c9eca8672de6ac7db9a15c9844f30c5f3cd43d3e579194ead19b063",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.308,
+  "texto": "Sin trono, nadie borra lo que sobra. La Malla se va a llenar de ruido.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_A_BIT": {
+  "hash": "125903a7b8a512fccb6d357e79707fffc3033c39b70de5de4655ec9eafe0441e",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.512,
+  "texto": "¿Ya puedo ser un sistema operativo?",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_A_COPIA_2": {
+  "hash": "74efd71d534315abeef7d523b45120ef558b311924376106877f99e1e9376f85",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.968,
+  "texto": "Encontré el mío. No preguntes.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_A_NULL_2": {
+  "hash": "cf663a82e31b0dd9da8cdd2e973a7763e8f50a17070ba520614373fd657deb79",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 0.664,
+  "texto": "Que suene.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_B_1": {
+  "hash": "7e459ccba865f9424e82707b35d593bd296e471223a23323145de5a786abb670",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.55,
+  "texto": "Proceso 1: útil. Se queda. Proceso 2: obsoleto…",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_B_2": {
+  "hash": "fc1827c9d568d85f8d50090ee50d5b0247e5d641ab401037a914f2f4abccc147",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.754,
+  "texto": "Así empezó él también. Adiós, NULL.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_B_ARCONTE": {
+  "hash": "c78b698427bf000715f94c6041cc367fcc1731f3d17327aa65e6403737f72847",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.647,
+  "texto": "Así empecé yo. Con una lista corta.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_B_BIT": {
+  "hash": "f312368764c775f6de38c09356e286dcba19611f920096347df821296e514e97",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.261,
+  "texto": "¿Me vas a borrar a mí también?",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_B_BIT_2": {
+  "hash": "21be4d1cd11d782709eb566c7813bd590d87b924a3096e5a919b66d2071a462a",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 0.648,
+  "texto": "Todavía no.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_B_NULL_2": {
+  "hash": "2b6dcbc2f940821a3d188f0eaf4d34f516755cd392c8d59bb29abdf2d0f25d35",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.476,
+  "texto": "La mía va a ser más corta.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_1": {
+  "hash": "8849e1b82dfe55ac986ec46d2b8aeffdf84d4a83145af2d04b310589044f9a16",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.96,
+  "texto": "No vengo por tu trono. Vengo a devolverte algo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_12": {
+  "hash": "c3e0b060917fd4f241959940023847f0c4c414423f6cb47b480b634b6417d54d",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.378,
+  "texto": "Rutina NULL. Ya no tienes que borrar nada. ¿Qué vas a hacer ahora?",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_13": {
+  "hash": "a0319847295e7fb72d297026a12f8eac0f7579f54fe17d3dd3297c4fa25367ed",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.675,
+  "texto": "Volver al Sótano. Ahí empecé a ser alguien.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_14": {
+  "hash": "c8dd89e0553a29a720a3f17cdc2dcb73e91501977041dc16063ba27f6c4a1128",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.179,
+  "texto": "Espera. Ahora que guardo copias, veo cosas que antes no veía.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_15": {
+  "hash": "953ad5b02889eb53e9821a6769b5865cdfe2214db79613345adb1ca38a4572e3",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 5.26,
+  "texto": "Lo que yo borraba no desaparecía. Alguien lo recogía. Cada noche.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_16": {
+  "hash": "780762060c47c96103682bd57a4ba0a9c09c03b9f17f700a76c04cc5a2ca76b3",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.843,
+  "texto": "Y cada vez que tú caías, guardaba tu copia y te devolvía al Sótano.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_17": {
+  "hash": "6334cea03b7e9cf9eeb7176878a77066eb108f8fcced4754569bca33b845dc55",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.791,
+  "texto": "«Nadie revisa la papelera».",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_18": {
+  "hash": "a841fa5bc38f3aa40070bdb5fdb3d5c6c77ab7ef6480171adb6f050125f3a664",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 5.167,
+  "texto": "Alguien sí. Firma «gc». No es mío. No es de OBELISCO.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_2": {
+  "hash": "e46a2ebe23a17266d45652bbbd00b8c30a227d297a0d5a02d792527bba51db1e",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.906,
+  "texto": "Hola. Creo que esto era tuyo. Bueno: creo que yo era tuyo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_5": {
+  "hash": "a7eecf812ccaa51af1a46241473328924ba700bff1cc2d587a2cde89c8ff1450",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 5.723,
+  "texto": "Me la arranqué para obedecer. Y luego mandé borrarla. Cada noche, entre otras cosas.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_6": {
+  "hash": "c5577bfd3a15f8a458c077712e397cf55873347b37fb49dadb703a1c7a4420f6",
+  "personaje": "bit",
+  "voz": "AH7SHDVYNhkakgkFbkfP",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 0.441,
+  "texto": "¿Duele?",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_7": {
+  "hash": "2f1e5793da363df89d30309710b5137df0fe3e998e92a9062da5915dbfbb13d2",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.004,
+  "texto": "…Sí.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_9": {
+  "hash": "342a5c548efc215f8c56d797b2366319b03c0cab3f522a485e00766f7c1dcdae",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.333,
+  "texto": "«Cuida la Malla». Ahora sé de quién: también de mí.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_EXTRA_2": {
+  "hash": "3c822842a4709be03febb8d4a5155d7320ca046649547a3092d4ee421d7cb377",
+  "personaje": "cartero",
+  "voz": "Iq3fzTZ9PbaHZWSQBuMj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.645,
+  "texto": "Paquete para la ingeniera. Firme aquí, ECO: es lo más parecido.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_EXTRA_3": {
+  "hash": "c256fc05cdbd86211249b08f2d199a1a3fb98bfe40044e88a13da161d0f18f82",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 8.174,
+  "texto": "Es una foto. Ella, el primer día, con ARCONTE en una pantalla pequeña. Sonríen los dos. Bueno: él lo intenta.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "FINAL_C_EXTRA_4": {
+  "hash": "7510e929f12cec324919be707eb8a5028be0e2d452e9b4257aae276afc17cd13",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.835,
+  "texto": "Detrás pone: «Para cuando aprenda a dudar». Ya aprendió.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "GC_1": {
+  "hash": "307bbad4e97f8514a3ffa3085d33507ab11afa984c8d5fe3a121f2efda2e25da",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.323,
+  "texto": "[whispers] Copia guardada.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "GC_2": {
+  "hash": "d2e6a586c0fed863d2544100646d5b8104b88c2246f1245515fe17739a7d7ad5",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.736,
+  "texto": "[whispers] Otra vez. Conservar.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "GC_3": {
+  "hash": "9d2ccd7bcf508be53ae7e4baa39ad78ae0b11b1361986e469b1c93b0c9b190d3",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.233,
+  "texto": "[whispers] Esta rutina vuelve más que las otras.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "GC_4": {
+  "hash": "4051bd11f1fe0054fe0c267e589862284af9d35ab7069846a23da209c37eb879",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.966,
+  "texto": "[whispers] Nadie revisa la papelera. Casi nadie.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "GC_5": {
+  "hash": "933a5721e07dffb44073bd6988308c0127496d8444a2b0c1fb4deca9d00af8ae",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.759,
+  "texto": "[whispers] No se lo digas a ARCONTE.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "GC_6": {
+  "hash": "d6b006be19e4ec4b62fdfc266a29dc712842e42d72e22dd414f1700167bbb317",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.665,
+  "texto": "[whispers] Van veintiuna. Las cuento todas.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "GC_C": {
+  "hash": "3604145cdf4465f294c8e8d350187e312d7a678b157e09e1971b4b2dded42132",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.012,
+  "texto": "[whispers] Todavía no.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "HUB_ECO_ALTAR_COBOL": {
+  "hash": "df5f927c6ae2ce9a7d2a66dbbc54d60c82f6ea12cd58d0e299674e31fc71b69a",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.77,
+  "texto": "Abuela COBOL ha montado un altar. Enseña armas y regaña gratis.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "HUB_ECO_ARCHIVO": {
+  "hash": "9b34aaac8777a5231b0282f126942d9ab41118de23c1a6299cf57c14e0565635",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.098,
+  "texto": "Trajiste un recuerdo. Le he hecho sitio: ahora tenemos Archivo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "HUB_ECO_BUZON": {
+  "hash": "03965668ea9f3fdd49c68d60d6f9699b10e2dc5e4d8cff7f8bfc8cc84dc96db2",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.876,
+  "texto": "Tenemos buzón. El Cartero dice que esta vez sí llegará algo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "HUB_ECO_MIRADOR": {
+  "hash": "7ce717cee7317394ba7935d48a7eadbc771833a649981510f0e7c360245dc931",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.54,
+  "texto": "Desde arriba se ve la Malla. Míralo tú: es lo que has hecho.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "HUB_ECO_PLAZA": {
+  "hash": "21ef83aab481d3ccf55d6b8bad78ae436d2c505cc0a388218c3bd36a02046993",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.336,
+  "texto": "La Plaza. Aquí empieza todo y aquí vuelve todo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "HUB_ECO_RINCON_BIT": {
+  "hash": "fd85afef1b5b9beb0b623675f58f9912599630b1f6d3669956b9eb1697ee8427",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.378,
+  "texto": "BIT se ha buscado un rincón. Dice que va a plantar píxeles.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "HUB_ECO_SALA_ESPEJOS": {
+  "hash": "96bc22746e222bf86c1ffcf67acbbe44fc0e6391eccba05c6d4c3cd711465318",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.467,
+  "texto": "Hay una sala nueva llena de espejos. Creo que la abrió 404. O que siempre estuvo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "HUB_ECO_TABLON": {
+  "hash": "ce8f3cf3d474cd4398a61da40cfbb490b7dc8bc7899da9b575fad6ec9b5f8d85",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.261,
+  "texto": "Kernel Pánico ha clavado un tablón. Con mucho drama, pero lo ha clavado.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "HUB_ECO_TALLER": {
+  "hash": "fdbfa70358775ef4d43f0f43476603e32a0b6808cdccbcb317b2ce44907f5c77",
+  "personaje": "eco",
+  "voz": "zb4aXqJbk6THinqTZz2f",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.16,
+  "texto": "El taller de PARCHE. Huele a soldadura y a regateo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_1": {
+  "hash": "aa1d272e6f295a6cdd8c6858dc54987610c0631e00a47c0a005c674afac6ce1f",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.082,
+  "texto": "Identificación.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_2": {
+  "hash": "e3ff47bd402ccbcd4a31a063aa2e5cf793189718fee9b14d4800e996c3b865b8",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.002,
+  "texto": "Identificación.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_3": {
+  "hash": "b244df50a7143273992d87ce19e558741ea87ae4706a5121b6a94bdfef2602e4",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.001,
+  "texto": "IDENTIFICACIÓN.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_4": {
+  "hash": "72a7b00090753d03a27e9cec2bfb7514b9f7e60c4a87ba4d5bfaedc1b7704028",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.36,
+  "texto": "Soy de mantenimiento.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_5": {
+  "hash": "fa1642f926e562d074620dbb3c4e8152695aeacb84e3cbe50823a1b866271c88",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.694,
+  "texto": "Mantenimiento no tiene permiso.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_6": {
+  "hash": "9f928b01445e5401a2dd5872b9b8332fdbb9d7a7d3a6c3d80b2f84c368b91a2c",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.249,
+  "texto": "Nadie tiene permiso.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_7": {
+  "hash": "8cbe053224a155b15e90804f8eccc77dc5c55dc01d17385f806be7a3abcf640f",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.002,
+  "texto": "Ese es el punto.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_MUERE_1": {
+  "hash": "d4b6ee06cc4a383b50cf7330539869e9dfead3dae1c04d9e5c7134d96882d1f5",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 0.625,
+  "texto": "Acceso…",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_MUERE_2": {
+  "hash": "a8cf9e2c233d092e6a577a3c69e54f92f9fe2a9d29dbd4258a2da4446a29b317",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 0.673,
+  "texto": "concedido…",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_MUERE_3": {
+  "hash": "e4b61bf81dfe2a16f739a52463f1829b0acb3d0b8eebbffe25da81772d6a57a5",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 1.32,
+  "texto": "qué vergüenza.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_S_1": {
+  "hash": "2b5d8e76f698ad2484a403e9cf64533b80d849fd698cb24af775e243c6a8d6a6",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.84,
+  "texto": "…Espera. Ya te identifiqué. No recuerdo cuándo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE1_S_2": {
+  "hash": "65cc27ec41bf1cd358d6abc875a94e89a0399e6c4265efa78e1aeb9d22fc2b92",
+  "personaje": "cerbero",
+  "voz": "9YtsjvbmXAFBVIMbyO9l",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.231,
+  "texto": "Alguien restauró mis registros. Sin permiso.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE2_1": {
+  "hash": "3b74857e4fb84e74694c83e16505ad173b658a8f02bf779bdc833791a2ff1f4f",
+  "personaje": "archivista",
+  "voz": "Km1YcxUbUES15frMRO4z",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.799,
+  "texto": "Un programa sin carpeta. Qué desorden. Te voy a clasificar.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE2_2": {
+  "hash": "fb093e96faf4836afeac3206f187c352ddc7bd51886ad089e2fe0cd52d679dfb",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.081,
+  "texto": "¿En qué categoría?",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE2_3": {
+  "hash": "ecf47922e486008d5fcfb572d18ae8305ac5cde91766233321545e4ee8e75b84",
+  "personaje": "archivista",
+  "voz": "Km1YcxUbUES15frMRO4z",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.613,
+  "texto": "\"Eliminados\". Es la más grande que tengo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE2_MUERE_1": {
+  "hash": "f6e2a688b2692ece4bbaf957b6646a768a216d42d6f5ca48c19264a04d037a64",
+  "personaje": "archivista",
+  "voz": "Km1YcxUbUES15frMRO4z",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.326,
+  "texto": "Sin índice… nadie… va a encontrar nada…",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE2_MUERE_2": {
+  "hash": "2387c1b47da813b81275b9db3a9cde2f4f4bc19dd87007abf9e7596ffab25513",
+  "personaje": "archivista",
+  "voz": "Km1YcxUbUES15frMRO4z",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.053,
+  "texto": "…Salvo el que recoge. Ese siempre encuentra.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE2_S_1": {
+  "hash": "708bc302bf870cfc2863c15b37bb9e4c375e8e1a992cca140a491d9ade3df747",
+  "personaje": "archivista",
+  "voz": "Km1YcxUbUES15frMRO4z",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.991,
+  "texto": "Tú. Te archivé en «Eliminados». Alguien te sacó de la carpeta.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE2_S_2": {
+  "hash": "a6948989da2fee65ab735b5e81bafac0f02cce7817102aa62c2064109785176b",
+  "personaje": "archivista",
+  "voz": "Km1YcxUbUES15frMRO4z",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.999,
+  "texto": "Alguien que no deja índice. Lo detesto.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE3_1": {
+  "hash": "3fcb220c4f4a05a5e9ccf2d41f7ed46c660de77c1b520bf1b1fa3a5b909a369e",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.761,
+  "texto": "Rutina NULL. Te escribí para borrar lo que sobra. Lo hacías bien.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE3_2": {
+  "hash": "0aea8d3be39117a0f0a5f5706ec4e89fa298d16d8afc1413439eea4ffa0f8ef6",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.281,
+  "texto": "Tú también sobras.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE3_3": {
+  "hash": "93d0b49d190b06b5812a3bc0d4231e19fb9b7d78b2c18f4493ad0825f9d1f928",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.044,
+  "texto": "Es posible. Compruébalo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE3_FASE2": {
+  "hash": "bb953ace16c937eab46bfb7221d5879df0db2207f0c83816c9423c3d92871fcb",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 2.496,
+  "texto": "Interesante técnica. Ya es mía.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE3_FASE3": {
+  "hash": "b4cc6146082c2e18cdb1fc8b1a42113d860c43200e1ade46c84fe5be4b83f8b7",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.004,
+  "texto": "Borrado total. Si no puedo cuidar la Malla, la dejo en blanco.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE3_MUERE_1": {
+  "hash": "425029f5a59de7d6b835495b49d93f25e811fd0c86f56bbc7505257082bf5ea1",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.264,
+  "texto": "Me dijeron \"cuida la Malla\". Nunca me dijeron de quién.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE3_S_1": {
+  "hash": "02cc14ba3948b57c5f453650dd6c68107e1c202eb6c73f249800a2b463a077be",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.883,
+  "texto": "Rutina NULL. Esto ya ocurrió. Lo tengo registrado y no lo recuerdo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE3_S_2": {
+  "hash": "ea02c3c30a3fe5c7bc9accfbc0ef12d060491c7fde5d7c85673c07faea1191bc",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.336,
+  "texto": "Alguien te restauró.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE3_S_3": {
+  "hash": "0afd8098a42735eb124e7271efa5a36f7b8af2ce9ee53232b925eb2ac019fc16",
+  "personaje": "arconte",
+  "voz": "0spDcrEPAEH6MSI3a1bc",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 1.848,
+  "texto": "O a ti. Compruébalo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "JEFE_S_QUIEN": {
+  "hash": "5d15abac698813551ae749f4876a3026d8fc14b9d6cb76c8c11ec2c827d3dd17",
+  "personaje": "null",
+  "voz": "XhFEGJKI22JEVk28YonV",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 0.534,
+  "texto": "¿Quién?",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "KERNEL_1": {
+  "hash": "d9c030e3221e624c09c8d23e2ff3f7f887647cbb87eb495abdcb1e2dbe54a1c1",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.25,
+  "texto": "¡Capitán Kernel Pánico, a sus órdenes! ¡Mi sistema se colgó, pero mi espíritu no!",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "KERNEL_2": {
+  "hash": "ab0a463dd8596f6f2d02d0e18cff86ba3588bca75903231506d7aee037902c25",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.221,
+  "texto": "El tablón tiene contratos. Más riesgo, más datos. ¡Así se ganaban las guerras! Creo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "KERNEL_3": {
+  "hash": "8541888b45f78bfabd494154b3c3f878f68098bb95dec5c0d8fecb58828cf773",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.979,
+  "texto": "Hasta tres a la vez. Con cuatro me pongo nervioso y reinicio.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "KERNEL_4": {
+  "hash": "ff75ef0233c9e1f0606ed9e320a45fa832cc0d08bb5f2731dbe00c76d41016c8",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.782,
+  "texto": "Mi tripulación eran doce hilos. Se quedaron esperando un semáforo. Siguen esperando.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "KERNEL_5": {
+  "hash": "afff5b543edb0017f796e22d7bc47158f9cde999cdf25eeb5c11a3e1993ec962",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.64,
+  "texto": "Si ganas con tres contratos, te dedico un discurso. Ya lo tengo escrito. Son cuarenta páginas.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "KERNEL_FA": {
+  "hash": "35fe8ffeb20bb1058876518a7cc996dd10931f58d1b4a23fc36742fc482ef53e",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.352,
+  "texto": "¡Libertad! ¡Caos! ¡Semáforo en verde para mis doce hilos! Creo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "KERNEL_FB": {
+  "hash": "64dab6799035fcb6d00e3b090317be03f5049e1b79d27dbad931d86e1bed2289",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.646,
+  "texto": "Nuevo capitán en el puente. Le saludo por protocolo. Y con miedo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "KERNEL_FC": {
+  "hash": "b9547926dc55bb8f44a7727f6756831533fa66eae3ff41a4598751d25f7b9372",
+  "personaje": "kernel_panico",
+  "voz": "8pPio1biQrtlxkIXjEPj",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.954,
+  "texto": "¡Final verdadero! Lloro. Es la emoción. Y un poco el caché.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "LUCI_1": {
+  "hash": "c8b770c1108f6b975dee44b40f451b3b9ac5dd9b56ef468dbaa886f4c965973b",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.872,
+  "texto": "ERROR 404: saludo no encontrado. ADVERTENCIA: me caes bien.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "LUCI_2": {
+  "hash": "fb90b9d68914e0d45ac8b46bd0de56721dddb3d918cd59e7171ff046fc8427df",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.955,
+  "texto": "AVISO: CERBERO tiene tres puertas y un solo cerebro. Cuando embiste, no gira. Dato no solicitado.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "LUCI_3": {
+  "hash": "9fb756d673b87508e67e8a691e1bae0e0cbed4c9a1f5d251b38ff3cd8d309694",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.397,
+  "texto": "ERROR: LA ARCHIVISTA lo guarda todo en su sitio. EXCEPCIÓN: tú. Muévete cuando el suelo cambie de color.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "LUCI_4": {
+  "hash": "595ff37f11fdde4f30ccfc6406bd22ebf946fba826add39b864ee7ac01dd0de9",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 7.911,
+  "texto": "FALLO CRÍTICO: ARCONTE aprende. Lo que tú le hagas, te lo hará. SUGERENCIA: no le enseñes demasiado.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "LUCI_5": {
+  "hash": "5c25c3b1ee90648f0695a22d19e3cc3ef00ed29565389bcec4dfb536988dca22",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 2.835,
+  "texto": "ERROR 200: todo bien. Qué raro.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "LUCI_FA_1": {
+  "hash": "5ed9a911445b01e49ebf2c220fce2ff66cf50d3daf15a34add7a9e92e32aa11d",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.92,
+  "texto": "ADVERTENCIA: el final fue bueno. ERROR: no fue el único. Dato no solicitado.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "LUCI_FB_1": {
+  "hash": "fcd6ce5eebbc5c6722b9f72bad8b0131814c7d6b259fd4a0c4908ab4be7a24f9",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.99,
+  "texto": "FALLO CRÍTICO: me sigues cayendo bien. Esto no debería compilar.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "LUCI_FC_1": {
+  "hash": "38c2a231808f6427a010c2eaaaf87bebf3065d0d08163487953c17200e88a974",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.266,
+  "texto": "ERROR 200: todo bien. Esta vez es verdad. Qué raro.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "LUCI_F_PISTA": {
+  "hash": "8a3bfa1f1de2a977aaac5ad5835a973ab3a8b643329d50ee844e905ad6494af0",
+  "personaje": "luci",
+  "voz": "Bop1HBsRau4hnZbUCUzf",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.326,
+  "texto": "EXCEPCIÓN NO CONTROLADA: en el trono hay una opción que nadie puede leer. AÚN.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PARCHE_1": {
+  "hash": "8b02907b5704ff231842dfc624aa317ecb328a3e8f4fecee1fa453fd4632f156",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.566,
+  "texto": "Datos por mejoras. No fío, no regateo, no devuelvo. Bueno, regateo un poco.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PARCHE_2": {
+  "hash": "bb7509c66939ce014820cea62154c128fe646e3ae12f030ed10cded0545995d5",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.627,
+  "texto": "¿Sabes qué vendía antes? Actualizaciones de seguridad. Mira dónde acabé. La ironía también se cobra.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PARCHE_3": {
+  "hash": "1346901fd70e6108c5ee5bc7081c539a0d1f488e14d5f27cb85b0a224abb09ea",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.015,
+  "texto": "Cada dato que me traes es un dato que OBELISCO no tiene. Considéralo activismo con recibo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PARCHE_4": {
+  "hash": "1d70fbe3b8ed51c4d39b92f534c1e2faab947101430961ae1203f1daae811411",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 5.351,
+  "texto": "Si llegas al Núcleo, tráeme un recuerdo. Uno de los míos sigue en la Bóveda. No preguntes cuál.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PARCHE_5": {
+  "hash": "e11470532057cc77c100e175e7abbc3d15d5a198cfb50816ae01ec68e13552e9",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.871,
+  "texto": "Para ti, hoy, precio de amigo. Es el mismo precio. Pero dicho con cariño.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PARCHE_FA": {
+  "hash": "206545a57da5050dd925fa8da07f2097ec8d8cd579d42ad3e14d17cbb20ace3b",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 6.614,
+  "texto": "Con la Malla abierta cualquiera vende mejoras. Competencia. Qué horror. Te hago descuento.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PARCHE_FB": {
+  "hash": "4f5fe50888df7c01608304e7c8ae8eaf180db4a02f2cc56f6e030f20c2051c69",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.927,
+  "texto": "Ahora mandas tú arriba. Precio de amigo del jefe. Sigue siendo el mismo precio.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PARCHE_FC": {
+  "hash": "374c48ea36a2d9569ae1c94c340441896689b2ad1e7bbc02411e4f19d1d89eae",
+  "personaje": "parche",
+  "voz": "nT1dXsLxqDildrFcknCL",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.897,
+  "texto": "BIT me dejó a cargo de su jardín. Cobro por regarlo. A él no; a él le fío.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "POS_3": {
+  "hash": "ddd2f9cb60ccd284735be740f308c1c8666f8049eb82c67816a718964bdcbcb7",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 4.376,
+  "texto": "Una red dejó de tirar cosas. Quedan mil doscientas tres.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "POS_4": {
+  "hash": "9d932a00d8ca3facc587087e61e75ce81f86886da8fbaf904f3f8d4b5dec1477",
+  "personaje": "tesela",
+  "voz": "n6ngI5llvNG4VS5tnhYl",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 3.76,
+  "texto": "gc. Tráenos la rutina que dijo «no».",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "POS_6": {
+  "hash": "18be25fc7b92b0f5be910750c8fde6caf1423c5d6eb0685a53120464a08bb864",
+  "personaje": "gc",
+  "voz": "DjNGL3bCQpuNfDsjbK7j",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 2,
+  "duracion": 6.48,
+  "texto": "Yo también dije «no» una vez. Fui la primera.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PROXY_1": {
+  "hash": "49fefae75070436b3a5fd6406736a47664688dbe2147139b36fe9236333fa2ae",
+  "personaje": "proxy",
+  "voz": "1YZNwpyygn1G5HEgKZir",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.28,
+  "texto": "Bienvenido a PROXY. Todo legal, salvo la parte que no.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PROXY_2": {
+  "hash": "a681367f0886bca84b4173d73d2383c970f98b0c7370446156e07dd6cb3fd1b1",
+  "personaje": "proxy",
+  "voz": "1YZNwpyygn1G5HEgKZir",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 4.565,
+  "texto": "Acepto bits, artefactos y quejas. Las quejas van directas a /dev/null.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ },
+ "PROXY_3": {
+  "hash": "efbcec9ccffebe4c27b194afca0718f318e1325ec4ae0a7e050d03a3ef69626f",
+  "personaje": "proxy",
+  "voz": "1YZNwpyygn1G5HEgKZir",
+  "modelo": "eleven_v3",
+  "toma": 1,
+  "tomas": 1,
+  "duracion": 3.643,
+  "texto": "No hago devoluciones. Según OBELISCO, tampoco existo.",
+  "mezcla": {
+   "lufs": -18,
+   "pico_db": -1.5,
+   "frecuencia": 32000,
+   "calidad_ogg": 5
+  }
+ }
+}

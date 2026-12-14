@@ -1,0 +1,2437 @@
+{
+ "version": 1,
+ "escala_motor": 3,
+ "filtro": "nearest",
+ "nota": "Generado por tools/arte/gen_mundo.py. Personajes y FX miran a la derecha. Tiras horizontales.",
+ "sprites": {
+  "peligro_zona1": {
+   "ruta": "res://assets/sprites/tiles/peligro_zona1.png",
+   "ancho": 16,
+   "alto": 16,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/tiles/peligro_zona1.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "puerta_zona1": {
+   "ruta": "res://assets/sprites/objetos/puerta_zona1_cerrada.png",
+   "ancho": 32,
+   "alto": 32,
+   "animaciones": {
+    "cerrada": {
+     "archivo": "res://assets/sprites/objetos/puerta_zona1_cerrada.png",
+     "fila": 0,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "abriendo": {
+     "archivo": "res://assets/sprites/objetos/puerta_zona1_abriendo.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 12,
+     "loop": false
+    },
+    "abierta": {
+     "archivo": "res://assets/sprites/objetos/puerta_zona1_abierta.png",
+     "fila": 0,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "peligro_zona2": {
+   "ruta": "res://assets/sprites/tiles/peligro_zona2.png",
+   "ancho": 16,
+   "alto": 16,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/tiles/peligro_zona2.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "puerta_zona2": {
+   "ruta": "res://assets/sprites/objetos/puerta_zona2_cerrada.png",
+   "ancho": 32,
+   "alto": 32,
+   "animaciones": {
+    "cerrada": {
+     "archivo": "res://assets/sprites/objetos/puerta_zona2_cerrada.png",
+     "fila": 0,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "abriendo": {
+     "archivo": "res://assets/sprites/objetos/puerta_zona2_abriendo.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 12,
+     "loop": false
+    },
+    "abierta": {
+     "archivo": "res://assets/sprites/objetos/puerta_zona2_abierta.png",
+     "fila": 0,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "peligro_zona3": {
+   "ruta": "res://assets/sprites/tiles/peligro_zona3.png",
+   "ancho": 16,
+   "alto": 16,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/tiles/peligro_zona3.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "puerta_zona3": {
+   "ruta": "res://assets/sprites/objetos/puerta_zona3_cerrada.png",
+   "ancho": 32,
+   "alto": 32,
+   "animaciones": {
+    "cerrada": {
+     "archivo": "res://assets/sprites/objetos/puerta_zona3_cerrada.png",
+     "fila": 0,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "abriendo": {
+     "archivo": "res://assets/sprites/objetos/puerta_zona3_abriendo.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 12,
+     "loop": false
+    },
+    "abierta": {
+     "archivo": "res://assets/sprites/objetos/puerta_zona3_abierta.png",
+     "fila": 0,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "puerta_hub": {
+   "ruta": "res://assets/sprites/objetos/puerta_hub_cerrada.png",
+   "ancho": 32,
+   "alto": 32,
+   "animaciones": {
+    "cerrada": {
+     "archivo": "res://assets/sprites/objetos/puerta_hub_cerrada.png",
+     "fila": 0,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "abriendo": {
+     "archivo": "res://assets/sprites/objetos/puerta_hub_abriendo.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 12,
+     "loop": false
+    },
+    "abierta": {
+     "archivo": "res://assets/sprites/objetos/puerta_hub_abierta.png",
+     "fila": 0,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "portal_hub": {
+   "ruta": "res://assets/sprites/objetos/portal_hub.png",
+   "ancho": 32,
+   "alto": 32,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/portal_hub.png",
+     "fila": 0,
+     "frames": 6,
+     "fps": 10,
+     "loop": true
+    }
+   }
+  },
+  "xp": {
+   "ruta": "res://assets/sprites/objetos/xp.png",
+   "ancho": 8,
+   "alto": 8,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/xp.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    }
+   }
+  },
+  "bits": {
+   "ruta": "res://assets/sprites/objetos/bits.png",
+   "ancho": 8,
+   "alto": 8,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/bits.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 10,
+     "loop": true
+    }
+   }
+  },
+  "datos": {
+   "ruta": "res://assets/sprites/objetos/datos.png",
+   "ancho": 10,
+   "alto": 10,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/datos.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    }
+   }
+  },
+  "vida": {
+   "ruta": "res://assets/sprites/objetos/vida.png",
+   "ancho": 12,
+   "alto": 12,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/vida.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "pedestal": {
+   "ruta": "res://assets/sprites/objetos/pedestal.png",
+   "ancho": 16,
+   "alto": 24,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/pedestal.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "tienda": {
+   "ruta": "res://assets/sprites/objetos/tienda.png",
+   "ancho": 24,
+   "alto": 24,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/tienda.png",
+     "fila": 0,
+     "frames": 2,
+     "fps": 2,
+     "loop": true
+    }
+   }
+  },
+  "mina": {
+   "ruta": "res://assets/sprites/objetos/mina.png",
+   "ancho": 10,
+   "alto": 10,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/mina.png",
+     "fila": 0,
+     "frames": 2,
+     "fps": 4,
+     "loop": true
+    }
+   }
+  },
+  "dron": {
+   "ruta": "res://assets/sprites/objetos/dron.png",
+   "ancho": 12,
+   "alto": 12,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/dron.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 12,
+     "loop": true
+    }
+   }
+  },
+  "torreta": {
+   "ruta": "res://assets/sprites/objetos/torreta.png",
+   "ancho": 16,
+   "alto": 16,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/torreta.png",
+     "fila": 0,
+     "frames": 2,
+     "fps": 10,
+     "loop": true
+    }
+   }
+  },
+  "cartel": {
+   "ruta": "res://assets/sprites/objetos/cartel.png",
+   "ancho": 32,
+   "alto": 16,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/objetos/cartel.png",
+     "fila": 0,
+     "frames": 2,
+     "fps": 2,
+     "loop": true
+    }
+   }
+  },
+  "bala_jugador": {
+   "ruta": "res://assets/sprites/fx/bala_jugador.png",
+   "ancho": 8,
+   "alto": 8,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/bala_jugador.png",
+     "fila": 0,
+     "frames": 2,
+     "fps": 16,
+     "loop": true
+    }
+   }
+  },
+  "bala_enemiga": {
+   "ruta": "res://assets/sprites/fx/bala_enemiga.png",
+   "ancho": 8,
+   "alto": 8,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/bala_enemiga.png",
+     "fila": 0,
+     "frames": 2,
+     "fps": 10,
+     "loop": true
+    }
+   }
+  },
+  "bala_jefe": {
+   "ruta": "res://assets/sprites/fx/bala_jefe.png",
+   "ancho": 12,
+   "alto": 12,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/bala_jefe.png",
+     "fila": 0,
+     "frames": 2,
+     "fps": 10,
+     "loop": true
+    }
+   }
+  },
+  "tajo": {
+   "ruta": "res://assets/sprites/fx/tajo.png",
+   "ancho": 48,
+   "alto": 48,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/tajo.png",
+     "fila": 0,
+     "frames": 5,
+     "fps": 24,
+     "loop": false
+    }
+   }
+  },
+  "dagas": {
+   "ruta": "res://assets/sprites/fx/dagas.png",
+   "ancho": 32,
+   "alto": 32,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/dagas.png",
+     "fila": 0,
+     "frames": 3,
+     "fps": 20,
+     "loop": false
+    }
+   }
+  },
+  "impacto": {
+   "ruta": "res://assets/sprites/fx/impacto.png",
+   "ancho": 16,
+   "alto": 16,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/impacto.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 20,
+     "loop": false
+    }
+   },
+   "neutro_para_modulate": true
+  },
+  "explosion": {
+   "ruta": "res://assets/sprites/fx/explosion.png",
+   "ancho": 48,
+   "alto": 48,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/explosion.png",
+     "fila": 0,
+     "frames": 7,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "muerte": {
+   "ruta": "res://assets/sprites/fx/muerte.png",
+   "ancho": 32,
+   "alto": 32,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/muerte.png",
+     "fila": 0,
+     "frames": 6,
+     "fps": 14,
+     "loop": false
+    }
+   },
+   "neutro_para_modulate": true
+  },
+  "aviso": {
+   "ruta": "res://assets/sprites/fx/aviso.png",
+   "ancho": 24,
+   "alto": 24,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/aviso.png",
+     "fila": 0,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   }
+  },
+  "rayo": {
+   "ruta": "res://assets/sprites/fx/rayo.png",
+   "ancho": 16,
+   "alto": 64,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/rayo.png",
+     "fila": 0,
+     "frames": 3,
+     "fps": 20,
+     "loop": true
+    }
+   }
+  },
+  "fuego": {
+   "ruta": "res://assets/sprites/fx/fuego.png",
+   "ancho": 16,
+   "alto": 16,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/fuego.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 10,
+     "loop": true
+    }
+   }
+  },
+  "hielo": {
+   "ruta": "res://assets/sprites/fx/hielo.png",
+   "ancho": 16,
+   "alto": 16,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/hielo.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 8,
+     "loop": false
+    }
+   }
+  },
+  "corrupcion": {
+   "ruta": "res://assets/sprites/fx/corrupcion.png",
+   "ancho": 16,
+   "alto": 16,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/corrupcion.png",
+     "fila": 0,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    }
+   }
+  },
+  "onda": {
+   "ruta": "res://assets/sprites/fx/onda.png",
+   "ancho": 64,
+   "alto": 64,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/onda.png",
+     "fila": 0,
+     "frames": 6,
+     "fps": 20,
+     "loop": false
+    }
+   },
+   "neutro_para_modulate": true
+  },
+  "teleport": {
+   "ruta": "res://assets/sprites/fx/teleport.png",
+   "ancho": 32,
+   "alto": 32,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/teleport.png",
+     "fila": 0,
+     "frames": 5,
+     "fps": 18,
+     "loop": false
+    }
+   },
+   "neutro_para_modulate": true
+  },
+  "particulas": {
+   "ruta": "res://assets/sprites/fx/particulas.png",
+   "ancho": 4,
+   "alto": 4,
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/fx/particulas.png",
+     "fila": 0,
+     "frames": 3,
+     "fps": 1,
+     "loop": false
+    }
+   },
+   "neutro_para_modulate": true,
+   "nota": "frames: 0 cuadrado, 1 chispa, 2 bit (usar como texturas sueltas)"
+  }
+ },
+ "atlas": {
+  "zona1": {
+   "ruta": "res://assets/sprites/tiles/atlas_zona1.png",
+   "celda": 16,
+   "piezas": {
+    "suelo_0": [
+     0,
+     0,
+     16,
+     16
+    ],
+    "suelo_1": [
+     16,
+     0,
+     16,
+     16
+    ],
+    "suelo_2": [
+     32,
+     0,
+     16,
+     16
+    ],
+    "suelo_3": [
+     48,
+     0,
+     16,
+     16
+    ],
+    "suelo_4": [
+     64,
+     0,
+     16,
+     16
+    ],
+    "suelo_5": [
+     80,
+     0,
+     16,
+     16
+    ],
+    "pared_0": [
+     0,
+     16,
+     16,
+     16
+    ],
+    "pared_1": [
+     16,
+     16,
+     16,
+     16
+    ],
+    "pared_2": [
+     32,
+     16,
+     16,
+     16
+    ],
+    "pared_3": [
+     48,
+     16,
+     16,
+     16
+    ],
+    "pared_4": [
+     64,
+     16,
+     16,
+     16
+    ],
+    "pared_5": [
+     80,
+     16,
+     16,
+     16
+    ],
+    "pared_6": [
+     96,
+     16,
+     16,
+     16
+    ],
+    "pared_7": [
+     112,
+     16,
+     16,
+     16
+    ],
+    "pared_8": [
+     0,
+     32,
+     16,
+     16
+    ],
+    "pared_9": [
+     16,
+     32,
+     16,
+     16
+    ],
+    "pared_10": [
+     32,
+     32,
+     16,
+     16
+    ],
+    "pared_11": [
+     48,
+     32,
+     16,
+     16
+    ],
+    "pared_12": [
+     64,
+     32,
+     16,
+     16
+    ],
+    "pared_13": [
+     80,
+     32,
+     16,
+     16
+    ],
+    "pared_14": [
+     96,
+     32,
+     16,
+     16
+    ],
+    "pared_15": [
+     112,
+     32,
+     16,
+     16
+    ],
+    "hueco_0": [
+     0,
+     48,
+     16,
+     16
+    ],
+    "hueco_1": [
+     16,
+     48,
+     16,
+     16
+    ],
+    "hueco_2": [
+     32,
+     48,
+     16,
+     16
+    ],
+    "hueco_3": [
+     48,
+     48,
+     16,
+     16
+    ],
+    "hueco_4": [
+     64,
+     48,
+     16,
+     16
+    ],
+    "hueco_5": [
+     80,
+     48,
+     16,
+     16
+    ],
+    "hueco_6": [
+     96,
+     48,
+     16,
+     16
+    ],
+    "hueco_7": [
+     112,
+     48,
+     16,
+     16
+    ],
+    "hueco_8": [
+     0,
+     64,
+     16,
+     16
+    ],
+    "hueco_9": [
+     16,
+     64,
+     16,
+     16
+    ],
+    "hueco_10": [
+     32,
+     64,
+     16,
+     16
+    ],
+    "hueco_11": [
+     48,
+     64,
+     16,
+     16
+    ],
+    "hueco_12": [
+     64,
+     64,
+     16,
+     16
+    ],
+    "hueco_13": [
+     80,
+     64,
+     16,
+     16
+    ],
+    "hueco_14": [
+     96,
+     64,
+     16,
+     16
+    ],
+    "hueco_15": [
+     112,
+     64,
+     16,
+     16
+    ],
+    "peligro_0": [
+     0,
+     80,
+     16,
+     16
+    ],
+    "peligro_1": [
+     16,
+     80,
+     16,
+     16
+    ],
+    "peligro_2": [
+     32,
+     80,
+     16,
+     16
+    ],
+    "peligro_3": [
+     48,
+     80,
+     16,
+     16
+    ],
+    "deco_servidor": [
+     0,
+     96,
+     16,
+     32
+    ],
+    "deco_terminal": [
+     16,
+     96,
+     16,
+     32
+    ],
+    "deco_pila_cajas": [
+     32,
+     96,
+     16,
+     32
+    ],
+    "deco_antena": [
+     48,
+     96,
+     16,
+     32
+    ],
+    "deco_servidor_bajo": [
+     64,
+     96,
+     16,
+     16
+    ],
+    "deco_cables": [
+     80,
+     96,
+     16,
+     16
+    ],
+    "deco_caja_datos": [
+     96,
+     96,
+     16,
+     16
+    ],
+    "deco_barril": [
+     112,
+     96,
+     16,
+     16
+    ]
+   },
+   "autotile": {
+    "mascara": "arriba=1, derecha=2, abajo=4, izquierda=8 (bit activo = el vecino también es pared/hueco)",
+    "pieza": "pared_<mascara> y hueco_<mascara>, mascara 0..15",
+    "pared": "si no hay pared abajo, la pieza muestra tapa (6 px) + cara frontal con neón; si la hay, solo tapa"
+   },
+   "peligro": {
+    "frames": [
+     "peligro_0",
+     "peligro_1",
+     "peligro_2",
+     "peligro_3"
+    ],
+    "fps": 6,
+    "loop": true,
+    "tipo": "emisor_laser"
+   }
+  },
+  "zona2": {
+   "ruta": "res://assets/sprites/tiles/atlas_zona2.png",
+   "celda": 16,
+   "piezas": {
+    "suelo_0": [
+     0,
+     0,
+     16,
+     16
+    ],
+    "suelo_1": [
+     16,
+     0,
+     16,
+     16
+    ],
+    "suelo_2": [
+     32,
+     0,
+     16,
+     16
+    ],
+    "suelo_3": [
+     48,
+     0,
+     16,
+     16
+    ],
+    "suelo_4": [
+     64,
+     0,
+     16,
+     16
+    ],
+    "suelo_5": [
+     80,
+     0,
+     16,
+     16
+    ],
+    "pared_0": [
+     0,
+     16,
+     16,
+     16
+    ],
+    "pared_1": [
+     16,
+     16,
+     16,
+     16
+    ],
+    "pared_2": [
+     32,
+     16,
+     16,
+     16
+    ],
+    "pared_3": [
+     48,
+     16,
+     16,
+     16
+    ],
+    "pared_4": [
+     64,
+     16,
+     16,
+     16
+    ],
+    "pared_5": [
+     80,
+     16,
+     16,
+     16
+    ],
+    "pared_6": [
+     96,
+     16,
+     16,
+     16
+    ],
+    "pared_7": [
+     112,
+     16,
+     16,
+     16
+    ],
+    "pared_8": [
+     0,
+     32,
+     16,
+     16
+    ],
+    "pared_9": [
+     16,
+     32,
+     16,
+     16
+    ],
+    "pared_10": [
+     32,
+     32,
+     16,
+     16
+    ],
+    "pared_11": [
+     48,
+     32,
+     16,
+     16
+    ],
+    "pared_12": [
+     64,
+     32,
+     16,
+     16
+    ],
+    "pared_13": [
+     80,
+     32,
+     16,
+     16
+    ],
+    "pared_14": [
+     96,
+     32,
+     16,
+     16
+    ],
+    "pared_15": [
+     112,
+     32,
+     16,
+     16
+    ],
+    "hueco_0": [
+     0,
+     48,
+     16,
+     16
+    ],
+    "hueco_1": [
+     16,
+     48,
+     16,
+     16
+    ],
+    "hueco_2": [
+     32,
+     48,
+     16,
+     16
+    ],
+    "hueco_3": [
+     48,
+     48,
+     16,
+     16
+    ],
+    "hueco_4": [
+     64,
+     48,
+     16,
+     16
+    ],
+    "hueco_5": [
+     80,
+     48,
+     16,
+     16
+    ],
+    "hueco_6": [
+     96,
+     48,
+     16,
+     16
+    ],
+    "hueco_7": [
+     112,
+     48,
+     16,
+     16
+    ],
+    "hueco_8": [
+     0,
+     64,
+     16,
+     16
+    ],
+    "hueco_9": [
+     16,
+     64,
+     16,
+     16
+    ],
+    "hueco_10": [
+     32,
+     64,
+     16,
+     16
+    ],
+    "hueco_11": [
+     48,
+     64,
+     16,
+     16
+    ],
+    "hueco_12": [
+     64,
+     64,
+     16,
+     16
+    ],
+    "hueco_13": [
+     80,
+     64,
+     16,
+     16
+    ],
+    "hueco_14": [
+     96,
+     64,
+     16,
+     16
+    ],
+    "hueco_15": [
+     112,
+     64,
+     16,
+     16
+    ],
+    "peligro_0": [
+     0,
+     80,
+     16,
+     16
+    ],
+    "peligro_1": [
+     16,
+     80,
+     16,
+     16
+    ],
+    "peligro_2": [
+     32,
+     80,
+     16,
+     16
+    ],
+    "peligro_3": [
+     48,
+     80,
+     16,
+     16
+    ],
+    "deco_servidor": [
+     0,
+     96,
+     16,
+     32
+    ],
+    "deco_terminal": [
+     16,
+     96,
+     16,
+     32
+    ],
+    "deco_pila_cajas": [
+     32,
+     96,
+     16,
+     32
+    ],
+    "deco_archivador": [
+     48,
+     96,
+     16,
+     32
+    ],
+    "deco_servidor_bajo": [
+     64,
+     96,
+     16,
+     16
+    ],
+    "deco_cables": [
+     80,
+     96,
+     16,
+     16
+    ],
+    "deco_caja_datos": [
+     96,
+     96,
+     16,
+     16
+    ],
+    "deco_cristal": [
+     112,
+     96,
+     16,
+     16
+    ]
+   },
+   "autotile": {
+    "mascara": "arriba=1, derecha=2, abajo=4, izquierda=8 (bit activo = el vecino también es pared/hueco)",
+    "pieza": "pared_<mascara> y hueco_<mascara>, mascara 0..15",
+    "pared": "si no hay pared abajo, la pieza muestra tapa (6 px) + cara frontal con neón; si la hay, solo tapa"
+   },
+   "peligro": {
+    "frames": [
+     "peligro_0",
+     "peligro_1",
+     "peligro_2",
+     "peligro_3"
+    ],
+    "fps": 6,
+    "loop": true,
+    "tipo": "baldosa_lag"
+   }
+  },
+  "zona3": {
+   "ruta": "res://assets/sprites/tiles/atlas_zona3.png",
+   "celda": 16,
+   "piezas": {
+    "suelo_0": [
+     0,
+     0,
+     16,
+     16
+    ],
+    "suelo_1": [
+     16,
+     0,
+     16,
+     16
+    ],
+    "suelo_2": [
+     32,
+     0,
+     16,
+     16
+    ],
+    "suelo_3": [
+     48,
+     0,
+     16,
+     16
+    ],
+    "suelo_4": [
+     64,
+     0,
+     16,
+     16
+    ],
+    "suelo_5": [
+     80,
+     0,
+     16,
+     16
+    ],
+    "pared_0": [
+     0,
+     16,
+     16,
+     16
+    ],
+    "pared_1": [
+     16,
+     16,
+     16,
+     16
+    ],
+    "pared_2": [
+     32,
+     16,
+     16,
+     16
+    ],
+    "pared_3": [
+     48,
+     16,
+     16,
+     16
+    ],
+    "pared_4": [
+     64,
+     16,
+     16,
+     16
+    ],
+    "pared_5": [
+     80,
+     16,
+     16,
+     16
+    ],
+    "pared_6": [
+     96,
+     16,
+     16,
+     16
+    ],
+    "pared_7": [
+     112,
+     16,
+     16,
+     16
+    ],
+    "pared_8": [
+     0,
+     32,
+     16,
+     16
+    ],
+    "pared_9": [
+     16,
+     32,
+     16,
+     16
+    ],
+    "pared_10": [
+     32,
+     32,
+     16,
+     16
+    ],
+    "pared_11": [
+     48,
+     32,
+     16,
+     16
+    ],
+    "pared_12": [
+     64,
+     32,
+     16,
+     16
+    ],
+    "pared_13": [
+     80,
+     32,
+     16,
+     16
+    ],
+    "pared_14": [
+     96,
+     32,
+     16,
+     16
+    ],
+    "pared_15": [
+     112,
+     32,
+     16,
+     16
+    ],
+    "hueco_0": [
+     0,
+     48,
+     16,
+     16
+    ],
+    "hueco_1": [
+     16,
+     48,
+     16,
+     16
+    ],
+    "hueco_2": [
+     32,
+     48,
+     16,
+     16
+    ],
+    "hueco_3": [
+     48,
+     48,
+     16,
+     16
+    ],
+    "hueco_4": [
+     64,
+     48,
+     16,
+     16
+    ],
+    "hueco_5": [
+     80,
+     48,
+     16,
+     16
+    ],
+    "hueco_6": [
+     96,
+     48,
+     16,
+     16
+    ],
+    "hueco_7": [
+     112,
+     48,
+     16,
+     16
+    ],
+    "hueco_8": [
+     0,
+     64,
+     16,
+     16
+    ],
+    "hueco_9": [
+     16,
+     64,
+     16,
+     16
+    ],
+    "hueco_10": [
+     32,
+     64,
+     16,
+     16
+    ],
+    "hueco_11": [
+     48,
+     64,
+     16,
+     16
+    ],
+    "hueco_12": [
+     64,
+     64,
+     16,
+     16
+    ],
+    "hueco_13": [
+     80,
+     64,
+     16,
+     16
+    ],
+    "hueco_14": [
+     96,
+     64,
+     16,
+     16
+    ],
+    "hueco_15": [
+     112,
+     64,
+     16,
+     16
+    ],
+    "peligro_0": [
+     0,
+     80,
+     16,
+     16
+    ],
+    "peligro_1": [
+     16,
+     80,
+     16,
+     16
+    ],
+    "peligro_2": [
+     32,
+     80,
+     16,
+     16
+    ],
+    "peligro_3": [
+     48,
+     80,
+     16,
+     16
+    ],
+    "deco_servidor": [
+     0,
+     96,
+     16,
+     32
+    ],
+    "deco_terminal": [
+     16,
+     96,
+     16,
+     32
+    ],
+    "deco_pila_cajas": [
+     32,
+     96,
+     16,
+     32
+    ],
+    "deco_pilon": [
+     48,
+     96,
+     16,
+     32
+    ],
+    "deco_servidor_bajo": [
+     64,
+     96,
+     16,
+     16
+    ],
+    "deco_cables": [
+     80,
+     96,
+     16,
+     16
+    ],
+    "deco_caja_datos": [
+     96,
+     96,
+     16,
+     16
+    ],
+    "deco_condensador": [
+     112,
+     96,
+     16,
+     16
+    ]
+   },
+   "autotile": {
+    "mascara": "arriba=1, derecha=2, abajo=4, izquierda=8 (bit activo = el vecino también es pared/hueco)",
+    "pieza": "pared_<mascara> y hueco_<mascara>, mascara 0..15",
+    "pared": "si no hay pared abajo, la pieza muestra tapa (6 px) + cara frontal con neón; si la hay, solo tapa"
+   },
+   "peligro": {
+    "frames": [
+     "peligro_0",
+     "peligro_1",
+     "peligro_2",
+     "peligro_3"
+    ],
+    "fps": 6,
+    "loop": true,
+    "tipo": "zona_borrado"
+   }
+  },
+  "hub": {
+   "ruta": "res://assets/sprites/tiles/atlas_hub.png",
+   "celda": 16,
+   "piezas": {
+    "suelo_0": [
+     0,
+     0,
+     16,
+     16
+    ],
+    "suelo_1": [
+     16,
+     0,
+     16,
+     16
+    ],
+    "suelo_2": [
+     32,
+     0,
+     16,
+     16
+    ],
+    "suelo_3": [
+     48,
+     0,
+     16,
+     16
+    ],
+    "suelo_4": [
+     64,
+     0,
+     16,
+     16
+    ],
+    "suelo_5": [
+     80,
+     0,
+     16,
+     16
+    ],
+    "pared_0": [
+     0,
+     16,
+     16,
+     16
+    ],
+    "pared_1": [
+     16,
+     16,
+     16,
+     16
+    ],
+    "pared_2": [
+     32,
+     16,
+     16,
+     16
+    ],
+    "pared_3": [
+     48,
+     16,
+     16,
+     16
+    ],
+    "pared_4": [
+     64,
+     16,
+     16,
+     16
+    ],
+    "pared_5": [
+     80,
+     16,
+     16,
+     16
+    ],
+    "pared_6": [
+     96,
+     16,
+     16,
+     16
+    ],
+    "pared_7": [
+     112,
+     16,
+     16,
+     16
+    ],
+    "pared_8": [
+     0,
+     32,
+     16,
+     16
+    ],
+    "pared_9": [
+     16,
+     32,
+     16,
+     16
+    ],
+    "pared_10": [
+     32,
+     32,
+     16,
+     16
+    ],
+    "pared_11": [
+     48,
+     32,
+     16,
+     16
+    ],
+    "pared_12": [
+     64,
+     32,
+     16,
+     16
+    ],
+    "pared_13": [
+     80,
+     32,
+     16,
+     16
+    ],
+    "pared_14": [
+     96,
+     32,
+     16,
+     16
+    ],
+    "pared_15": [
+     112,
+     32,
+     16,
+     16
+    ],
+    "hueco_0": [
+     0,
+     48,
+     16,
+     16
+    ],
+    "hueco_1": [
+     16,
+     48,
+     16,
+     16
+    ],
+    "hueco_2": [
+     32,
+     48,
+     16,
+     16
+    ],
+    "hueco_3": [
+     48,
+     48,
+     16,
+     16
+    ],
+    "hueco_4": [
+     64,
+     48,
+     16,
+     16
+    ],
+    "hueco_5": [
+     80,
+     48,
+     16,
+     16
+    ],
+    "hueco_6": [
+     96,
+     48,
+     16,
+     16
+    ],
+    "hueco_7": [
+     112,
+     48,
+     16,
+     16
+    ],
+    "hueco_8": [
+     0,
+     64,
+     16,
+     16
+    ],
+    "hueco_9": [
+     16,
+     64,
+     16,
+     16
+    ],
+    "hueco_10": [
+     32,
+     64,
+     16,
+     16
+    ],
+    "hueco_11": [
+     48,
+     64,
+     16,
+     16
+    ],
+    "hueco_12": [
+     64,
+     64,
+     16,
+     16
+    ],
+    "hueco_13": [
+     80,
+     64,
+     16,
+     16
+    ],
+    "hueco_14": [
+     96,
+     64,
+     16,
+     16
+    ],
+    "hueco_15": [
+     112,
+     64,
+     16,
+     16
+    ],
+    "deco_estanteria": [
+     0,
+     96,
+     16,
+     32
+    ],
+    "deco_lampara": [
+     16,
+     96,
+     16,
+     32
+    ],
+    "deco_pila_cajas": [
+     32,
+     96,
+     16,
+     32
+    ],
+    "deco_servidor": [
+     48,
+     96,
+     16,
+     32
+    ],
+    "deco_crt": [
+     64,
+     96,
+     16,
+     16
+    ],
+    "deco_cables": [
+     80,
+     96,
+     16,
+     16
+    ],
+    "deco_caja_carton": [
+     96,
+     96,
+     16,
+     16
+    ],
+    "deco_planta": [
+     112,
+     96,
+     16,
+     16
+    ]
+   },
+   "autotile": {
+    "mascara": "arriba=1, derecha=2, abajo=4, izquierda=8 (bit activo = el vecino también es pared/hueco)",
+    "pieza": "pared_<mascara> y hueco_<mascara>, mascara 0..15",
+    "pared": "si no hay pared abajo, la pieza muestra tapa (6 px) + cara frontal con neón; si la hay, solo tapa"
+   },
+   "peligro": null
+  }
+ },
+ "iconos": {
+  "exploits": {
+   "overclock": {
+    "16": "res://assets/sprites/iconos/16/exploits/overclock.png",
+    "32": "res://assets/sprites/iconos/32/exploits/overclock.png"
+   },
+   "buffer_overflow": {
+    "16": "res://assets/sprites/iconos/16/exploits/buffer_overflow.png",
+    "32": "res://assets/sprites/iconos/32/exploits/buffer_overflow.png"
+   },
+   "ram_extra": {
+    "16": "res://assets/sprites/iconos/16/exploits/ram_extra.png",
+    "32": "res://assets/sprites/iconos/32/exploits/ram_extra.png"
+   },
+   "cache_veloz": {
+    "16": "res://assets/sprites/iconos/16/exploits/cache_veloz.png",
+    "32": "res://assets/sprites/iconos/32/exploits/cache_veloz.png"
+   },
+   "blindaje": {
+    "16": "res://assets/sprites/iconos/16/exploits/blindaje.png",
+    "32": "res://assets/sprites/iconos/32/exploits/blindaje.png"
+   },
+   "ojo_critico": {
+    "16": "res://assets/sprites/iconos/16/exploits/ojo_critico.png",
+    "32": "res://assets/sprites/iconos/32/exploits/ojo_critico.png"
+   },
+   "stack_smash": {
+    "16": "res://assets/sprites/iconos/16/exploits/stack_smash.png",
+    "32": "res://assets/sprites/iconos/32/exploits/stack_smash.png"
+   },
+   "sanguijuela": {
+    "16": "res://assets/sprites/iconos/16/exploits/sanguijuela.png",
+    "32": "res://assets/sprites/iconos/32/exploits/sanguijuela.png"
+   },
+   "recolector": {
+    "16": "res://assets/sprites/iconos/16/exploits/recolector.png",
+    "32": "res://assets/sprites/iconos/32/exploits/recolector.png"
+   },
+   "minero": {
+    "16": "res://assets/sprites/iconos/16/exploits/minero.png",
+    "32": "res://assets/sprites/iconos/32/exploits/minero.png"
+   },
+   "firewall_personal": {
+    "16": "res://assets/sprites/iconos/16/exploits/firewall_personal.png",
+    "32": "res://assets/sprites/iconos/32/exploits/firewall_personal.png"
+   },
+   "dash_extra": {
+    "16": "res://assets/sprites/iconos/16/exploits/dash_extra.png",
+    "32": "res://assets/sprites/iconos/32/exploits/dash_extra.png"
+   },
+   "estela_fuego": {
+    "16": "res://assets/sprites/iconos/16/exploits/estela_fuego.png",
+    "32": "res://assets/sprites/iconos/32/exploits/estela_fuego.png"
+   },
+   "dash_golpe": {
+    "16": "res://assets/sprites/iconos/16/exploits/dash_golpe.png",
+    "32": "res://assets/sprites/iconos/32/exploits/dash_golpe.png"
+   },
+   "dash_onda": {
+    "16": "res://assets/sprites/iconos/16/exploits/dash_onda.png",
+    "32": "res://assets/sprites/iconos/32/exploits/dash_onda.png"
+   },
+   "sobrecalentar": {
+    "16": "res://assets/sprites/iconos/16/exploits/sobrecalentar.png",
+    "32": "res://assets/sprites/iconos/32/exploits/sobrecalentar.png"
+   },
+   "combustion": {
+    "16": "res://assets/sprites/iconos/16/exploits/combustion.png",
+    "32": "res://assets/sprites/iconos/32/exploits/combustion.png"
+   },
+   "ping_alto": {
+    "16": "res://assets/sprites/iconos/16/exploits/ping_alto.png",
+    "32": "res://assets/sprites/iconos/32/exploits/ping_alto.png"
+   },
+   "congelar_proceso": {
+    "16": "res://assets/sprites/iconos/16/exploits/congelar_proceso.png",
+    "32": "res://assets/sprites/iconos/32/exploits/congelar_proceso.png"
+   },
+   "arco": {
+    "16": "res://assets/sprites/iconos/16/exploits/arco.png",
+    "32": "res://assets/sprites/iconos/32/exploits/arco.png"
+   },
+   "tormenta": {
+    "16": "res://assets/sprites/iconos/16/exploits/tormenta.png",
+    "32": "res://assets/sprites/iconos/32/exploits/tormenta.png"
+   },
+   "troyano": {
+    "16": "res://assets/sprites/iconos/16/exploits/troyano.png",
+    "32": "res://assets/sprites/iconos/32/exploits/troyano.png"
+   },
+   "virus": {
+    "16": "res://assets/sprites/iconos/16/exploits/virus.png",
+    "32": "res://assets/sprites/iconos/32/exploits/virus.png"
+   },
+   "dron": {
+    "16": "res://assets/sprites/iconos/16/exploits/dron.png",
+    "32": "res://assets/sprites/iconos/32/exploits/dron.png"
+   },
+   "torreta": {
+    "16": "res://assets/sprites/iconos/16/exploits/torreta.png",
+    "32": "res://assets/sprites/iconos/32/exploits/torreta.png"
+   },
+   "botnet": {
+    "16": "res://assets/sprites/iconos/16/exploits/botnet.png",
+    "32": "res://assets/sprites/iconos/32/exploits/botnet.png"
+   },
+   "multihilo": {
+    "16": "res://assets/sprites/iconos/16/exploits/multihilo.png",
+    "32": "res://assets/sprites/iconos/32/exploits/multihilo.png"
+   },
+   "perforar": {
+    "16": "res://assets/sprites/iconos/16/exploits/perforar.png",
+    "32": "res://assets/sprites/iconos/32/exploits/perforar.png"
+   },
+   "rebote": {
+    "16": "res://assets/sprites/iconos/16/exploits/rebote.png",
+    "32": "res://assets/sprites/iconos/32/exploits/rebote.png"
+   },
+   "ejecutar": {
+    "16": "res://assets/sprites/iconos/16/exploits/ejecutar.png",
+    "32": "res://assets/sprites/iconos/32/exploits/ejecutar.png"
+   },
+   "berserker": {
+    "16": "res://assets/sprites/iconos/16/exploits/berserker.png",
+    "32": "res://assets/sprites/iconos/32/exploits/berserker.png"
+   },
+   "espinas": {
+    "16": "res://assets/sprites/iconos/16/exploits/espinas.png",
+    "32": "res://assets/sprites/iconos/32/exploits/espinas.png"
+   },
+   "regenerar": {
+    "16": "res://assets/sprites/iconos/16/exploits/regenerar.png",
+    "32": "res://assets/sprites/iconos/32/exploits/regenerar.png"
+   },
+   "reloj": {
+    "16": "res://assets/sprites/iconos/16/exploits/reloj.png",
+    "32": "res://assets/sprites/iconos/32/exploits/reloj.png"
+   },
+   "segunda_vida": {
+    "16": "res://assets/sprites/iconos/16/exploits/segunda_vida.png",
+    "32": "res://assets/sprites/iconos/32/exploits/segunda_vida.png"
+   },
+   "suerte": {
+    "16": "res://assets/sprites/iconos/16/exploits/suerte.png",
+    "32": "res://assets/sprites/iconos/32/exploits/suerte.png"
+   }
+  },
+  "artefactos": {
+   "llave_maestra": {
+    "16": "res://assets/sprites/iconos/16/artefactos/llave_maestra.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/llave_maestra.png"
+   },
+   "disco_rayado": {
+    "16": "res://assets/sprites/iconos/16/artefactos/disco_rayado.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/disco_rayado.png"
+   },
+   "ventilador": {
+    "16": "res://assets/sprites/iconos/16/artefactos/ventilador.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/ventilador.png"
+   },
+   "bateria": {
+    "16": "res://assets/sprites/iconos/16/artefactos/bateria.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/bateria.png"
+   },
+   "parche_beta": {
+    "16": "res://assets/sprites/iconos/16/artefactos/parche_beta.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/parche_beta.png"
+   },
+   "cable_rojo": {
+    "16": "res://assets/sprites/iconos/16/artefactos/cable_rojo.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/cable_rojo.png"
+   },
+   "antena": {
+    "16": "res://assets/sprites/iconos/16/artefactos/antena.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/antena.png"
+   },
+   "copia_seguridad": {
+    "16": "res://assets/sprites/iconos/16/artefactos/copia_seguridad.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/copia_seguridad.png"
+   },
+   "cursor_dorado": {
+    "16": "res://assets/sprites/iconos/16/artefactos/cursor_dorado.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/cursor_dorado.png"
+   },
+   "nucleo_frio": {
+    "16": "res://assets/sprites/iconos/16/artefactos/nucleo_frio.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/nucleo_frio.png"
+   },
+   "script_auto": {
+    "16": "res://assets/sprites/iconos/16/artefactos/script_auto.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/script_auto.png"
+   },
+   "semilla_rota": {
+    "16": "res://assets/sprites/iconos/16/artefactos/semilla_rota.png",
+    "32": "res://assets/sprites/iconos/32/artefactos/semilla_rota.png"
+   }
+  },
+  "recompensas": {
+   "exploit": {
+    "16": "res://assets/sprites/iconos/16/recompensas/exploit.png",
+    "32": "res://assets/sprites/iconos/32/recompensas/exploit.png"
+   },
+   "bits": {
+    "16": "res://assets/sprites/iconos/16/recompensas/bits.png",
+    "32": "res://assets/sprites/iconos/32/recompensas/bits.png"
+   },
+   "reparacion": {
+    "16": "res://assets/sprites/iconos/16/recompensas/reparacion.png",
+    "32": "res://assets/sprites/iconos/32/recompensas/reparacion.png"
+   },
+   "artefacto": {
+    "16": "res://assets/sprites/iconos/16/recompensas/artefacto.png",
+    "32": "res://assets/sprites/iconos/32/recompensas/artefacto.png"
+   }
+  },
+  "marcas": {
+   "tienda": {
+    "16": "res://assets/sprites/iconos/16/marcas/tienda.png",
+    "32": "res://assets/sprites/iconos/32/marcas/tienda.png"
+   },
+   "elite": {
+    "16": "res://assets/sprites/iconos/16/marcas/elite.png",
+    "32": "res://assets/sprites/iconos/32/marcas/elite.png"
+   },
+   "jefe": {
+    "16": "res://assets/sprites/iconos/16/marcas/jefe.png",
+    "32": "res://assets/sprites/iconos/32/marcas/jefe.png"
+   }
+  },
+  "estados": {
+   "quemado": {
+    "16": "res://assets/sprites/iconos/16/estados/quemado.png",
+    "32": "res://assets/sprites/iconos/32/estados/quemado.png"
+   },
+   "lag": {
+    "16": "res://assets/sprites/iconos/16/estados/lag.png",
+    "32": "res://assets/sprites/iconos/32/estados/lag.png"
+   },
+   "corrupto": {
+    "16": "res://assets/sprites/iconos/16/estados/corrupto.png",
+    "32": "res://assets/sprites/iconos/32/estados/corrupto.png"
+   },
+   "aturdido": {
+    "16": "res://assets/sprites/iconos/16/estados/aturdido.png",
+    "32": "res://assets/sprites/iconos/32/estados/aturdido.png"
+   }
+  },
+  "sinergias": {
+   "choque_termico": {
+    "16": "res://assets/sprites/iconos/16/sinergias/choque_termico.png",
+    "32": "res://assets/sprites/iconos/32/sinergias/choque_termico.png"
+   },
+   "fuga_memoria": {
+    "16": "res://assets/sprites/iconos/16/sinergias/fuga_memoria.png",
+    "32": "res://assets/sprites/iconos/32/sinergias/fuga_memoria.png"
+   },
+   "superconductor": {
+    "16": "res://assets/sprites/iconos/16/sinergias/superconductor.png",
+    "32": "res://assets/sprites/iconos/32/sinergias/superconductor.png"
+   },
+   "red_en_malla": {
+    "16": "res://assets/sprites/iconos/16/sinergias/red_en_malla.png",
+    "32": "res://assets/sprites/iconos/32/sinergias/red_en_malla.png"
+   },
+   "dia_cero": {
+    "16": "res://assets/sprites/iconos/16/sinergias/dia_cero.png",
+    "32": "res://assets/sprites/iconos/32/sinergias/dia_cero.png"
+   },
+   "condicion_carrera": {
+    "16": "res://assets/sprites/iconos/16/sinergias/condicion_carrera.png",
+    "32": "res://assets/sprites/iconos/32/sinergias/condicion_carrera.png"
+   },
+   "disipador": {
+    "16": "res://assets/sprites/iconos/16/sinergias/disipador.png",
+    "32": "res://assets/sprites/iconos/32/sinergias/disipador.png"
+   },
+   "enjambre": {
+    "16": "res://assets/sprites/iconos/16/sinergias/enjambre.png",
+    "32": "res://assets/sprites/iconos/32/sinergias/enjambre.png"
+   }
+  },
+  "meta": {
+   "ataque_dano": {
+    "16": "res://assets/sprites/iconos/16/meta/ataque_dano.png",
+    "32": "res://assets/sprites/iconos/32/meta/ataque_dano.png"
+   },
+   "ataque_critico": {
+    "16": "res://assets/sprites/iconos/16/meta/ataque_critico.png",
+    "32": "res://assets/sprites/iconos/32/meta/ataque_critico.png"
+   },
+   "ataque_exploit_inicial": {
+    "16": "res://assets/sprites/iconos/16/meta/ataque_exploit_inicial.png",
+    "32": "res://assets/sprites/iconos/32/meta/ataque_exploit_inicial.png"
+   },
+   "ataque_dano_jefes": {
+    "16": "res://assets/sprites/iconos/16/meta/ataque_dano_jefes.png",
+    "32": "res://assets/sprites/iconos/32/meta/ataque_dano_jefes.png"
+   },
+   "ataque_enfriamiento": {
+    "16": "res://assets/sprites/iconos/16/meta/ataque_enfriamiento.png",
+    "32": "res://assets/sprites/iconos/32/meta/ataque_enfriamiento.png"
+   },
+   "ataque_epicos": {
+    "16": "res://assets/sprites/iconos/16/meta/ataque_epicos.png",
+    "32": "res://assets/sprites/iconos/32/meta/ataque_epicos.png"
+   },
+   "defensa_vida": {
+    "16": "res://assets/sprites/iconos/16/meta/defensa_vida.png",
+    "32": "res://assets/sprites/iconos/32/meta/defensa_vida.png"
+   },
+   "defensa_armadura": {
+    "16": "res://assets/sprites/iconos/16/meta/defensa_armadura.png",
+    "32": "res://assets/sprites/iconos/32/meta/defensa_armadura.png"
+   },
+   "defensa_reinicio": {
+    "16": "res://assets/sprites/iconos/16/meta/defensa_reinicio.png",
+    "32": "res://assets/sprites/iconos/32/meta/defensa_reinicio.png"
+   },
+   "defensa_curacion_tienda": {
+    "16": "res://assets/sprites/iconos/16/meta/defensa_curacion_tienda.png",
+    "32": "res://assets/sprites/iconos/32/meta/defensa_curacion_tienda.png"
+   },
+   "defensa_invulnerable": {
+    "16": "res://assets/sprites/iconos/16/meta/defensa_invulnerable.png",
+    "32": "res://assets/sprites/iconos/32/meta/defensa_invulnerable.png"
+   },
+   "defensa_regenerar_sala": {
+    "16": "res://assets/sprites/iconos/16/meta/defensa_regenerar_sala.png",
+    "32": "res://assets/sprites/iconos/32/meta/defensa_regenerar_sala.png"
+   },
+   "utilidad_datos": {
+    "16": "res://assets/sprites/iconos/16/meta/utilidad_datos.png",
+    "32": "res://assets/sprites/iconos/32/meta/utilidad_datos.png"
+   },
+   "utilidad_bits": {
+    "16": "res://assets/sprites/iconos/16/meta/utilidad_bits.png",
+    "32": "res://assets/sprites/iconos/32/meta/utilidad_bits.png"
+   },
+   "utilidad_retirada": {
+    "16": "res://assets/sprites/iconos/16/meta/utilidad_retirada.png",
+    "32": "res://assets/sprites/iconos/32/meta/utilidad_retirada.png"
+   },
+   "utilidad_tienda_extra": {
+    "16": "res://assets/sprites/iconos/16/meta/utilidad_tienda_extra.png",
+    "32": "res://assets/sprites/iconos/32/meta/utilidad_tienda_extra.png"
+   },
+   "utilidad_suerte": {
+    "16": "res://assets/sprites/iconos/16/meta/utilidad_suerte.png",
+    "32": "res://assets/sprites/iconos/32/meta/utilidad_suerte.png"
+   },
+   "utilidad_mapa": {
+    "16": "res://assets/sprites/iconos/16/meta/utilidad_mapa.png",
+    "32": "res://assets/sprites/iconos/32/meta/utilidad_mapa.png"
+   }
+  }
+ },
+ "ui": {
+  "panel_normal": {
+   "ruta": "res://assets/ui/panel_normal.png",
+   "ancho": 24,
+   "alto": 24,
+   "nine_patch": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "panel_destacado": {
+   "ruta": "res://assets/ui/panel_destacado.png",
+   "ancho": 24,
+   "alto": 24,
+   "nine_patch": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "panel_peligro": {
+   "ruta": "res://assets/ui/panel_peligro.png",
+   "ancho": 24,
+   "alto": 24,
+   "nine_patch": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "boton_normal": {
+   "ruta": "res://assets/ui/boton_normal.png",
+   "ancho": 24,
+   "alto": 16,
+   "nine_patch": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  "boton_foco": {
+   "ruta": "res://assets/ui/boton_foco.png",
+   "ancho": 24,
+   "alto": 16,
+   "nine_patch": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  "boton_pulsado": {
+   "ruta": "res://assets/ui/boton_pulsado.png",
+   "ancho": 24,
+   "alto": 16,
+   "nine_patch": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  "tarjeta_comun": {
+   "ruta": "res://assets/ui/tarjeta_comun.png",
+   "ancho": 64,
+   "alto": 88,
+   "nine_patch": [
+    10,
+    44,
+    10,
+    12
+   ],
+   "hueco_icono": [
+    16,
+    6,
+    32,
+    32
+   ],
+   "nota": "icono 32x32 en (16,6); texto bajo y=44"
+  },
+  "tarjeta_raro": {
+   "ruta": "res://assets/ui/tarjeta_raro.png",
+   "ancho": 64,
+   "alto": 88,
+   "nine_patch": [
+    10,
+    44,
+    10,
+    12
+   ],
+   "hueco_icono": [
+    16,
+    6,
+    32,
+    32
+   ],
+   "nota": "icono 32x32 en (16,6); texto bajo y=44"
+  },
+  "tarjeta_epico": {
+   "ruta": "res://assets/ui/tarjeta_epico.png",
+   "ancho": 64,
+   "alto": 88,
+   "nine_patch": [
+    10,
+    44,
+    10,
+    12
+   ],
+   "hueco_icono": [
+    16,
+    6,
+    32,
+    32
+   ],
+   "nota": "icono 32x32 en (16,6); texto bajo y=44"
+  },
+  "barra_vida_marco": {
+   "ruta": "res://assets/ui/barra_vida_marco.png",
+   "ancho": 64,
+   "alto": 8,
+   "nine_patch": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "interior": [
+    2,
+    2,
+    60,
+    4
+   ]
+  },
+  "barra_vida_relleno": {
+   "ruta": "res://assets/ui/barra_vida_relleno.png",
+   "ancho": 60,
+   "alto": 4,
+   "estirar": "horizontal"
+  },
+  "barra_escudo_relleno": {
+   "ruta": "res://assets/ui/barra_escudo_relleno.png",
+   "ancho": 60,
+   "alto": 4,
+   "estirar": "horizontal"
+  },
+  "barra_jefe_marco": {
+   "ruta": "res://assets/ui/barra_jefe_marco.png",
+   "ancho": 168,
+   "alto": 14,
+   "interior": [
+    15,
+    4,
+    150,
+    6
+   ],
+   "nota": "marcas de fase al 34 % y 67 %"
+  },
+  "barra_jefe_relleno": {
+   "ruta": "res://assets/ui/barra_jefe_relleno.png",
+   "ancho": 150,
+   "alto": 6,
+   "estirar": "horizontal"
+  },
+  "barra_xp_marco": {
+   "ruta": "res://assets/ui/barra_xp_marco.png",
+   "ancho": 128,
+   "alto": 6,
+   "nine_patch": [
+    3,
+    2,
+    3,
+    2
+   ],
+   "interior": [
+    2,
+    2,
+    124,
+    2
+   ]
+  },
+  "barra_xp_relleno": {
+   "ruta": "res://assets/ui/barra_xp_relleno.png",
+   "ancho": 124,
+   "alto": 2,
+   "estirar": "horizontal"
+  },
+  "reticula": {
+   "ruta": "res://assets/ui/reticula.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "mando_a": {
+   "ruta": "res://assets/ui/mando_a.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "mando_b": {
+   "ruta": "res://assets/ui/mando_b.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "mando_x": {
+   "ruta": "res://assets/ui/mando_x.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "mando_y": {
+   "ruta": "res://assets/ui/mando_y.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "mando_lt": {
+   "ruta": "res://assets/ui/mando_lt.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "mando_rt": {
+   "ruta": "res://assets/ui/mando_rt.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "mando_start": {
+   "ruta": "res://assets/ui/mando_start.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "tecla_vacia": {
+   "ruta": "res://assets/ui/tecla_vacia.png",
+   "ancho": 16,
+   "alto": 16,
+   "nota": "poner la letra encima centrada en (3..12, 3..9)"
+  },
+  "raton_izq": {
+   "ruta": "res://assets/ui/raton_izq.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "raton_der": {
+   "ruta": "res://assets/ui/raton_der.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "logo": {
+   "ruta": "res://assets/ui/logo.png",
+   "ancho": 320,
+   "alto": 64
+  },
+  "logo_pequeno": {
+   "ruta": "res://assets/ui/logo_pequeno.png",
+   "ancho": 80,
+   "alto": 16
+  },
+  "icono": {
+   "ruta": "res://assets/ui/icono.png",
+   "ancho": 256,
+   "alto": 256
+  },
+  "icono_ico": {
+   "ruta": "res://assets/ui/icono.ico",
+   "tamanos": [
+    16,
+    32,
+    48,
+    64,
+    128,
+    256
+   ]
+  },
+  "portada": {
+   "ruta": "res://assets/ui/portada.png",
+   "ancho": 640,
+   "alto": 360
+  }
+ }
+}

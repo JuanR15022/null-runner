@@ -1,0 +1,2493 @@
+{
+ "version": 1,
+ "generador": "tools/arte/gen_expansion.py",
+ "escala_motor": 3,
+ "filtro": "nearest",
+ "notas": "Arte de la expansión (GDD §14). Tiras horizontales RGBA, fotogramas del mismo tamaño, fondo transparente; personajes y FX miran a la DERECHA (flip_h). \"fotogramas\" y \"frames\" son lo mismo (compatibilidad con los dos manifiestos base). \"pivote\" = centro inferior de lo opaco en el primer fotograma. \"origen\" (FX) = punto que va en la mano/arma/centro del efecto.",
+ "sprites": {
+  "null_rompehielos_martillo": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/expansion/personajes/null_rompehielos_martillo/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    13,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_martillo/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_martillo/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_martillo/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_martillo/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_martillo/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_martillo/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rompehielos"
+  },
+  "null_rompehielos_guanteletes": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/expansion/personajes/null_rompehielos_guanteletes/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    12,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_guanteletes/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_guanteletes/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_guanteletes/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_guanteletes/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_guanteletes/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rompehielos_guanteletes/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rompehielos"
+  },
+  "null_script_kiddie_escopeta": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/expansion/personajes/null_script_kiddie_escopeta/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    14,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_escopeta/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_escopeta/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_escopeta/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_escopeta/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_escopeta/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_escopeta/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "script_kiddie"
+  },
+  "null_script_kiddie_laser": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/expansion/personajes/null_script_kiddie_laser/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    13,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_laser/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_laser/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_laser/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_laser/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_laser/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_script_kiddie_laser/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "script_kiddie"
+  },
+  "null_rootkit_cuchillas": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/expansion/personajes/null_rootkit_cuchillas/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    12,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_cuchillas/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_cuchillas/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_cuchillas/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_cuchillas/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_cuchillas/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_cuchillas/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rootkit"
+  },
+  "null_rootkit_latigo": {
+   "tipo": "jugador",
+   "ruta": "res://assets/sprites/expansion/personajes/null_rootkit_latigo/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    12,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_latigo/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "correr": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_latigo/correr.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 12,
+     "loop": true
+    },
+    "atacar": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_latigo/atacar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "dash": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_latigo/dash.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 16,
+     "loop": false
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_latigo/danado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 10,
+     "loop": false
+    },
+    "muerte": {
+     "archivo": "res://assets/sprites/expansion/personajes/null_rootkit_latigo/muerte.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 10,
+     "loop": false
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "clase": "rootkit"
+  },
+  "onda_martillo": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 48,
+   "alto": 32,
+   "pivote": [
+    24,
+    18
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/onda_martillo.png",
+     "fila": 0,
+     "fotogramas": 6,
+     "frames": 6,
+     "fps": 16,
+     "loop": false
+    }
+   },
+   "origen": [
+    24,
+    16
+   ],
+   "nota": "centro en el punto de impacto"
+  },
+  "golpe_guantelete": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    10
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/golpe_guantelete.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 18,
+     "loop": false
+    }
+   },
+   "origen": [
+    8,
+    8
+   ]
+  },
+  "golpe_guantelete_fuerte": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    12,
+    14
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/golpe_guantelete_fuerte.png",
+     "fila": 0,
+     "fotogramas": 5,
+     "frames": 5,
+     "fps": 16,
+     "loop": false
+    }
+   },
+   "origen": [
+    12,
+    12
+   ],
+   "nota": "4.º golpe ×2"
+  },
+  "perdigon": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 8,
+   "alto": 8,
+   "pivote": [
+    4,
+    6
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/perdigon.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 12,
+     "loop": true
+    }
+   },
+   "origen": [
+    5,
+    4
+   ],
+   "nota": "proyectil; rotar hacia la dirección"
+  },
+  "fogonazo_escopeta": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 24,
+   "alto": 16,
+   "pivote": [
+    4,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/fogonazo_escopeta.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 18,
+     "loop": false
+    }
+   },
+   "origen": [
+    0,
+    8
+   ],
+   "nota": "en la boca del cañón"
+  },
+  "laser_segmento": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 16,
+   "alto": 8,
+   "pivote": [
+    8,
+    5
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/laser_segmento.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": true
+    }
+   },
+   "origen": [
+    0,
+    4
+   ],
+   "nota": "repetir en X (region/tile)"
+  },
+  "laser_segmento_max": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 16,
+   "alto": 8,
+   "pivote": [
+    8,
+    7
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/laser_segmento_max.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 18,
+     "loop": true
+    }
+   },
+   "origen": [
+    0,
+    4
+   ],
+   "nota": "rayo al máximo de daño"
+  },
+  "laser_punta": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 16,
+   "alto": 8,
+   "pivote": [
+    8,
+    6
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/laser_punta.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": true
+    }
+   },
+   "origen": [
+    0,
+    4
+   ],
+   "nota": "final del rayo / impacto"
+  },
+  "laser_punta_max": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 16,
+   "alto": 8,
+   "pivote": [
+    8,
+    6
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/laser_punta_max.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 18,
+     "loop": true
+    }
+   },
+   "origen": [
+    0,
+    4
+   ]
+  },
+  "laser_origen": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 8,
+   "alto": 8,
+   "pivote": [
+    4,
+    5
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/laser_origen.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": true
+    }
+   },
+   "origen": [
+    4,
+    4
+   ],
+   "nota": "boca del emisor"
+  },
+  "cuchilla": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 12,
+   "alto": 12,
+   "pivote": [
+    6,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/cuchilla.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 16,
+     "loop": true
+    }
+   },
+   "origen": [
+    6,
+    6
+   ],
+   "nota": "proyectil que vuelve"
+  },
+  "latigo": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 64,
+   "alto": 32,
+   "pivote": [
+    16,
+    17
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/latigo.png",
+     "fila": 0,
+     "fotogramas": 5,
+     "frames": 5,
+     "fps": 18,
+     "loop": false
+    }
+   },
+   "origen": [
+    4,
+    16
+   ],
+   "nota": "origen = mano"
+  },
+  "grito": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 48,
+   "alto": 48,
+   "pivote": [
+    24,
+    34
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/grito.png",
+     "fila": 0,
+     "fotogramas": 5,
+     "frames": 5,
+     "fps": 14,
+     "loop": false
+    }
+   },
+   "origen": [
+    24,
+    24
+   ]
+  },
+  "marca_ssh": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    14
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/marca_ssh.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    }
+   },
+   "origen": [
+    8,
+    12
+   ],
+   "nota": "en el cursor/destino"
+  },
+  "bomba_logica": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 12,
+   "alto": 12,
+   "pivote": [
+    6,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/bomba_logica.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 4,
+     "loop": true
+    }
+   },
+   "origen": [
+    6,
+    11
+   ],
+   "nota": "explota con fx/explosion.png"
+  },
+  "senuelo": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    12,
+    23
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/senuelo.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 8,
+     "loop": true
+    }
+   },
+   "origen": [
+    12,
+    23
+   ],
+   "nota": "explota con fx/explosion.png"
+  },
+  "mina_cadena": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 12,
+   "alto": 12,
+   "pivote": [
+    6,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/mina_cadena.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 4,
+     "loop": true
+    }
+   },
+   "origen": [
+    6,
+    10
+   ]
+  },
+  "cadena_enlace": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 16,
+   "alto": 8,
+   "pivote": [
+    8,
+    6
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/fx/cadena_enlace.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 16,
+     "loop": true
+    }
+   },
+   "origen": [
+    0,
+    4
+   ],
+   "nota": "repetir/estirar entre minas"
+  },
+  "muro_hielo": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 16,
+   "alto": 32,
+   "pivote": [
+    8,
+    31
+   ],
+   "animaciones": {
+    "aparecer": {
+     "archivo": "res://assets/sprites/expansion/fx/muro_hielo_aparecer.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    },
+    "activo": {
+     "archivo": "res://assets/sprites/expansion/fx/muro_hielo_activo.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 4,
+     "loop": true
+    },
+    "romper": {
+     "archivo": "res://assets/sprites/expansion/fx/muro_hielo_romper.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 14,
+     "loop": false
+    }
+   }
+  },
+  "torreta_desplegable": {
+   "tipo": "fx",
+   "ruta": "res://assets/sprites/expansion/fx/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "desplegar": {
+     "archivo": "res://assets/sprites/expansion/fx/torreta_desplegable_desplegar.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 10,
+     "loop": false
+    },
+    "activa": {
+     "archivo": "res://assets/sprites/expansion/fx/torreta_desplegable_activa.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 4,
+     "loop": true
+    }
+   }
+  },
+  "cartero": {
+   "tipo": "npc",
+   "ruta": "res://assets/sprites/expansion/npcs/cartero/",
+   "ancho": 24,
+   "alto": 32,
+   "pivote": [
+    13,
+    31
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/npcs/cartero/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 5,
+     "loop": true
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "acento": "#7cc4ff"
+  },
+  "abuela_cobol": {
+   "tipo": "npc",
+   "ruta": "res://assets/sprites/expansion/npcs/abuela_cobol/",
+   "ancho": 24,
+   "alto": 32,
+   "pivote": [
+    11,
+    31
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/npcs/abuela_cobol/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 5,
+     "loop": true
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_24.png",
+   "acento": "#c77dff"
+  },
+  "cuatro_cero_cuatro": {
+   "tipo": "npc",
+   "ruta": "res://assets/sprites/expansion/npcs/cuatro_cero_cuatro/",
+   "ancho": 24,
+   "alto": 32,
+   "pivote": [
+    12,
+    31
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/npcs/cuatro_cero_cuatro/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 5,
+     "loop": true
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "acento": "#9fb3d9"
+  },
+  "kernel_panico": {
+   "tipo": "npc",
+   "ruta": "res://assets/sprites/expansion/npcs/kernel_panico/",
+   "ancho": 24,
+   "alto": 32,
+   "pivote": [
+    13,
+    31
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/npcs/kernel_panico/quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 5,
+     "loop": true
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_16.png",
+   "acento": "#2a6bff"
+  },
+  "gato": {
+   "tipo": "npc",
+   "ruta": "res://assets/sprites/expansion/npcs/gato/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "sentado": {
+     "archivo": "res://assets/sprites/expansion/npcs/gato/sentado.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 2,
+     "loop": true
+    },
+    "caminar": {
+     "archivo": "res://assets/sprites/expansion/npcs/gato/caminar.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    },
+    "dormido": {
+     "archivo": "res://assets/sprites/expansion/npcs/gato/dormido.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 1,
+     "loop": true
+    }
+   }
+  },
+  "pared_grieta_zona1": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/objetos/pared_grieta_zona1_quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 3,
+     "loop": true
+    },
+    "romper": {
+     "archivo": "res://assets/sprites/expansion/objetos/pared_grieta_zona1_romper.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 12,
+     "loop": false
+    }
+   },
+   "nota": "overlay sobre la pieza de pared con cara (pared_0..7 del atlas); el 4.º fotograma es el parpadeo ocasional"
+  },
+  "pared_grieta_zona2": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/objetos/pared_grieta_zona2_quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 3,
+     "loop": true
+    },
+    "romper": {
+     "archivo": "res://assets/sprites/expansion/objetos/pared_grieta_zona2_romper.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 12,
+     "loop": false
+    }
+   },
+   "nota": "overlay sobre la pieza de pared con cara (pared_0..7 del atlas); el 4.º fotograma es el parpadeo ocasional"
+  },
+  "pared_grieta_zona3": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/objetos/pared_grieta_zona3_quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 3,
+     "loop": true
+    },
+    "romper": {
+     "archivo": "res://assets/sprites/expansion/objetos/pared_grieta_zona3_romper.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 12,
+     "loop": false
+    }
+   },
+   "nota": "overlay sobre la pieza de pared con cara (pared_0..7 del atlas); el 4.º fotograma es el parpadeo ocasional"
+  },
+  "pared_grieta_hub": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/objetos/pared_grieta_hub_quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 3,
+     "loop": true
+    },
+    "romper": {
+     "archivo": "res://assets/sprites/expansion/objetos/pared_grieta_hub_romper.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 12,
+     "loop": false
+    }
+   },
+   "nota": "overlay sobre la pieza de pared con cara (pared_0..7 del atlas); el 4.º fotograma es el parpadeo ocasional"
+  },
+  "terminal_hackeo": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 24,
+   "pivote": [
+    8,
+    23
+   ],
+   "animaciones": {
+    "apagada": {
+     "archivo": "res://assets/sprites/expansion/objetos/terminal_hackeo_apagada.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "activa": {
+     "archivo": "res://assets/sprites/expansion/objetos/terminal_hackeo_activa.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    },
+    "usada": {
+     "archivo": "res://assets/sprites/expansion/objetos/terminal_hackeo_usada.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "llave": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 10,
+   "alto": 10,
+   "pivote": [
+    4,
+    7
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/llave.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 8,
+     "loop": true
+    }
+   }
+  },
+  "llave_hud": {
+   "tipo": "ui",
+   "ruta": "res://assets/sprites/expansion/ui/",
+   "ancho": 12,
+   "alto": 12,
+   "pivote": [
+    6,
+    8
+   ],
+   "animaciones": {
+    "llena": {
+     "archivo": "res://assets/sprites/expansion/ui/llave_hud_llena.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "vacia": {
+     "archivo": "res://assets/sprites/expansion/ui/llave_hud_vacia.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "cofre": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "cerrado": {
+     "archivo": "res://assets/sprites/expansion/objetos/cofre_cerrado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "abriendo": {
+     "archivo": "res://assets/sprites/expansion/objetos/cofre_abriendo.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 10,
+     "loop": false
+    },
+    "abierto": {
+     "archivo": "res://assets/sprites/expansion/objetos/cofre_abierto.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "cofre_cerradura": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "cerrado": {
+     "archivo": "res://assets/sprites/expansion/objetos/cofre_cerradura_cerrado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "abriendo": {
+     "archivo": "res://assets/sprites/expansion/objetos/cofre_cerradura_abriendo.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 10,
+     "loop": false
+    },
+    "abierto": {
+     "archivo": "res://assets/sprites/expansion/objetos/cofre_cerradura_abierto.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "cofre_trampa": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "cerrado": {
+     "archivo": "res://assets/sprites/expansion/objetos/cofre_trampa_cerrado.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "dientes": {
+     "archivo": "res://assets/sprites/expansion/objetos/cofre_trampa_dientes.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 8,
+     "loop": true
+    }
+   },
+   "nota": "cerrado = idéntico a cofre normal; al acercarse pasa a \"dientes\" y se convierte en Glitch élite"
+  },
+  "boveda": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 32,
+   "alto": 32,
+   "pivote": [
+    16,
+    31
+   ],
+   "animaciones": {
+    "cerrada": {
+     "archivo": "res://assets/sprites/expansion/objetos/boveda_cerrada.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "abriendo": {
+     "archivo": "res://assets/sprites/expansion/objetos/boveda_abriendo.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 8,
+     "loop": false
+    },
+    "abierta": {
+     "archivo": "res://assets/sprites/expansion/objetos/boveda_abierta.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "altar_corrupto": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 24,
+   "alto": 32,
+   "pivote": [
+    12,
+    31
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/altar_corrupto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "fragmento_diario": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 12,
+   "alto": 12,
+   "pivote": [
+    6,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/fragmento_diario.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "fragmento_actas": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 12,
+   "alto": 12,
+   "pivote": [
+    6,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/fragmento_actas.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "fragmento_recuerdos": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 12,
+   "alto": 12,
+   "pivote": [
+    6,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/fragmento_recuerdos.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "fragmento_registros": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 12,
+   "alto": 12,
+   "pivote": [
+    6,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/fragmento_registros.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    }
+   }
+  },
+  "pedestal_lore": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 24,
+   "pivote": [
+    8,
+    23
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/pedestal_lore.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 4,
+     "loop": true
+    }
+   }
+  },
+  "maniqui": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 24,
+   "pivote": [
+    8,
+    23
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/objetos/maniqui_quieto.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "golpeado": {
+     "archivo": "res://assets/sprites/expansion/objetos/maniqui_golpeado.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 14,
+     "loop": false
+    }
+   }
+  },
+  "tablon_contratos": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 32,
+   "alto": 32,
+   "pivote": [
+    16,
+    31
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/tablon_contratos.png",
+     "fila": 0,
+     "fotogramas": 3,
+     "frames": 3,
+     "fps": 3,
+     "loop": true
+    }
+   }
+  },
+  "buzon": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 24,
+   "pivote": [
+    8,
+    23
+   ],
+   "animaciones": {
+    "vacio": {
+     "archivo": "res://assets/sprites/expansion/objetos/buzon_vacio.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    },
+    "carta": {
+     "archivo": "res://assets/sprites/expansion/objetos/buzon_carta.png",
+     "fila": 0,
+     "fotogramas": 1,
+     "frames": 1,
+     "fps": 1,
+     "loop": false
+    }
+   }
+  },
+  "altar_abuela": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 24,
+   "alto": 32,
+   "pivote": [
+    12,
+    31
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/altar_abuela.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 2,
+     "loop": true
+    }
+   }
+  },
+  "jardin": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 48,
+   "alto": 32,
+   "pivote": [
+    24,
+    31
+   ],
+   "animaciones": {
+    "etapas": {
+     "archivo": "res://assets/sprites/expansion/objetos/jardin_etapas.png",
+     "fila": 0,
+     "fotogramas": 5,
+     "frames": 5,
+     "fps": 1,
+     "loop": false
+    }
+   },
+   "nota": "un fotograma por etapa (0 = semillas ... 4 = florecido); elegir con frame"
+  },
+  "telescopio": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 24,
+   "alto": 32,
+   "pivote": [
+    12,
+    31
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/telescopio.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 2,
+     "loop": true
+    }
+   }
+  },
+  "cartel_nuevo": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 24,
+   "alto": 12,
+   "pivote": [
+    12,
+    11
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/cartel_nuevo.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 3,
+     "loop": true
+    }
+   }
+  },
+  "baldosa_huevo": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "apagada": {
+     "archivo": "res://assets/sprites/expansion/objetos/baldosa_huevo_apagada.png",
+     "fila": 0,
+     "fotogramas": 5,
+     "frames": 5,
+     "fps": 1,
+     "loop": false
+    },
+    "encendida": {
+     "archivo": "res://assets/sprites/expansion/objetos/baldosa_huevo_encendida.png",
+     "fila": 0,
+     "fotogramas": 5,
+     "frames": 5,
+     "fps": 1,
+     "loop": false
+    }
+   },
+   "nota": "5 variantes de color (frame = orden de la secuencia 0..4)"
+  },
+  "nodo_proteger": {
+   "tipo": "objeto",
+   "ruta": "res://assets/sprites/expansion/objetos/",
+   "ancho": 24,
+   "alto": 24,
+   "pivote": [
+    12,
+    22
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/objetos/nodo_proteger.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "danado": {
+     "archivo": "res://assets/sprites/expansion/objetos/nodo_proteger_danado.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 10,
+     "loop": true
+    }
+   }
+  },
+  "estas_aqui": {
+   "tipo": "ui",
+   "ruta": "res://assets/sprites/expansion/ui/",
+   "ancho": 16,
+   "alto": 16,
+   "pivote": [
+    8,
+    15
+   ],
+   "animaciones": {
+    "default": {
+     "archivo": "res://assets/sprites/expansion/ui/estas_aqui.png",
+     "fila": 0,
+     "fotogramas": 2,
+     "frames": 2,
+     "fps": 3,
+     "loop": true
+    }
+   }
+  }
+ },
+ "retratos": {
+  "cartero": {
+   "normal": "res://assets/retratos/cartero.png",
+   "habla": "res://assets/retratos/cartero_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "abuela_cobol": {
+   "normal": "res://assets/retratos/abuela_cobol.png",
+   "habla": "res://assets/retratos/abuela_cobol_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "cuatro_cero_cuatro": {
+   "normal": "res://assets/retratos/cuatro_cero_cuatro.png",
+   "habla": "res://assets/retratos/cuatro_cero_cuatro_habla.png",
+   "ancho": 96,
+   "alto": 96
+  },
+  "kernel_panico": {
+   "normal": "res://assets/retratos/kernel_panico.png",
+   "habla": "res://assets/retratos/kernel_panico_habla.png",
+   "ancho": 96,
+   "alto": 96
+  }
+ },
+ "iconos": {
+  "nodos": {
+   "combate": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/combate.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/combate.png"
+   },
+   "elite": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/elite.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/elite.png"
+   },
+   "tienda": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/tienda.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/tienda.png"
+   },
+   "jefe": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/jefe.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/jefe.png"
+   },
+   "desafio": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/desafio.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/desafio.png"
+   },
+   "evento": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/evento.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/evento.png"
+   },
+   "tesoro": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/tesoro.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/tesoro.png"
+   },
+   "memoria": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/memoria.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/memoria.png"
+   },
+   "boveda": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/boveda.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/boveda.png"
+   },
+   "atajo": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/atajo.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/atajo.png"
+   },
+   "entrada": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/entrada.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/entrada.png"
+   },
+   "desconocido": {
+    "16": "res://assets/sprites/expansion/iconos/16/nodos/desconocido.png",
+    "32": "res://assets/sprites/expansion/iconos/32/nodos/desconocido.png"
+   }
+  },
+  "armas": {
+   "hacha": {
+    "16": "res://assets/sprites/expansion/iconos/16/armas/hacha.png",
+    "32": "res://assets/sprites/expansion/iconos/32/armas/hacha.png"
+   },
+   "martillo": {
+    "16": "res://assets/sprites/expansion/iconos/16/armas/martillo.png",
+    "32": "res://assets/sprites/expansion/iconos/32/armas/martillo.png"
+   },
+   "guanteletes": {
+    "16": "res://assets/sprites/expansion/iconos/16/armas/guanteletes.png",
+    "32": "res://assets/sprites/expansion/iconos/32/armas/guanteletes.png"
+   },
+   "pistola": {
+    "16": "res://assets/sprites/expansion/iconos/16/armas/pistola.png",
+    "32": "res://assets/sprites/expansion/iconos/32/armas/pistola.png"
+   },
+   "escopeta": {
+    "16": "res://assets/sprites/expansion/iconos/16/armas/escopeta.png",
+    "32": "res://assets/sprites/expansion/iconos/32/armas/escopeta.png"
+   },
+   "laser": {
+    "16": "res://assets/sprites/expansion/iconos/16/armas/laser.png",
+    "32": "res://assets/sprites/expansion/iconos/32/armas/laser.png"
+   },
+   "dagas": {
+    "16": "res://assets/sprites/expansion/iconos/16/armas/dagas.png",
+    "32": "res://assets/sprites/expansion/iconos/32/armas/dagas.png"
+   },
+   "cuchillas": {
+    "16": "res://assets/sprites/expansion/iconos/16/armas/cuchillas.png",
+    "32": "res://assets/sprites/expansion/iconos/32/armas/cuchillas.png"
+   },
+   "latigo": {
+    "16": "res://assets/sprites/expansion/iconos/16/armas/latigo.png",
+    "32": "res://assets/sprites/expansion/iconos/32/armas/latigo.png"
+   }
+  },
+  "habilidades": {
+   "embestida": {
+    "16": "res://assets/sprites/expansion/iconos/16/habilidades/embestida.png",
+    "32": "res://assets/sprites/expansion/iconos/32/habilidades/embestida.png"
+   },
+   "muro_hielo": {
+    "16": "res://assets/sprites/expansion/iconos/16/habilidades/muro_hielo.png",
+    "32": "res://assets/sprites/expansion/iconos/32/habilidades/muro_hielo.png"
+   },
+   "grito": {
+    "16": "res://assets/sprites/expansion/iconos/16/habilidades/grito.png",
+    "32": "res://assets/sprites/expansion/iconos/32/habilidades/grito.png"
+   },
+   "fork_bomb": {
+    "16": "res://assets/sprites/expansion/iconos/16/habilidades/fork_bomb.png",
+    "32": "res://assets/sprites/expansion/iconos/32/habilidades/fork_bomb.png"
+   },
+   "torreta": {
+    "16": "res://assets/sprites/expansion/iconos/16/habilidades/torreta.png",
+    "32": "res://assets/sprites/expansion/iconos/32/habilidades/torreta.png"
+   },
+   "ssh": {
+    "16": "res://assets/sprites/expansion/iconos/16/habilidades/ssh.png",
+    "32": "res://assets/sprites/expansion/iconos/32/habilidades/ssh.png"
+   },
+   "camuflaje": {
+    "16": "res://assets/sprites/expansion/iconos/16/habilidades/camuflaje.png",
+    "32": "res://assets/sprites/expansion/iconos/32/habilidades/camuflaje.png"
+   },
+   "senuelo": {
+    "16": "res://assets/sprites/expansion/iconos/16/habilidades/senuelo.png",
+    "32": "res://assets/sprites/expansion/iconos/32/habilidades/senuelo.png"
+   },
+   "cadena_minas": {
+    "16": "res://assets/sprites/expansion/iconos/16/habilidades/cadena_minas.png",
+    "32": "res://assets/sprites/expansion/iconos/32/habilidades/cadena_minas.png"
+   }
+  },
+  "exploits_clase": {
+   "permafrost": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/permafrost.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/permafrost.png"
+   },
+   "rompeguardias": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/rompeguardias.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/rompeguardias.png"
+   },
+   "avalancha": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/avalancha.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/avalancha.png"
+   },
+   "corazon_frio": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/corazon_frio.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/corazon_frio.png"
+   },
+   "copiar_pegar": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/copiar_pegar.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/copiar_pegar.png"
+   },
+   "macro": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/macro.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/macro.png"
+   },
+   "latencia_cero": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/latencia_cero.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/latencia_cero.png"
+   },
+   "ddos": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/ddos.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/ddos.png"
+   },
+   "puerta_trasera": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/puerta_trasera.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/puerta_trasera.png"
+   },
+   "inyeccion_letal": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/inyeccion_letal.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/inyeccion_letal.png"
+   },
+   "persistencia": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/persistencia.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/persistencia.png"
+   },
+   "trampa_osos": {
+    "16": "res://assets/sprites/expansion/iconos/16/exploits_clase/trampa_osos.png",
+    "32": "res://assets/sprites/expansion/iconos/32/exploits_clase/trampa_osos.png"
+   }
+  },
+  "contratos": {
+   "veloces": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/veloces.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/veloces.png"
+   },
+   "sin_tiendas": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/sin_tiendas.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/sin_tiendas.png"
+   },
+   "elites_dobles": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/elites_dobles.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/elites_dobles.png"
+   },
+   "una_vida": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/una_vida.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/una_vida.png"
+   },
+   "furia": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/furia.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/furia.png"
+   },
+   "a_ciegas": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/a_ciegas.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/a_ciegas.png"
+   },
+   "niebla": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/niebla.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/niebla.png"
+   },
+   "reloj": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/reloj.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/reloj.png"
+   },
+   "inflacion": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/inflacion.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/inflacion.png"
+   },
+   "fragil": {
+    "16": "res://assets/sprites/expansion/iconos/16/contratos/fragil.png",
+    "32": "res://assets/sprites/expansion/iconos/32/contratos/fragil.png"
+   }
+  },
+  "desafios": {
+   "sin_dano": {
+    "16": "res://assets/sprites/expansion/iconos/16/desafios/sin_dano.png",
+    "32": "res://assets/sprites/expansion/iconos/32/desafios/sin_dano.png"
+   },
+   "contrarreloj": {
+    "16": "res://assets/sprites/expansion/iconos/16/desafios/contrarreloj.png",
+    "32": "res://assets/sprites/expansion/iconos/32/desafios/contrarreloj.png"
+   },
+   "horda": {
+    "16": "res://assets/sprites/expansion/iconos/16/desafios/horda.png",
+    "32": "res://assets/sprites/expansion/iconos/32/desafios/horda.png"
+   },
+   "sin_dash": {
+    "16": "res://assets/sprites/expansion/iconos/16/desafios/sin_dash.png",
+    "32": "res://assets/sprites/expansion/iconos/32/desafios/sin_dash.png"
+   },
+   "oscuras": {
+    "16": "res://assets/sprites/expansion/iconos/16/desafios/oscuras.png",
+    "32": "res://assets/sprites/expansion/iconos/32/desafios/oscuras.png"
+   },
+   "suelo_borrado": {
+    "16": "res://assets/sprites/expansion/iconos/16/desafios/suelo_borrado.png",
+    "32": "res://assets/sprites/expansion/iconos/32/desafios/suelo_borrado.png"
+   },
+   "solo_habilidad": {
+    "16": "res://assets/sprites/expansion/iconos/16/desafios/solo_habilidad.png",
+    "32": "res://assets/sprites/expansion/iconos/32/desafios/solo_habilidad.png"
+   },
+   "proteger": {
+    "16": "res://assets/sprites/expansion/iconos/16/desafios/proteger.png",
+    "32": "res://assets/sprites/expansion/iconos/32/desafios/proteger.png"
+   }
+  },
+  "comandos": {
+   "ls": {
+    "16": "res://assets/sprites/expansion/iconos/16/comandos/ls.png",
+    "32": "res://assets/sprites/expansion/iconos/32/comandos/ls.png"
+   },
+   "sudo": {
+    "16": "res://assets/sprites/expansion/iconos/16/comandos/sudo.png",
+    "32": "res://assets/sprites/expansion/iconos/32/comandos/sudo.png"
+   },
+   "rm": {
+    "16": "res://assets/sprites/expansion/iconos/16/comandos/rm.png",
+    "32": "res://assets/sprites/expansion/iconos/32/comandos/rm.png"
+   },
+   "cat": {
+    "16": "res://assets/sprites/expansion/iconos/16/comandos/cat.png",
+    "32": "res://assets/sprites/expansion/iconos/32/comandos/cat.png"
+   },
+   "make": {
+    "16": "res://assets/sprites/expansion/iconos/16/comandos/make.png",
+    "32": "res://assets/sprites/expansion/iconos/32/comandos/make.png"
+   }
+  },
+  "eventos": {
+   "mercado_negro": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/mercado_negro.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/mercado_negro.png"
+   },
+   "proceso_huerfano": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/proceso_huerfano.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/proceso_huerfano.png"
+   },
+   "fuente_entropia": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/fuente_entropia.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/fuente_entropia.png"
+   },
+   "actualizacion_forzosa": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/actualizacion_forzosa.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/actualizacion_forzosa.png"
+   },
+   "copia_pirata": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/copia_pirata.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/copia_pirata.png"
+   },
+   "auditor": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/auditor.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/auditor.png"
+   },
+   "espejo_roto": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/espejo_roto.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/espejo_roto.png"
+   },
+   "cuello_de_botella": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/cuello_de_botella.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/cuello_de_botella.png"
+   },
+   "huevo_de_pascua": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/huevo_de_pascua.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/huevo_de_pascua.png"
+   },
+   "banco_de_datos": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/banco_de_datos.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/banco_de_datos.png"
+   },
+   "radio_pirata": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/radio_pirata.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/radio_pirata.png"
+   },
+   "cementerio_de_versiones": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/cementerio_de_versiones.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/cementerio_de_versiones.png"
+   },
+   "cron_job": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/cron_job.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/cron_job.png"
+   },
+   "fork": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/fork.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/fork.png"
+   },
+   "el_cartero": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/el_cartero.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/el_cartero.png"
+   },
+   "abuela_cobol": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/abuela_cobol.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/abuela_cobol.png"
+   },
+   "cuatro_cero_cuatro": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/cuatro_cero_cuatro.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/cuatro_cero_cuatro.png"
+   },
+   "kernel_panic": {
+    "16": "res://assets/sprites/expansion/iconos/16/eventos/kernel_panic.png",
+    "32": "res://assets/sprites/expansion/iconos/32/eventos/kernel_panic.png"
+   }
+  },
+  "logros": {
+   "combate": {
+    "16": "res://assets/sprites/expansion/iconos/16/logros/combate.png",
+    "32": "res://assets/sprites/expansion/iconos/32/logros/combate.png"
+   },
+   "exploracion": {
+    "16": "res://assets/sprites/expansion/iconos/16/logros/exploracion.png",
+    "32": "res://assets/sprites/expansion/iconos/32/logros/exploracion.png"
+   },
+   "clases": {
+    "16": "res://assets/sprites/expansion/iconos/16/logros/clases.png",
+    "32": "res://assets/sprites/expansion/iconos/32/logros/clases.png"
+   },
+   "lore": {
+    "16": "res://assets/sprites/expansion/iconos/16/logros/lore.png",
+    "32": "res://assets/sprites/expansion/iconos/32/logros/lore.png"
+   },
+   "desafio": {
+    "16": "res://assets/sprites/expansion/iconos/16/logros/desafio.png",
+    "32": "res://assets/sprites/expansion/iconos/32/logros/desafio.png"
+   },
+   "secreto": {
+    "16": "res://assets/sprites/expansion/iconos/16/logros/secreto.png",
+    "32": "res://assets/sprites/expansion/iconos/32/logros/secreto.png"
+   },
+   "marco_bloqueado": {
+    "16": "res://assets/sprites/expansion/iconos/16/logros/marco_bloqueado.png",
+    "32": "res://assets/sprites/expansion/iconos/32/logros/marco_bloqueado.png"
+   },
+   "marco_desbloqueado": {
+    "16": "res://assets/sprites/expansion/iconos/16/logros/marco_desbloqueado.png",
+    "32": "res://assets/sprites/expansion/iconos/32/logros/marco_desbloqueado.png"
+   }
+  },
+  "lore": {
+   "diario": {
+    "16": "res://assets/sprites/expansion/iconos/16/lore/diario.png",
+    "32": "res://assets/sprites/expansion/iconos/32/lore/diario.png"
+   },
+   "actas": {
+    "16": "res://assets/sprites/expansion/iconos/16/lore/actas.png",
+    "32": "res://assets/sprites/expansion/iconos/32/lore/actas.png"
+   },
+   "recuerdos": {
+    "16": "res://assets/sprites/expansion/iconos/16/lore/recuerdos.png",
+    "32": "res://assets/sprites/expansion/iconos/32/lore/recuerdos.png"
+   },
+   "registros": {
+    "16": "res://assets/sprites/expansion/iconos/16/lore/registros.png",
+    "32": "res://assets/sprites/expansion/iconos/32/lore/registros.png"
+   }
+  }
+ },
+ "atlas": {
+  "hub_extra": {
+   "ruta": "res://assets/sprites/expansion/atlas_hub_extra.png",
+   "celda": 16,
+   "piezas": {
+    "alfombra_0_0": [
+     0,
+     0,
+     16,
+     16
+    ],
+    "alfombra_1_0": [
+     16,
+     0,
+     16,
+     16
+    ],
+    "alfombra_2_0": [
+     32,
+     0,
+     16,
+     16
+    ],
+    "alfombra_0_1": [
+     48,
+     0,
+     16,
+     16
+    ],
+    "alfombra_1_1": [
+     64,
+     0,
+     16,
+     16
+    ],
+    "alfombra_2_1": [
+     80,
+     0,
+     16,
+     16
+    ],
+    "alfombra_0_2": [
+     96,
+     0,
+     16,
+     16
+    ],
+    "alfombra_1_2": [
+     112,
+     0,
+     16,
+     16
+    ],
+    "alfombra_2_2": [
+     128,
+     0,
+     16,
+     16
+    ],
+    "camino_h": [
+     144,
+     0,
+     16,
+     16
+    ],
+    "camino_v": [
+     160,
+     0,
+     16,
+     16
+    ],
+    "camino_cruce": [
+     176,
+     0,
+     16,
+     16
+    ],
+    "camino_fin_der": [
+     192,
+     0,
+     16,
+     16
+    ],
+    "camino_fin_abajo": [
+     208,
+     0,
+     16,
+     16
+    ],
+    "taller_panel_herramientas": [
+     224,
+     0,
+     16,
+     32
+    ],
+    "taller_banco": [
+     0,
+     16,
+     32,
+     16
+    ],
+    "taller_caja_herramientas": [
+     240,
+     0,
+     16,
+     16
+    ],
+    "taller_bobina": [
+     32,
+     16,
+     16,
+     16
+    ],
+    "taller_cajas": [
+     48,
+     16,
+     16,
+     32
+    ],
+    "taller_soldador": [
+     64,
+     16,
+     16,
+     16
+    ],
+    "archivo_estanteria_cintas": [
+     80,
+     16,
+     16,
+     32
+    ],
+    "archivo_vitrina": [
+     96,
+     16,
+     16,
+     32
+    ],
+    "archivo_fichero": [
+     112,
+     16,
+     16,
+     16
+    ],
+    "archivo_carrito_cintas": [
+     128,
+     16,
+     16,
+     16
+    ],
+    "archivo_expedientes": [
+     144,
+     16,
+     16,
+     16
+    ],
+    "archivo_lampara": [
+     160,
+     16,
+     16,
+     32
+    ],
+    "mirador_barandilla": [
+     176,
+     16,
+     16,
+     16
+    ],
+    "mirador_barandilla_fin": [
+     192,
+     16,
+     16,
+     16
+    ],
+    "mirador_banco": [
+     0,
+     32,
+     32,
+     16
+    ],
+    "mirador_prismaticos": [
+     208,
+     16,
+     16,
+     32
+    ],
+    "mirador_maceta": [
+     240,
+     16,
+     16,
+     16
+    ],
+    "mirador_ventanal_a": [
+     112,
+     32,
+     48,
+     32
+    ],
+    "mirador_ventanal_b": [
+     0,
+     48,
+     48,
+     32
+    ],
+    "arco_plaza": [
+     176,
+     32,
+     32,
+     32
+    ],
+    "arco_taller": [
+     224,
+     32,
+     32,
+     32
+    ],
+    "arco_archivo": [
+     48,
+     48,
+     32,
+     32
+    ],
+    "arco_rincon_bit": [
+     80,
+     48,
+     32,
+     32
+    ],
+    "arco_espejos": [
+     112,
+     64,
+     32,
+     32
+    ],
+    "arco_contratos": [
+     144,
+     64,
+     32,
+     32
+    ],
+    "arco_buzon": [
+     176,
+     64,
+     32,
+     32
+    ],
+    "arco_abuela": [
+     208,
+     64,
+     32,
+     32
+    ],
+    "arco_mirador": [
+     0,
+     80,
+     32,
+     32
+    ],
+    "farolillo_pie": [
+     240,
+     64,
+     16,
+     32
+    ],
+    "farolillo_pie_apagado": [
+     32,
+     80,
+     16,
+     32
+    ],
+    "farolillo_colgante": [
+     32,
+     32,
+     16,
+     16
+    ],
+    "farolillo_colgante_apagado": [
+     64,
+     32,
+     16,
+     16
+    ]
+   },
+   "notas": "Piezas sueltas (no autotile) para el hub ampliado. alfombra_<x>_<y> = 9-slice 3×3 (0..2). Las de 16×32 / 32×16 / 32×32 / 48×32 ocupan varias celdas; [x, y, ancho, alto] en píxeles. mirador_ventanal_a = final A (luminoso), _b = final B (ámbar frío). arco_<zona> = entrada a cada zona."
+  }
+ },
+ "ui": {
+  "panel_mapa": {
+   "ruta": "res://assets/sprites/expansion/ui/panel_mapa.png",
+   "ancho": 48,
+   "alto": 48,
+   "nine_patch": [
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "marco_pagina_archivo": {
+   "ruta": "res://assets/sprites/expansion/ui/marco_pagina_archivo.png",
+   "ancho": 48,
+   "alto": 48,
+   "nine_patch": [
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "sello_completado": {
+   "ruta": "res://assets/sprites/expansion/ui/sello_completado.png",
+   "ancho": 48,
+   "alto": 16
+  },
+  "medalla_logro": {
+   "ruta": "res://assets/sprites/expansion/ui/medalla_logro.png",
+   "ancho": 24,
+   "alto": 32
+  },
+  "conector_h_activo": {
+   "ruta": "res://assets/sprites/expansion/ui/conector_h_activo.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "conector_h_inactivo": {
+   "ruta": "res://assets/sprites/expansion/ui/conector_h_inactivo.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "conector_v_activo": {
+   "ruta": "res://assets/sprites/expansion/ui/conector_v_activo.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "conector_v_inactivo": {
+   "ruta": "res://assets/sprites/expansion/ui/conector_v_inactivo.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "conector_sube_activo": {
+   "ruta": "res://assets/sprites/expansion/ui/conector_sube_activo.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "conector_sube_inactivo": {
+   "ruta": "res://assets/sprites/expansion/ui/conector_sube_inactivo.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "conector_baja_activo": {
+   "ruta": "res://assets/sprites/expansion/ui/conector_baja_activo.png",
+   "ancho": 16,
+   "alto": 16
+  },
+  "conector_baja_inactivo": {
+   "ruta": "res://assets/sprites/expansion/ui/conector_baja_inactivo.png",
+   "ancho": 16,
+   "alto": 16
+  }
+ }
+}

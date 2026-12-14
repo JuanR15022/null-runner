@@ -1,0 +1,102 @@
+{
+ "version": 1,
+ "generador": "tools/arte/gen_pulido.py",
+ "escala_motor": 3,
+ "filtro": "nearest",
+ "notas": "Pulido v2: sprite y retrato de PROXY, iconos de módulos de arma y de consumibles. Mismo formato que manifiesto_expansion.json.",
+ "sprites": {
+  "proxy": {
+   "tipo": "npc",
+   "ruta": "res://assets/sprites/expansion/pulido/",
+   "ancho": 24,
+   "alto": 32,
+   "pivote": [
+    14,
+    31
+   ],
+   "animaciones": {
+    "quieto": {
+     "archivo": "res://assets/sprites/expansion/pulido/proxy_quieto.png",
+     "fila": 0,
+     "fotogramas": 4,
+     "frames": 4,
+     "fps": 5,
+     "loop": true
+    }
+   },
+   "sombra": "res://assets/sprites/personajes/sombra_24.png"
+  }
+ },
+ "retratos": {
+  "proxy": {
+   "normal": "res://assets/retratos/proxy.png",
+   "habla": "res://assets/retratos/proxy_habla.png",
+   "ancho": 96,
+   "alto": 96
+  }
+ },
+ "iconos": {
+  "modulos": {
+   "eco": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/eco.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/eco.png"
+   },
+   "fragmentacion": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/fragmentacion.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/fragmentacion.png"
+   },
+   "sobretension": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/sobretension.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/sobretension.png"
+   },
+   "iman": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/iman.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/iman.png"
+   },
+   "desfase": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/desfase.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/desfase.png"
+   },
+   "centinela": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/centinela.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/centinela.png"
+   },
+   "parasito": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/parasito.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/parasito.png"
+   },
+   "carga": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/carga.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/carga.png"
+   },
+   "minero": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/minero.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/minero.png"
+   },
+   "polaridad": {
+    "16": "res://assets/sprites/expansion/iconos/16/modulos/polaridad.png",
+    "32": "res://assets/sprites/expansion/iconos/32/modulos/polaridad.png"
+   }
+  },
+  "consumibles": {
+   "parche_rapido": {
+    "16": "res://assets/sprites/expansion/iconos/16/consumibles/parche_rapido.png",
+    "32": "res://assets/sprites/expansion/iconos/32/consumibles/parche_rapido.png"
+   },
+   "bomba_logica": {
+    "16": "res://assets/sprites/expansion/iconos/16/consumibles/bomba_logica.png",
+    "32": "res://assets/sprites/expansion/iconos/32/consumibles/bomba_logica.png"
+   },
+   "congelar_reloj": {
+    "16": "res://assets/sprites/expansion/iconos/16/consumibles/congelar_reloj.png",
+    "32": "res://assets/sprites/expansion/iconos/32/consumibles/congelar_reloj.png"
+   },
+   "humo": {
+    "16": "res://assets/sprites/expansion/iconos/16/consumibles/humo.png",
+    "32": "res://assets/sprites/expansion/iconos/32/consumibles/humo.png"
+   }
+  }
+ },
+ "atlas": {},
+ "ui": {}
+}
